@@ -40,13 +40,12 @@
 <li class="toc-sub"><a href="#session-id-format">Session ID Format</a></li>
 <li class="toc-sub"><a href="#lap-id-format">Lap ID Format</a></li>
 <li class="toc-sub"><a href="#artifact-lap-filtering">Artifact Lap Filtering</a></li>
-<li class="toc-sub"><a href="#calibration-data">Calibration Data</a></li>
 <li class="toc-sub"><a href="#data-types">Data Types</a></li>
 <li class="toc-sub"><a href="#csv-format">CSV Format</a></li>
 </ul>
 </nav>
 
-<p><em>Last updated: 2026-09-27T21:19:16Z - schema version: 0.3.0</em></p>
+<p><em>Last updated: 2026-11-30T17:37:17Z - schema version: 0.3.0</em></p>
 <p>This document describes the CSV output format produced by the F1 Telemetry Logger.</p>
 <h2 id="output-files">Output Files</h2>
 <p>The logger produces date-based CSV files in the <code>telemetry_logs/</code> directory:</p>
@@ -56,7 +55,7 @@
 <li><code>errors.csv</code> - Error log, single append-only file (only created when errors occur)</li>
 <li><code>listener_perf_metrics.csv</code> - System performance metrics</li>
 </ul>
-<p>Each game session produces a separate pair of CSV files. Replay mode prefixes with <code>replay_</code>.</p>
+<p>Each game session produces a separate pair of CSV files.</p>
 <hr />
 <h2 id="laps-csv-82-fields">Laps CSV (82 fields)</h2>
 <p>Each row represents one completed lap.</p>
@@ -108,7 +107,7 @@
 <tr>
 <td><code>total_race_laps</code></td>
 <td>int</td>
-<td>Total laps in the race (from session packet, 0 for non-race sessions)</td>
+<td>Total laps in the race (from session packet, empty for non-race sessions)</td>
 </tr>
 <tr>
 <td><code>position</code></td>
@@ -133,7 +132,7 @@
 <tr>
 <td><code>lap_time</code></td>
 <td>string</td>
-<td>Human-readable lap time (e.g., <code>1:30.252</code>)</td>
+<td>Human-readable lap time (e.g., <code>1:30.252</code>); empty for a lap not completed</td>
 </tr>
 <tr>
 <td><code>sector1_time</code></td>
@@ -163,7 +162,7 @@
 <tr>
 <td><code>lap_time_ms</code></td>
 <td>int</td>
-<td>Lap time in milliseconds</td>
+<td>Lap time in milliseconds; empty for a lap not completed</td>
 </tr>
 <tr>
 <td><code>sector1_ms</code></td>
@@ -454,7 +453,7 @@
 <tr>
 <td><code>spins_count</code></td>
 <td>int</td>
-<td>Total wheelspin events</td>
+<td>Total wheelspin events, not counting the first 2 s after the car moves at a standing start</td>
 </tr>
 <tr>
 <td><code>spins_minor</code></td>
@@ -640,7 +639,11 @@
 </table>
 <hr />
 <h2 id="turns-csv-72-fields">Turns CSV (72 fields)</h2>
-<p>Each row represents one turn within a lap. Requires calibration data for the track.</p>
+<p>Each row represents one turn within a lap. Only for tracks with corner-level support.</p>
+<p><strong>Turn zones and apexes.</strong> A turn's zone start and zone end are pre-computed fixed points on the track, the same for every lap. However, a turn has two apexes:
+- the <strong>fixed apex</strong>: a pre-computed point for the turn, the same for every lap and every driver, based on a known "ideal" racing line, entry and exit;
+- the <strong>driven apex</strong>: where the actual apex fell on that lap, at the lowest speed in a braking turn or the peak steering in a flat-out or lift turn.</p>
+<p><code>apex_dist</code>, <code>apex_speed</code>, <code>apex_gear</code>, <code>time_at_apex_ms</code>, <code>tyre_temps_apex</code> and <code>tyre_carcass_temps</code> are taken at the driven apex. <code>max_brake_before_apex</code>, <code>max_throttle_after_apex</code>, the <code>throttle_committed_*</code> fields and the <code>battery_*_prev_straight</code> fields are measured from the fixed apex.</p>
 <h3 id="identity-fields_1">Identity Fields</h3>
 <table>
 <thead>
@@ -745,7 +748,7 @@
 <tr>
 <td><code>entry_dist</code></td>
 <td>float</td>
-<td>Distance in lap (m) at turn entry (calibrated zone_start)</td>
+<td>Distance in lap (m) at turn entry (start of the turn zone)</td>
 </tr>
 <tr>
 <td><code>entry_speed</code></td>
@@ -777,22 +780,22 @@
 <tr>
 <td><code>apex_dist</code></td>
 <td>float</td>
-<td>Distance in lap (m) at apex</td>
+<td>Distance in lap (m) at the driven apex</td>
 </tr>
 <tr>
 <td><code>apex_speed</code></td>
 <td>float</td>
-<td>Speed (km/h) at apex</td>
+<td>Speed (km/h) at the driven apex</td>
 </tr>
 <tr>
 <td><code>apex_gear</code></td>
 <td>int</td>
-<td>Gear at apex</td>
+<td>Gear at the driven apex</td>
 </tr>
 <tr>
 <td><code>time_at_apex_ms</code></td>
 <td>int</td>
-<td>Lap time (ms) at apex</td>
+<td>Lap time (ms) at the driven apex</td>
 </tr>
 </tbody>
 </table>
@@ -851,7 +854,7 @@
 <tr>
 <td><code>throttle_committed_dist</code></td>
 <td>float</td>
-<td>Distance in lap (m) where throttle committed (&gt;= 65%) after apex</td>
+<td>Distance in lap (m) where throttle committed (&gt;= 65%) after the fixed apex</td>
 </tr>
 <tr>
 <td><code>throttle_committed_speed</code></td>
@@ -888,12 +891,12 @@
 <tr>
 <td><code>max_brake_before_apex</code></td>
 <td>int</td>
-<td>Maximum brake pressure (0-100%) before calibrated apex</td>
+<td>Maximum brake pressure (0-100%) before the fixed apex</td>
 </tr>
 <tr>
 <td><code>max_throttle_after_apex</code></td>
 <td>int</td>
-<td>Maximum throttle (0-100%) after calibrated apex</td>
+<td>Maximum throttle (0-100%) after the fixed apex</td>
 </tr>
 </tbody>
 </table>
@@ -910,22 +913,22 @@
 <tr>
 <td><code>battery_deployed_prev_straight</code></td>
 <td>float</td>
-<td>ERS battery energy used between the previous turn's apex and this turn's apex (0 - 100%)</td>
+<td>ERS battery energy used between the previous turn's fixed apex and this turn's fixed apex (0 - 100%)</td>
 </tr>
 <tr>
 <td><code>battery_overtake_deployed_prev_straight</code></td>
 <td>float</td>
-<td>ERS battery energy used with the overtake button held, between the previous turn's apex and this turn's apex (0 - 100%)</td>
+<td>ERS battery energy used with the overtake button held, between the previous turn's fixed apex and this turn's fixed apex (0 - 100%)</td>
 </tr>
 <tr>
 <td><code>battery_boost_deployed_prev_straight</code></td>
 <td>float</td>
-<td>ERS battery energy used while boost was active, between the previous turn's apex and this turn's apex (0 - 100%). 2026 regulations only; 0 otherwise. See <code>battery_deployed_boost</code> for when boost is available</td>
+<td>ERS battery energy used while boost was active, between the previous turn's fixed apex and this turn's fixed apex (0 - 100%). 2026 regulations only; 0 otherwise. See <code>battery_deployed_boost</code> for when boost is available</td>
 </tr>
 <tr>
 <td><code>battery_recharged_prev_straight</code></td>
 <td>float</td>
-<td>ERS battery level recharged between the previous turn's apex and this turn's apex, covering the lift and the braking into the corner (0 - 100%)</td>
+<td>ERS battery level recharged between the previous turn's fixed apex and this turn's fixed apex, covering the lift and the braking into the corner (0 - 100%)</td>
 </tr>
 </tbody>
 </table>
@@ -947,7 +950,7 @@
 <tr>
 <td><code>spins</code></td>
 <td>int</td>
-<td>Total wheelspins in this turn</td>
+<td>Total wheelspins in this turn, not counting the first 2 s after the car moves at a standing start</td>
 </tr>
 <tr>
 <td><code>lockups_front_minor</code></td>
@@ -1039,7 +1042,7 @@
 <tr>
 <td><code>tyre_temps_apex</code></td>
 <td>string</td>
-<td>Tyre surface temps at apex: <code>FL\|FR\|RL\|RR</code> (e.g., <code>92\|93\|100\|101</code>)</td>
+<td>Tyre surface temps at the driven apex: <code>FL\|FR\|RL\|RR</code> (e.g., <code>92\|93\|100\|101</code>)</td>
 </tr>
 <tr>
 <td><code>tyre_temps_exit</code></td>
@@ -1049,7 +1052,7 @@
 <tr>
 <td><code>tyre_carcass_temps</code></td>
 <td>string</td>
-<td>Tyre carcass (inner) temps at apex: <code>FL\|FR\|RL\|RR</code> (e.g., <code>85\|86\|88\|89</code>). Captured at apex only since carcass temps change slowly.</td>
+<td>Tyre carcass (inner) temps at the driven apex: <code>FL\|FR\|RL\|RR</code> (e.g., <code>85\|86\|88\|89</code>). Captured at the driven apex only since carcass temps change slowly.</td>
 </tr>
 </tbody>
 </table>
@@ -1209,7 +1212,7 @@
 <tbody>
 <tr>
 <td><code>time_at_entry_ms</code></td>
-<td>Driver reaction time: milliseconds from lights-out to first car movement (±16ms precision)</td>
+<td>Driver reaction time: milliseconds from lights-out to first car movement (±16ms precision); empty when the start could not be timed</td>
 </tr>
 <tr>
 <td><code>entry_dist/speed/gear</code></td>
@@ -1375,8 +1378,6 @@
 - <code>IN_GARAGE</code> (driver_status=0): Car is in garage
 - <code>FLYING_LAP</code> (driver_status=1): AI-driven flying lap in FP/Quali
 - Incomplete L1: Lap 1 with no sector 1 time (restarted before completing)</p>
-<h3 id="calibration-data">Calibration Data</h3>
-<p>Turn-level data requires calibration files in <code>telemetry_logs/calibration/{track}/{session_type}_turns.json</code>. Run calibration mode with AI cars to generate these files.</p>
 <h3 id="data-types">Data Types</h3>
 <ul>
 <li><code>string</code>: Text values (may be empty)</li>

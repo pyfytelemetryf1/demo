@@ -1,6 +1,6 @@
 # F1 Telemetry CSV Output Format
 
-*Last updated: 2026-09-27T21:19:16Z - schema version: 0.3.0*
+*Last updated: 2026-11-30T17:37:17Z - schema version: 0.3.0*
 
 This document describes the CSV output format produced by the F1 Telemetry Logger.
 
@@ -13,7 +13,7 @@ The logger produces date-based CSV files in the `telemetry_logs/` directory:
 - `errors.csv` - Error log, single append-only file (only created when errors occur)
 - `listener_perf_metrics.csv` - System performance metrics
 
-Each game session produces a separate pair of CSV files. Replay mode prefixes with `replay_`.
+Each game session produces a separate pair of CSV files.
 
 ---
 
@@ -31,18 +31,18 @@ Each row represents one completed lap.
 | `session_type` | string | Session type: `FP1`, `FP2`, `FP3`, `Q1`, `Q2`, `Q3`, `Race`, `TT` |
 | `session_mode` | string | `ONLINE` or `LOCAL`. Empty values, or sessions recorded before this column existed, should be interpreted as `unknown` |
 | `lap_number` | int | Lap number within the session |
-| `total_race_laps` | int | Total laps in the race (from session packet, 0 for non-race sessions) |
+| `total_race_laps` | int | Total laps in the race (from session packet, empty for non-race sessions) |
 | `position` | int | Race position (1-22) |
 | `total_participants` | int | Number of cars on the grid at the start of the session (the denominator for `position`) |
 | `ai_participants` | int | Number of AI participants at the start of the session (out of the `total_participants`) |
 | `player_participants` | int | Number of human/player participants (out of the `total_participants`) at the start of the session |
-| `lap_time` | string | Human-readable lap time (e.g., `1:30.252`) |
+| `lap_time` | string | Human-readable lap time (e.g., `1:30.252`); empty for a lap not completed |
 | `sector1_time` | string | Human-readable sector 1 time (e.g., `18.712`) |
 | `sector2_time` | string | Human-readable sector 2 time |
 | `sector3_time` | string | Human-readable sector 3 time |
 | `gap_behind_sec` | float | Gap to car behind in seconds (0 when last) |
 | `gap_ahead_sec` | float | Gap to car ahead in seconds (0 when leading) |
-| `lap_time_ms` | int | Lap time in milliseconds |
+| `lap_time_ms` | int | Lap time in milliseconds; empty for a lap not completed |
 | `sector1_ms` | int | Sector 1 time in milliseconds |
 | `sector2_ms` | int | Sector 2 time in milliseconds |
 | `sector3_ms` | int | Sector 3 time in milliseconds |
@@ -113,7 +113,7 @@ Each row represents one completed lap.
 | `lockups_minor` | int | Minor lockups (brief, shallow) |
 | `lockups_medium` | int | Medium lockups |
 | `lockups_severe` | int | Severe lockups (long, deep) |
-| `spins_count` | int | Total wheelspin events |
+| `spins_count` | int | Total wheelspin events, not counting the first 2 s after the car moves at a standing start |
 | `spins_minor` | int | Minor wheelspins |
 | `spins_medium` | int | Medium wheelspins |
 | `spins_severe` | int | Severe wheelspins |
@@ -163,7 +163,13 @@ Each row represents one completed lap.
 
 ## Turns CSV (72 fields)
 
-Each row represents one turn within a lap. Requires calibration data for the track.
+Each row represents one turn within a lap. Only for tracks with corner-level support.
+
+**Turn zones and apexes.** A turn's zone start and zone end are pre-computed fixed points on the track, the same for every lap. However, a turn has two apexes:
+- the **fixed apex**: a pre-computed point for the turn, the same for every lap and every driver, based on a known "ideal" racing line, entry and exit;
+- the **driven apex**: where the actual apex fell on that lap, at the lowest speed in a braking turn or the peak steering in a flat-out or lift turn.
+
+`apex_dist`, `apex_speed`, `apex_gear`, `time_at_apex_ms`, `tyre_temps_apex` and `tyre_carcass_temps` are taken at the driven apex. `max_brake_before_apex`, `max_throttle_after_apex`, the `throttle_committed_*` fields and the `battery_*_prev_straight` fields are measured from the fixed apex.
 
 ### Identity Fields
 | Field | Type | Description |
@@ -191,7 +197,7 @@ Each row represents one turn within a lap. Requires calibration data for the tra
 ### Entry Fields
 | Field | Type | Description |
 |-------|------|-------------|
-| `entry_dist` | float | Distance in lap (m) at turn entry (calibrated zone_start) |
+| `entry_dist` | float | Distance in lap (m) at turn entry (start of the turn zone) |
 | `entry_speed` | float | Speed (km/h) at turn entry |
 | `entry_gear` | int | Gear at turn entry |
 | `time_at_entry_ms` | int | Lap time (ms) at turn entry |
@@ -199,10 +205,10 @@ Each row represents one turn within a lap. Requires calibration data for the tra
 ### Apex Fields
 | Field | Type | Description |
 |-------|------|-------------|
-| `apex_dist` | float | Distance in lap (m) at apex |
-| `apex_speed` | float | Speed (km/h) at apex |
-| `apex_gear` | int | Gear at apex |
-| `time_at_apex_ms` | int | Lap time (ms) at apex |
+| `apex_dist` | float | Distance in lap (m) at the driven apex |
+| `apex_speed` | float | Speed (km/h) at the driven apex |
+| `apex_gear` | int | Gear at the driven apex |
+| `time_at_apex_ms` | int | Lap time (ms) at the driven apex |
 
 ### Exit Fields
 | Field | Type | Description |
@@ -217,7 +223,7 @@ Each row represents one turn within a lap. Requires calibration data for the tra
 ### Throttle Commitment Fields
 | Field | Type | Description |
 |-------|------|-------------|
-| `throttle_committed_dist` | float | Distance in lap (m) where throttle committed (>= 65%) after apex |
+| `throttle_committed_dist` | float | Distance in lap (m) where throttle committed (>= 65%) after the fixed apex |
 | `throttle_committed_speed` | float | Speed (km/h) at throttle commitment |
 | `throttle_committed_gear` | int | Gear at throttle commitment |
 | `time_at_throttle_committed_ms` | int | Lap time (ms) at throttle commitment |
@@ -226,22 +232,22 @@ Each row represents one turn within a lap. Requires calibration data for the tra
 | Field | Type | Description |
 |-------|------|-------------|
 | `time_in_turn_ms` | int | Total time spent in turn (ms) |
-| `max_brake_before_apex` | int | Maximum brake pressure (0-100%) before calibrated apex |
-| `max_throttle_after_apex` | int | Maximum throttle (0-100%) after calibrated apex |
+| `max_brake_before_apex` | int | Maximum brake pressure (0-100%) before the fixed apex |
+| `max_throttle_after_apex` | int | Maximum throttle (0-100%) after the fixed apex |
 
 ### Battery Fields
 | Field | Type | Description |
 |-------|------|-------------|
-| `battery_deployed_prev_straight` | float | ERS battery energy used between the previous turn's apex and this turn's apex (0 - 100%) |
-| `battery_overtake_deployed_prev_straight` | float | ERS battery energy used with the overtake button held, between the previous turn's apex and this turn's apex (0 - 100%) |
-| `battery_boost_deployed_prev_straight` | float | ERS battery energy used while boost was active, between the previous turn's apex and this turn's apex (0 - 100%). 2026 regulations only; 0 otherwise. See `battery_deployed_boost` for when boost is available |
-| `battery_recharged_prev_straight` | float | ERS battery level recharged between the previous turn's apex and this turn's apex, covering the lift and the braking into the corner (0 - 100%) |
+| `battery_deployed_prev_straight` | float | ERS battery energy used between the previous turn's fixed apex and this turn's fixed apex (0 - 100%) |
+| `battery_overtake_deployed_prev_straight` | float | ERS battery energy used with the overtake button held, between the previous turn's fixed apex and this turn's fixed apex (0 - 100%) |
+| `battery_boost_deployed_prev_straight` | float | ERS battery energy used while boost was active, between the previous turn's fixed apex and this turn's fixed apex (0 - 100%). 2026 regulations only; 0 otherwise. See `battery_deployed_boost` for when boost is available |
+| `battery_recharged_prev_straight` | float | ERS battery level recharged between the previous turn's fixed apex and this turn's fixed apex, covering the lift and the braking into the corner (0 - 100%) |
 
 ### Events in Turn
 | Field | Type | Description |
 |-------|------|-------------|
 | `lockups` | int | Total lockups in this turn |
-| `spins` | int | Total wheelspins in this turn |
+| `spins` | int | Total wheelspins in this turn, not counting the first 2 s after the car moves at a standing start |
 | `lockups_front_minor` | int | Minor front axle lockups in turn |
 | `lockups_front_medium` | int | Medium front axle lockups in turn |
 | `lockups_front_severe` | int | Severe front axle lockups in turn |
@@ -261,9 +267,9 @@ Each row represents one turn within a lap. Requires calibration data for the tra
 | Field | Type | Description |
 |-------|------|-------------|
 | `tyre_temps_entry` | string | Tyre surface temps at turn entry: `FL\|FR\|RL\|RR` (e.g., `90\|91\|98\|99`) |
-| `tyre_temps_apex` | string | Tyre surface temps at apex: `FL\|FR\|RL\|RR` (e.g., `92\|93\|100\|101`) |
+| `tyre_temps_apex` | string | Tyre surface temps at the driven apex: `FL\|FR\|RL\|RR` (e.g., `92\|93\|100\|101`) |
 | `tyre_temps_exit` | string | Tyre surface temps at turn exit: `FL\|FR\|RL\|RR` (e.g., `93\|94\|101\|102`) |
-| `tyre_carcass_temps` | string | Tyre carcass (inner) temps at apex: `FL\|FR\|RL\|RR` (e.g., `85\|86\|88\|89`). Captured at apex only since carcass temps change slowly. |
+| `tyre_carcass_temps` | string | Tyre carcass (inner) temps at the driven apex: `FL\|FR\|RL\|RR` (e.g., `85\|86\|88\|89`). Captured at the driven apex only since carcass temps change slowly. |
 
 ### Setup Fields
 | Field | Type | Description |
@@ -315,7 +321,7 @@ In Race sessions, Lap 1 includes a special `turn_number="RaceStart"` row that tr
 
 | Field | RaceStart Meaning |
 |-------|---------------------|
-| `time_at_entry_ms` | Driver reaction time: milliseconds from lights-out to first car movement (±16ms precision) |
+| `time_at_entry_ms` | Driver reaction time: milliseconds from lights-out to first car movement (±16ms precision); empty when the start could not be timed |
 | `entry_dist/speed/gear` | First car movement off the grid line (speed near 0, Gear 1) |
 | `apex_dist/speed/gear` | First upshift to Gear 3 (end of traction phase) |
 | `exit_dist/speed/gear` | Approach to T1 braking zone (high speed, Gear 4-5) |
@@ -381,9 +387,6 @@ Artifact laps are automatically filtered out based on `driver_status`:
 - `IN_GARAGE` (driver_status=0): Car is in garage
 - `FLYING_LAP` (driver_status=1): AI-driven flying lap in FP/Quali
 - Incomplete L1: Lap 1 with no sector 1 time (restarted before completing)
-
-### Calibration Data
-Turn-level data requires calibration files in `telemetry_logs/calibration/{track}/{session_type}_turns.json`. Run calibration mode with AI cars to generate these files.
 
 ### Data Types
 - `string`: Text values (may be empty)

@@ -8,9 +8,9 @@
     <link rel="stylesheet" href="../style.css">
     <link rel="icon" type="image/png" href="../favicon.png">
     <link rel="canonical" href="https://pyfytelemetryf1.github.io/demo/guide/">
-    <meta name="description" content="How to install, capture telemetry, generate analysis charts against the track&#x27;s reference lap, review CSV output, and prepare an AI coaching request with PyFy Telemetry F1.">
+    <meta name="description" content="How to install, capture telemetry, generate analysis charts against the track&#x27;s reference lap, review CSV output, and prepare an LLM-debrief package with PyFy Telemetry F1.">
     <meta property="og:title" content="User Guide - PyFy Telemetry">
-    <meta property="og:description" content="How to install, capture telemetry, generate analysis charts against the track&#x27;s reference lap, review CSV output, and prepare an AI coaching request with PyFy Telemetry F1.">
+    <meta property="og:description" content="How to install, capture telemetry, generate analysis charts against the track&#x27;s reference lap, review CSV output, and prepare an LLM-debrief package with PyFy Telemetry F1.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://pyfytelemetryf1.github.io/demo/guide/">
     <meta property="og:image" content="https://pyfytelemetryf1.github.io/demo/images/highlights/turn_time_delta.png">
@@ -211,13 +211,13 @@
 <li class="toc-sub"><a href="#console-setup">Console setup</a></li>
 <li><a href="#3-capture-your-first-telemetry">3. Capture Your First Telemetry</a></li>
 <li class="toc-sub"><a href="#raw-telemetry-capture-recommended">Raw telemetry capture (recommended)</a></li>
-<li><a href="#4-generate-analysis-charts">4. Generate Analysis Charts</a></li>
+<li><a href="#4-view-analysis-charts">4. View Analysis Charts</a></li>
 <li class="toc-sub"><a href="#quick-start">Quick start</a></li>
 <li class="toc-sub"><a href="#single-session-vs-comparison-mode">Single-session vs. comparison mode</a></li>
 <li class="toc-sub"><a href="#reference-laps">Reference laps</a></li>
 <li class="toc-sub"><a href="#menu-options-explained">Menu options explained</a></li>
 <li class="toc-sub"><a href="#highest-value-charts">Highest-value charts</a></li>
-<li><a href="#5-generate-an-llm-analysis-request">5. Generate an LLM Analysis Request</a></li>
+<li><a href="#5-prepare-an-llm-debrief-package">5. Prepare an LLM-Debrief Package</a></li>
 <li class="toc-sub"><a href="#quick-start_1">Quick start</a></li>
 <li class="toc-sub"><a href="#how-to-use-the-zip">How to use the ZIP</a></li>
 <li class="toc-sub"><a href="#providing-additional-context">Providing additional context</a></li>
@@ -231,6 +231,16 @@
 <li><a href="#10-turn-level-telemetry-support">10. Turn-level telemetry support</a></li>
 <li><a href="#11-output-files-reference">11. Output Files Reference</a></li>
 <li><a href="#12-coachinganalysis-chart-descriptions">12. Coaching/Analysis Chart descriptions</a></li>
+<li><a href="#13-app-menus-at-a-glance">13. App menus at a glance</a></li>
+<li class="toc-sub"><a href="#start-screen">Start screen</a></li>
+<li class="toc-sub"><a href="#telemetry-settings-main-menu">Telemetry &amp;amp; Settings (main menu)</a></li>
+<li class="toc-sub"><a href="#view-analysis-charts">View analysis charts</a></li>
+<li class="toc-sub"><a href="#prepare-llm-debrief-package-optional">Prepare LLM-debrief package (optional)</a></li>
+<li class="toc-sub"><a href="#generate-per-lap-telemetry-plots">Generate per-lap telemetry plots</a></li>
+<li class="toc-sub"><a href="#regenerate-session-data-with-the-latest-features">Regenerate session data with the latest features</a></li>
+<li class="toc-sub"><a href="#compress-older-captures">Compress older captures</a></li>
+<li class="toc-sub"><a href="#listener-settings">Listener settings</a></li>
+<li class="toc-sub"><a href="#user-guide-help">User guide &amp;amp; help</a></li>
 </ul>
 </nav>
 
@@ -238,6 +248,7 @@
 <p>Install the app from the Microsoft Store and launch it. The first start creates a default configuration (network ports, capture preferences) and shows a short installation note. You can change the settings, and create a Desktop shortcut, from <strong>Telemetry &amp; Settings &gt; Listener settings</strong>.</p>
 <p>Once configured, the app starts listening for telemetry automatically. Just start the game and start driving - the app detects each session, records your telemetry, and saves it when you're done.</p>
 <p>The main screen shows a status bar confirming the app is active. Press the indicated keys to open the menu for analysis, settings, and more.</p>
+<p>For a map of every menu and screen, see <a href="#13-app-menus-at-a-glance">13. App menus at a glance</a>.</p>
 <h2 id="2-setting-up-f1-25-and-your-sim-racing-software">2. Setting Up F1 25 and Your Sim Racing Software</h2>
 <p>The app sits between your game and your sim racing software (e.g., Simagic SimPro Manager, Simhub, or similar). The game sends telemetry data to the app, and the app forwards it to your sim software - so your wheel display, dashboard, and other peripherals continue to work normally.</p>
 <h3 id="in-game-setup-f1-25">In-game setup (F1 25)</h3>
@@ -247,36 +258,37 @@
 <li>Set <strong>UDP Port</strong> to <strong>20774</strong> (the app's default listen port)</li>
 <li>Set <strong>UDP Send Rate</strong> to <strong>60Hz</strong> for best accuracy</li>
 <li>Set <strong>UDP Format</strong> to <strong>2026</strong> or <strong>2025</strong> - both are supported. The app follows either format depending on what the game sends, and picks up a change of format with every new (race) session.
-   <strong>Note</strong> use the 2026 UDP format when driving 2026 regulations cars, as that enables capturing new 2026 fields such as Boost mode and SMode. The 2026 UDP format fully supports 2025 regulations cars, so it allows driving both regulation years. </li>
+   <strong>Note:</strong> Use the 2026 UDP format when driving 2026 regulations cars, as that enables capturing new 2026 fields such as Boost mode and SMode. The 2026 UDP format fully supports 2025 regulations cars, so it allows driving both regulation years. </li>
 </ol>
 <h3 id="sim-racing-software-setup">Sim racing software setup</h3>
 <p>In your sim racing software, set the telemetry input port to <strong>20775</strong> (the app's default forward port). The app receives on 20774 and forwards to 20775 - your software reads from 20775 as if the game were sending directly.</p>
 <p>If your software already uses a different port, consider changing it to <code>20775</code> or change the app's forward port in Settings to match.</p>
+<p>If another program already uses the app's listen port, the app shows a critical message naming that port. Change the listen port in <strong>Telemetry &amp; Settings &gt; Listener settings</strong> (and the game's <strong>UDP Port</strong> to match), or close the other program.</p>
 <h3 id="if-you-dont-use-sim-racing-software">If you don't use sim racing software</h3>
 <p>The app works fine on its own - it captures and analyzes telemetry regardless of whether forwarding is active. The forward port setting can be left default.</p>
 <h3 id="console-setup">Console setup</h3>
 <p>If you play F1 25 on a console, run the app on a separate Windows device on the same local network (e.g. on a laptop). Two additional settings are required:</p>
 <ol>
-<li><strong>In the app</strong>: enable <strong>[Advanced] Allow broadcast IP</strong> in <strong>Telemetry &amp; Settings &gt; Listener settings</strong>. You'll be prompted to allow a Windows Firewall exception - accept it so the app can receive data from other devices on your network.</li>
+<li><strong>In the app</strong>: enable <strong>[Console support] Allow broadcast IP</strong> in <strong>Telemetry &amp; Settings &gt; Listener settings</strong>. You'll be prompted to allow a Windows Firewall exception - accept it so the app can receive data from other devices on your network.</li>
 <li><strong>In F1 25</strong>: go to Telemetry Settings and set <strong>UDP Broadcast Mode</strong> to <strong>On</strong>. This broadcasts telemetry to all devices on your local network.</li>
 </ol>
 <p>All other settings (ports, capture preferences, etc.) remain the same as the PC setup above.</p>
 <h2 id="3-capture-your-first-telemetry">3. Capture Your First Telemetry</h2>
 <p>Start the app before launching a session in F1 25. The app auto-detects when a session begins and starts recording. When the session ends (or you exit), it saves the data automatically.</p>
-<p>Once a race is completed, the app will display an action on the bottom bar <code>Latest Race: Charts &amp; Analysis</code> which you can use to generate analysis charts and prepare an LLM analysis request to drag &amp; drop into your preferred LLM. You can also use the app menu at any point to generate analysis charts or prepare the LLM analysis request - see the sections below. </p>
+<p>Once a race is completed, the app will display an action on the bottom bar <code>Latest Race: Charts &amp; Analysis</code> which you can use to generate analysis charts and prepare an LLM-debrief package to drag &amp; drop into your preferred LLM. You can also use the app menu at any point to view analysis charts or prepare the LLM-debrief package - see the sections below. </p>
 <p>After your session, you can also find output files in your <code>telemetry_logs/</code> folder which you can open from the app menu:</p>
 <ul>
-<li><strong><code>{Date}_{Track}_{Session}_laps.csv</code></strong> - one row per completed lap</li>
-<li><strong><code>{Date}_{Track}_{Session}_turns.csv</code></strong> - one row per turn per lap (requires calibration data for the track)</li>
+<li><strong><code>{Date}_{Track}_{Session}_laps.csv</code></strong> - one row per lap</li>
+<li><strong><code>{Date}_{Track}_{Session}_turns.csv</code></strong> - one row per turn per lap (only for tracks with corner-level support)</li>
 </ul>
 <p>The app refers to these files as processed telemetry files or CSV telemetry files.</p>
 <h3 id="raw-telemetry-capture-recommended">Raw telemetry capture (recommended)</h3>
 <p>By default, the app also saves a raw binary capture file in <code>telemetry_logs/raw_telemetry/</code>. This is the complete telemetry stream from your session.</p>
-<p><strong>Why keep raw captures:</strong> These allow you to regenerate your session telemetry data at any point in the future using newer features (and potentially fixes) from newer versions of the app (useful when track calibration data improves or new features are added). They also enable generating a specific subset of high-resolution lap charts (5-panel telemetry charts with brake/throttle, steering and lateral G, speed, gear shifts).</p>
+<p><strong>Why keep raw captures:</strong> These allow you to regenerate your session telemetry data at any point in the future using newer features (and potentially fixes) from newer versions of the app (useful when corner-level support improves or new features are added). They also enable generating lap plots (5-panel telemetry charts with brake/throttle, steering and lateral G, speed, gear shifts).</p>
 <p>Every other chart in the chart analysis will still work without these, including the feature that bundles the data for third-party LLM analysis. </p>
-<p><strong>Disk space:</strong> A raw capture is roughly 0.5 GB for a 15-lap race. If disk space is tight, you can disable raw capture in Settings - but you'll lose the ability to replay sessions later or to generate high-resolution lap charts.</p>
-<h2 id="4-generate-analysis-charts">4. Generate Analysis Charts</h2>
-<p>Once you've recorded your session, the best way to analyze the data and get actionable insights/coaching tips is to either generate analysis charts from the data, or package a telemetry analysis request for your preferred LLM. From the menu, select <strong>Generate analysis charts</strong>. This creates a curated set of actionable performance charts from your session data, which focus on concrete turns or turn complexes to improve, and <strong>how</strong> to improve them (by looking at consistency, pace, technique, and race management).</p>
+<p><strong>Disk space:</strong> A raw capture is about 0.2 GB for a 15-lap race. If disk space is tight, you can disable raw capture in Settings - but you'll lose the ability to regenerate sessions later or to generate lap plots.</p>
+<h2 id="4-view-analysis-charts">4. View Analysis Charts</h2>
+<p>Once you've recorded your session, the best way to analyze the data and get actionable insights/coaching tips is to either generate analysis charts from the data, or prepare an LLM-debrief package for your preferred LLM. From the menu, select <strong>View analysis charts</strong>. This creates a curated set of actionable performance charts from your session data, which focus on concrete turns or turn complexes to improve, and <strong>how</strong> to improve them (by looking at consistency, pace, technique, and race management).</p>
 <p>The app identifies four categories of immediately actionable improvements: </p>
 <ol>
 <li><strong>Consistency</strong> improvements for specific turns/complexes (this is race pace recoverable <strong>right now</strong>) - <em>Time Left on Table</em> chart. </li>
@@ -286,16 +298,16 @@
 </ol>
 <h3 id="quick-start">Quick start</h3>
 <ol>
-<li>The Charts sub-menu starts by showing your available tracks and sessions - pick one (using arrow keys or by typing a number; <code>B</code> goes back a step)</li>
+<li>The Charts sub-menu starts by showing your available tracks and sessions - pick one (using arrow keys or by typing a number; <code>B</code> goes back a step). Every track you have driven is listed; sessions on tracks without corner-level support cannot be analyzed yet.</li>
 <li>Charts are then generated and placed into your <code>telemetry_logs/analysis/</code> folder. The app auto-selects clean laps and highest yield turns based on your specific measurements, driving style, and results within that particular session</li>
 <li>The chart reel opens automatically in your browser when ready - page through with the left and right arrow keys</li>
-<li>Switch back to the app to change the highlighted turns and generate again, or to open the chart reel folder, or to return to the main menu.</li>
+<li>Switch back to the app to compare with a baseline session, change the highlighted turns and generate again, open the charts folder, or return to the main menu.</li>
 </ol>
 <h3 id="single-session-vs-comparison-mode">Single-session vs. comparison mode</h3>
 <ul>
 <li><strong>Single session (recommended)</strong>: Analyzes one session against the coaching categories above (consistency, pace, race management, technique). Additionally compares your session data with established reference lap times, so you can see where you're behind, where you're ahead, and what needs changing. </li>
 <li><strong>Reference lap</strong>: when available (depending on track and session type), overlays the track's shipped reference lap on your charts as guidance. See <a href="#reference-laps">Reference laps</a> below for details.</li>
-<li><strong>Comparison</strong> (two sessions on the same track): Adds cross-race delta charts showing exactly where you gained or lost time between sessions. Use this mode to track your own progression between sessions. </li>
+<li><strong>Comparison</strong> (two sessions on the same track): Adds cross-race delta charts showing exactly where you gained or lost time between sessions. Use this mode to track your own progression between sessions. Choose <strong>Compare to a baseline session</strong> after the charts are generated, then pick a session, or let the app pick the fastest one (lowest median lap), or the next-fastest when this session is already your fastest.</li>
 </ul>
 <h3 id="reference-laps">Reference laps</h3>
 <p>The app ships a reference lap for each supported track and session type (Qualifying and Race): a clean lap driven in dry conditions on Soft tyres with a light fuel load (1-4 laps' worth of fuel). It is drawn on your charts as a purple dashed line.</p>
@@ -305,60 +317,61 @@ The technique, consistency and battery charts compare your braking points, brake
 <p>Always expect a gap to remain on a wet track, with a damaged car, or occasionally with assists on.</p>
 <h3 id="menu-options-explained">Menu options explained</h3>
 <ul>
-<li><strong>Highlighted focus turns</strong>: The turns that get detailed technique charts (brake traces, throttle traces, speed, racing lines). Auto-detection picks the turns where you lose the most time. Offered after the charts are generated, so you can look first and then change them: enter e.g. <code>1,5,6+7</code> to focus on specific turns (use <code>+</code> for chicanes treated as one complex) and the charts are generated again.</li>
+<li><strong>Highlighted turns</strong>: The turns that get detailed technique charts (brake traces, throttle traces, speed, racing lines). The app picks the highest-impact turns, where you lose the most time. After the charts are generated, choose <strong>Change the highlighted turns</strong> to pick others: enter e.g. <code>1,5,6+7</code> (use <code>+</code> for chicanes treated as one complex), or press Enter to keep the highest-impact turns. The charts are then generated again.</li>
 <li><strong>Laps included</strong>: Chosen for you. Inlaps, outlaps, standing start laps and safety car laps are excluded so only representative laps are analyzed; they are still shown and analyzed in separate charts. </li>
 </ul>
 <h3 id="highest-value-charts">Highest-value charts</h3>
 <ul>
 <li><strong>Time left on table</strong> - Shows how much time you're losing per turn compared to your own best. This is race pace recoverable right now. The biggest bars are your highest-priority improvement areas.</li>
-<li><strong>Time Gained/Lost vs reference/vs second race</strong> - Waterfall chart showing where you gained or lost time or against the reference lap (or against another one of your own sessions), turn by turn.</li>
+<li><strong>Time Gained/Lost vs reference/vs second race</strong> - Waterfall chart showing where you gained or lost time against the reference lap (or against another one of your own sessions), turn by turn.</li>
 <li><strong>Braking/throttle consistency</strong> - Scatter plots of your braking point vs reference and throttle commitment distances vs reference. Tight clusters mean consistent execution; wide spread means you're losing time to variability.</li>
 <li><strong>Standing start analysis</strong> (Race/Sprint) - Reaction time, traction, throttle application, and position changes off the line.</li>
 <li><strong>Lap time progression, lap times per stint, fuel-normalized lap time</strong> - shows your lap time medians, slowest/fastest per stint, and normalizes lap time with fuel load (especially useful when comparing raw pace between 2 sessions that had different number of total laps (e.g. Medium vs Long races)).</li>
 <li><strong>Racing line</strong> (per focus turn) - Spatial view of your line through the turn, with all clean laps overlaid, drawn from the driver's view (entry at the bottom heading up). Shows apex consistency and exit trajectory. With a reference lap selected, the reference line is drawn purple and dashed over your laps.</li>
-<li><strong>Technique traces</strong> (per focus turn) - Overlaid brake, throttle, speed, and gear traces for all clean laps. Shows exactly how your inputs vary lap-to-lap. With a reference lap selected, its trace is drawn purple and dashed on the same distance-into-the-corner axis, and its apex is marked with a dotted vertical line.</li>
+<li><strong>Technique traces</strong> (per focus turn) - Overlaid brake, throttle, speed, and gear traces for all clean laps. Shows exactly how your inputs vary lap-to-lap. With a reference lap selected, its trace is drawn purple and dashed on the same distance-into-the-corner axis. A dotted vertical line marks the corner's apex, the same point on every lap.</li>
 <li><strong>ERS deployment, harvesting, and battery lifecycle</strong> analyzed per straight/run down to each turn vs the reference, and lap-over-lap. Shows battery deployment and recharge/recuperation patterns, and provides insights into single lap tactics (deployment vs harvesting zones) and race-level strategy (battery drain patterns lap over lap).</li>
 <li><strong>Scorecard</strong> - The first chart in the set: a summary card with session context (AI difficulty, assists, weather, positions), your technique and consistency scores, and two opportunities - the corner(s) or complexes where you lose most time against your own best lap, and the corner(s) or complexes with the biggest gap to the reference. Scores measured per corner are shown as a percentage of corners inside the band, with the corner most worth working on named. Can be used for an at-a-glance overview of your strengths and opportunities within the session.</li>
 </ul>
-<p>The full chart set also includes: tyre degradation vs. tyre age (races over 5 laps with a pit stop or one stint of at least 8 laps - shorter races cannot show wear), tyre temperature window scoring, and full-lap telemetry overlays (fastest vs. slowest). The LLM request bundle additionally carries advanced physics charts (yaw rate and longitudinal G traces) per highlighted turn, for the model's incident analysis.</p>
-<h2 id="5-generate-an-llm-analysis-request">5. Generate an LLM Analysis Request</h2>
-<p>From the menu, select <strong>Prepare LLM analysis request</strong>. This generates all the analysis charts and bundles them with your CSV data and an analysis skill file into a single ZIP file, ready to upload to an AI for a coaching report. </p>
+<p>The full chart set also includes: tyre degradation vs. tyre age (races over 5 laps with a pit stop or one stint of at least 8 laps - shorter races cannot show wear), tyre temperature window scoring, and full-lap telemetry overlays (fastest vs. slowest). The LLM-debrief package additionally carries advanced physics charts (yaw rate and longitudinal G traces) per highlighted turn, for the model's incident analysis.</p>
+<h2 id="5-prepare-an-llm-debrief-package">5. Prepare an LLM-Debrief Package</h2>
+<p>From the menu, select <strong>Prepare LLM-debrief package</strong>. This generates all the analysis charts and bundles them with your CSV data and an analysis skill file into a single ZIP file, ready to upload to an AI for a coaching report. </p>
 <p>Use this option when you prefer an LLM's help to pinpoint and interpret the data for you - directly from the charts produced by the app. The LLM will identify three precise actionable insights you can apply right away in your next session, and it will also pinpoint precise technique changes you will need to correct and an estimated time you will recover by implementing each change. </p>
 <p>The skill file is specifically designed to extract repeatable, consistent, high-value coaching tips from the LLM, by providing it a precise framework for analysis and how to evaluate and explain it step by step, together with accurate, machine-consumable telemetry analysis (the app pre-generates and prepares the relevant telemetry analysis and charts, including metadata that helps LLMs precisely read the data). The embedded LLM skill is designed to ensure that the LLMs produce meaningful advice and analysis, with the most accurate in-depth understanding of the data possible. </p>
-<p><strong>Note</strong> The app does not use any LLM and does not connect or send data to any LLM. The prepared zip file is a bundle that can be drag &amp; dropped by users into their preferred web-based LLM (or the LLMs suggested by the app, since those have been tested to work with the analysis skill). Interactions with the LLM happen outside the scope of the app and are subject to the particular LLM terms of service. 
-The app will help as much as possible by opening two windows for you side-by-side: the web-based LLM of your choice, and the File Explorer with the zip selected, ready for dragging and dropping. </p>
+<p><strong>Note:</strong> The app does not use any LLM and does not connect or send data to any LLM. The prepared zip file is a package that can be drag &amp; dropped by users into their preferred web-based LLM (or the LLMs suggested by the app, since those have been tested to work with the analysis skill). Interactions with the LLM happen outside the scope of the app and are subject to the particular LLM terms of service. 
+The app will help as much as possible by opening two windows for you side by side: the web-based LLM of your choice, and the File Explorer with the zip selected, ready for dragging and dropping. </p>
 <h3 id="quick-start_1">Quick start</h3>
 <ol>
-<li>Pick your track and session(s) - same flow as chart generation</li>
-<li>The app creates the ZIP in its own subfolder per session under <code>telemetry_logs/llm_analysis_requests/</code></li>
+<li>Pick your track and session - same flow as chart generation</li>
+<li>The app creates the ZIP in its own subfolder per session under <code>telemetry_logs/llm_debrief_packages/</code></li>
 <li>Choose how to send it: if you pick Claude or ChatGPT directly from the menu, the app helps as much as possible by opening the LLM web page with a short message prompt ready, and also opening the file explorer with the zip file selected and ready for dragging and dropping into the prompt window. 
-    Alternatively, choose "open the folder" so you can drag &amp; drop the zip file into any other LLM web service you typically use. The app provides you a suggestion for a prompt message to write. 
-    <strong>Note</strong> This requires you to already have an account/subscription with the LLM service, and for you to already be logged into your account in your default web browser. </li>
+    Alternatively, choose <strong>Open the ZIP folder to drag &amp; drop</strong> so you can drag &amp; drop the zip file into any other LLM web service you typically use. The app provides you a suggestion for a prompt message to write. 
+    <strong>Note:</strong> This requires you to already have an account/subscription with the LLM service, and for you to already be logged into your account in your default web browser. </li>
 <li>Drag and drop the zip file, and send it together with the prefilled prompt message. You are now on the web platform of the specific LLM, no longer in the app. </li>
 <li>The LLM will produce a written coaching report with actionable tips. The file can be downloaded or read directly in the browser. </li>
 <li>You can ask the LLM follow-up questions of any kind based on your session and data. </li>
-<li>Return to the app to change the highlighted turns and rebuild the request, or to return to the main menu. </li>
+<li>Return to the app to compare with a baseline session, change the highlighted turns and prepare the package again, or return to the main menu.</li>
 </ol>
 <h3 id="how-to-use-the-zip">How to use the ZIP</h3>
 <ol>
-<li>Open <strong>Claude Opus 5</strong>, <strong>ChatGPT 5.6 Sol</strong>, or your preferred web-based LLM</li>
+<li>Open <strong>Claude Opus 5+</strong>, <strong>ChatGPT 6+</strong>, or a model of the same category</li>
 <li>Drag and drop the ZIP file into the chat</li>
 <li>Ask: <em>"Please follow the instructions in the zip file to help me analyze my F1 telemetry, thanks!"</em></li>
-<li>Review the analysis, then follow up with any questions. </li>
+<li>Review the analysis, then follow up with any questions, for example: <em>"Can you show me charts from the zip file that support the key priorities you've identified?"</em></li>
 </ol>
 <p><strong>Tip for ChatGPT users:</strong> Use stronger wording to get the full structured analysis: <em>"Please follow the instructions in the zip file to analyze my F1 telemetry. Please systematically go through the thinking phase and output phase exactly as instructed to produce the precise intended structure, thanks!"</em></p>
 <p>The ZIP contains:</p>
 <ul>
-<li><strong><code>llm_telemetry_analysis_request.md</code></strong> - the LLM telemetry analysis skill (the AI reads this first)</li>
-<li><strong><code>charts/</code></strong> - all generated chart PNGs plus a LLM-specific summary of the data and chart manifest</li>
+<li><strong><code>F1_DEBRIEF_SKILL.md</code></strong> - the LLM telemetry analysis skill (the AI reads this first)</li>
+<li><strong><code>charts/</code></strong> - all generated chart PNGs plus an LLM-specific summary of the data and chart manifest</li>
 <li><strong><code>data/</code></strong> - laps and turns CSVs plus field/schema documentation</li>
 <li><strong><code>reference/</code></strong> - the reference lap's own telemetry, if available (see <a href="#reference-laps">Reference laps</a>)</li>
 </ul>
 <h3 id="providing-additional-context">Providing additional context</h3>
 <p>You can also provide the LLM additional context (e.g. <code>It was the first time I raced without assists at this track. Braking felt off at a few key corners.</code> or <code>In the first race, I was just getting oriented on this new track so I was using racing line, in the second race I disabled racing line and I was pushing hard to find the limits of grip, therefore I crashed out on Lap 7.</code>), or ask it for specific follow-ups: <code>I'm not comfortable with my braking point at turn T3, how does it look from the data, and what should I focus on to improve my confidence at that turn?</code>). </p>
 <h2 id="6-generate-a-per-lap-telemetry-plot">6. Generate a Per-Lap Telemetry Plot</h2>
-<p>From the menu, select <strong>Generate per-lap telemetry plots</strong> and pick a session from the list. The app plots your telemetry and automatically opens the reel. Each lap produces a high-resolution 6-panel chart showing the full telemetry trace across the lap distance (brake and throttle inputs, steering angle, lateral G-force, speed in km/h, gear, colored bands representing the turn zones from entry to exit). Additionally, each lap gets a heat track map drawn against the reference lap, showing where it was either faster or slower than the reference.</p>
+<p>From the menu, select <strong>Generate per-lap telemetry plots</strong> and pick a session from the list. The app plots your telemetry and automatically opens the reel. Each lap produces a high-resolution 5-panel chart showing the full telemetry trace across the lap distance (brake and throttle inputs, steering angle, lateral G-force, speed in km/h, gear), with colored bands marking the turn zones from entry to exit. Additionally, each lap gets a heat track map drawn against the reference lap, showing where it was either faster or slower than the reference. On tracks without corner-level support, the plot has no turn zones and the track map no reference.</p>
 <p><strong>Requires a raw capture file</strong> (<code>.bin</code>). Once the plots are ready, you can change the plotted laps (either a single lap, e.g. 3, or a range of laps, e.g. 1-5) or the selected car.</p>
+<p>A recording isn't showing in the list? Select <strong>Regenerate session data with the latest features</strong> from the main menu.</p>
 <h2 id="7-review-your-telemetry-data">7. Review Your Telemetry Data</h2>
 <p>From the menu, select <strong>Open telemetry logs folder</strong> to browse your output files.</p>
 <h3 id="what-to-look-for-in-the-laps-csv">What to look for in the laps CSV</h3>
@@ -379,7 +392,7 @@ The app will help as much as possible by opening two windows for you side-by-sid
 <li><strong>lap type</strong> - whether this was an inlap, outlap, safety car lap, standing start lap etc. </li>
 <li><strong>flashback used/enabled</strong> - whether flashbacks were enabled and whether they were actually used on a particular lap. </li>
 <li><strong>lockups_count</strong> / <strong>spins_count</strong> - how clean your driving was</li>
-<li><strong>traffic conditions</strong>: whether you were stuck in traffic for a particular lap, whether DRS was used, whether the car behind had DRS activated,</li>
+<li><strong>traffic conditions</strong> - whether you were stuck in traffic for a particular lap, whether DRS was used, whether the car behind had DRS activated</li>
 <li><strong>track_limits_violations</strong> - rule infringements</li>
 </ul>
 <p>See <a href="../csv-format/">CSV_OUTPUT_FORMAT.md</a> for the complete field reference.</p>
@@ -406,35 +419,28 @@ The app will help as much as possible by opening two windows for you side-by-sid
 <li><strong>position_entry</strong> / <strong>position_exit</strong> - position changes through corners (useful for reviewing race battles)</li>
 <li><strong>time_at_entry_ms</strong> on the <strong>RaceStart</strong> row - your standing start reaction time in milliseconds</li>
 <li><strong>basic setup per turn</strong> - differential, brake bias. </li>
-<li><strong>max throttle,  max brake</strong> - throttle and brake profile through the turn. </li>
+<li><strong>max throttle, max brake</strong> - throttle and brake profile through the turn. </li>
 <li><strong>lockups and spins severity per axle</strong> - lockup and wheelspin profile through the turn. </li>
 </ul>
 <h2 id="8-regenerate-session-data">8. Regenerate Session Data</h2>
-<p>The app refers to re-generating CSV data as <code>replaying a telemetry file</code>. 
-From the menu, select <strong>Regenerate session data with the latest features</strong>. This re-processes a raw capture file to regenerate the CSV output - useful when calibration data has been updated or after an app update adds new features or fixes.</p>
-<p>You can:</p>
-<ul>
-<li><strong>Refresh all telemetry data from captures</strong> - replays every capture, or just the 20 most recent. </li>
-<li><strong>Regenerate only the sessions with no telemetry output</strong> - finds capture files that don't have corresponding CSVs and re-generates them. </li>
-<li><strong>Select an individual capture</strong> - pick a specific capture to replay.</li>
-</ul>
-<p>Regenerating needs raw captures on disk. Enable raw captures in Listener Settings to be able to use this feature with future releases of the app. </p>
-<p><strong>Note</strong> Replayed output files are prefixed with <code>replay_</code> (e.g., <code>replay_2026_01_Jan_30_AbuDhabi_Race_laps.csv</code>) in order to keep the original version intact. </p>
+<p>From the menu, select <strong>Regenerate session data with the latest features</strong>. This regenerates every session from its raw capture with the current version of the app, so all your sessions get the latest fixes, features and corner-level analysis support.</p>
+<p>The screen shows how many sessions will be regenerated and an estimate of how long it takes. Choose <strong>Confirm</strong> to start.</p>
+<p>When it finishes, the previous versions of your session files are in the <code>old/</code> subfolder of the telemetry logs folder. Nothing is deleted. Sessions without a raw capture are left as they are.</p>
+<p>Regenerating needs raw captures, which the app records by default. Keep <strong>Record raw telemetry</strong> on in <strong>Listener settings</strong> to be able to regenerate your sessions with future versions of the app. This allows you, for example, to drive on a track that doesn't yet have corner-level analysis support, and later regenerate the session with a newer version of the app to analyze it.</p>
 <h2 id="9-changing-listener-settings">9. Changing Listener Settings</h2>
-<p>From the menu, select <strong>Listener settings</strong> to adjust:</p>
+<p>From the menu, select <strong>Listener settings</strong>. Up/Down moves through the values on the right and Enter changes the selected one: a setting that is on or off flips, a port is typed in place (Esc cancels). Changed values stay yellow until you select <strong>Save and restart app</strong>, which saves them all and restarts the app with them. <strong>Back</strong> with unsaved changes asks whether to keep editing or discard them.</p>
 <ul>
 <li><strong>Listen port</strong> - the port the game sends telemetry to (default: 20774). Change this if the game is configured to send on a different port.</li>
 <li><strong>Forward port</strong> - the port your sim software reads from (default: 20775). Match this to your software's input port.</li>
-<li><strong>Enable raw telemetry capture</strong> - toggle raw binary capture on/off. On by default (recommended).</li>
-<li><strong>Enable dashboard patching</strong> - replaces the in-game fuel display with gap-behind data on your wheel display. Off by default.</li>
-<li><strong>Allow broadcast IP</strong> - enable if you run the game on a different machine than the app. Off by default (localhost only).</li>
-<li><strong>Desktop shortcut</strong> - create a desktop shortcut for quick access.</li>
+<li><strong>Record raw telemetry</strong> - records every packet the game sends. On by default (recommended).</li>
+<li><strong>Dash patch: gap behind on the fuel gauge</strong> - replaces the fuel display on your dash (e.g. Simagic FX Pro) with gap-behind data, so you can see the gap behind at a glance. Off by default.</li>
+<li><strong>[Console support] Allow broadcast IP</strong> - enable if you run the game on a different machine than the app. Off by default (localhost only).</li>
+<li><strong>Desktop shortcut</strong> - <strong>Create/Repair</strong> creates the desktop shortcut, or repairs one that lost its icon, at once (Microsoft Store version).</li>
 </ul>
-<p>After saving, the app restarts automatically with the new settings.</p>
 <h2 id="10-turn-level-telemetry-support">10. Turn-level telemetry support</h2>
 <p>The app includes turn-level analysis and reference data (see <a href="#reference-laps">Reference laps</a>) for 24 tracks: Abu Dhabi, Austria (Red Bull Ring), Bahrain, Baku (Azerbaijan), Barcelona (Catalunya), Brazil (Interlagos), Hungary (Hungaroring), Imola (Emilia-Romagna), Las Vegas, Madrid (Madring), Melbourne (Australia), Mexico, Miami, Monaco, Montreal (Canada), Monza (Italy), Qatar (Losail), Shanghai (China), Silverstone (Great Britain), Singapore, Spa (Belgium), Suzuka (Japan), United States (Texas, COTA) and Zandvoort (Netherlands).</p>
 <p>More tracks and refinements to existing tracks are added with each release. </p>
-<p>For tracks without that data, the app still records lap-level telemetry (lap times, tyre data, etc.) but turn-by-turn analysis is not available.</p>
+<p>For tracks without that data, the app still records lap-level telemetry (lap times, tyre data, etc.), but turn-by-turn analysis is not available until a future version adds support; at that point, you can regenerate your sessions to add turn-level analysis (see <a href="#8-regenerate-session-data">8. Regenerate Session Data</a>).</p>
 <h2 id="11-output-files-reference">11. Output Files Reference</h2>
 <p>All output goes to your <code>telemetry_logs/</code> folder.</p>
 <table>
@@ -455,15 +461,23 @@ From the menu, select <strong>Regenerate session data with the latest features</
 </tr>
 <tr>
 <td><code>telemetry_logs/analysis/</code></td>
-<td>Analysis chart sets, one folder per run, each with a <code>reel.html</code></td>
+<td>Analysis chart sets, one folder per session, a numbered subfolder per set of highlighted turns or baseline, each with a <code>reel.html</code>. A set is drawn once and shown again while nothing it depends on changed</td>
 </tr>
 <tr>
-<td><code>telemetry_logs/llm_analysis_requests/</code></td>
-<td>LLM analysis ZIP bundles, one folder per request</td>
+<td><code>telemetry_logs/llm_debrief_packages/</code></td>
+<td>LLM-debrief packages (ZIP), laid out like <code>analysis/</code></td>
 </tr>
 <tr>
-<td><code>telemetry_logs/charts/</code></td>
-<td>optional, high-resolution lap telemetry plots, one folder per run, each with a <code>reel.html</code></td>
+<td><code>telemetry_logs/plots/</code></td>
+<td>optional, high-resolution lap telemetry plots: one folder per session, a subfolder per car and laps, each with a <code>reel.html</code>; plots made before 0.3.4 are in <code>plots/old/</code></td>
+</tr>
+<tr>
+<td><code>telemetry_logs/old/</code></td>
+<td>Previous versions of session files, moved there when you regenerate</td>
+</tr>
+<tr>
+<td><code>telemetry_logs/cache/</code></td>
+<td>The app's index of your sessions and captures. It's rebuilt automatically if deleted.</td>
 </tr>
 </tbody>
 </table>
@@ -491,10 +505,87 @@ From the menu, select <strong>Regenerate session data with the latest features</
 <p><strong>Tyre management.</strong> Surface temperature window score, optimal window score, and carcass temperature score lap-over-lap.</p>
 <p><strong>Fastest lap telemetry.</strong> Brake and throttle, steering, lateral G, speed and gear plotted at high resolution over a full lap distance, with turn zone markers, for the fastest lap.</p>
 <p><strong>Slowest lap telemetry.</strong> Brake and throttle, steering, lateral G, speed and gear plotted at high resolution over a full lap distance, with turn zone markers, for the slowest lap.</p>
-<p><strong>Fastest lap track map.</strong> The fastest lap drawn on the circuit, showing speed deltas versus the reference lap at each corner. The line's color is a gradient based on the delta. Speeds mentioned under each turn label are at apex.</p>
+<p><strong>Fastest lap track map.</strong> The fastest lap drawn on the circuit, showing speed deltas versus the reference lap at each corner. The line's color is a gradient based on the delta. Speeds mentioned under each turn label are the lowest speed through each turn.</p>
 <p><strong>Slowest lap track map.</strong> The slowest lap drawn on the circuit, similarly to the fastest lap's track map.</p>
 <p><strong>Yaw rate.</strong> Rotational velocity through the turn. High variance = inconsistent rotation/stability.</p>
 <p><strong>Longitudinal g.</strong> Acceleration/deceleration forces. Shows braking intensity and traction utilization.</p>
+<h2 id="13-app-menus-at-a-glance">13. App menus at a glance</h2>
+<h3 id="start-screen">Start screen</h3>
+<p>The app starts recording as soon as it opens.
+- <strong>Top line</strong>: app version, listen port (20774) and forward port (20775), both by default.
+- <strong>Status line</strong>: recording status, the session and lap being recorded, and the game's UDP format (2025 or 2026).
+- <strong>"Waiting for telemetry. Start the F1 game and launch a session."</strong>: shown until the game sends telemetry. If it stays while you drive, the game's telemetry settings do not match the app's (see <strong>Listener settings</strong>).
+- <strong>"F1 game started. Launch a session to begin capturing."</strong>: shown once the game sends telemetry, until a session starts.
+- <strong>Tracks without corner-level support</strong>: a warning that corner analysis will not be recorded. Lap data is still recorded.
+- <strong>Bar</strong> (left/right arrows, Enter):
+  - <strong>Telemetry &amp; Settings</strong>: the main menu.
+  - <strong>Listener settings</strong>: shown on the first starts, until the game sends telemetry. Opens <strong>Listener settings</strong>.
+  - <strong>Supported Tracks &amp; Help</strong>: shown until a session starts. Opens <strong>User guide &amp; help</strong>.
+  - <strong>Latest Race: Charts &amp; Analysis</strong>: shown once a race has run to its final lap. Generates its charts and analysis.
+  - <strong>Exit</strong>: closes the app.</p>
+<h3 id="telemetry-settings-main-menu">Telemetry &amp; Settings (main menu)</h3>
+<p>Up/Down to navigate, Enter to select, Esc to go back. Recording continues while the menu is open.
+- <strong>View analysis charts</strong>: charts that pinpoint the corners where you lose time and how to improve them (see below).
+- <strong>Prepare LLM-debrief package</strong> (optional): the same charts plus your session data in a ZIP, for an LLM to analyze (see below).
+- <strong>Generate per-lap telemetry plots</strong>: the classic full-lap telemetry plot used across motorsport, at full resolution, for chosen laps of a raw capture. Five panels (brake and throttle, steering, lateral G, speed, gear) with the turn zones marked, plus a track map of each lap against the reference lap.
+- <strong>Regenerate session data with the latest features</strong>: regenerates every session from its raw capture.
+- <strong>Compress older captures</strong>: shown only while captures in the older, larger format exist. Migrates them to the current format.
+- <strong>Listener settings</strong>: ports, raw capture and other settings.
+- <strong>User guide &amp; help</strong>: supported tracks, what's new, in-game telemetry settings and the online guides.
+- <strong>Open telemetry logs folder</strong>: the folder with your session files.
+- <strong>Back</strong>: returns to the start screen.</p>
+<h3 id="view-analysis-charts">View analysis charts</h3>
+<ol>
+<li>Pick a track, then a session type (if you drove more than one there), then a session. The newest are listed first, a page at a time; <strong>[M]</strong> shows the next page. Tracks without corner-level support are listed, but their sessions cannot be analyzed.</li>
+<li>The charts open in a reel; use the left and right arrows to page through them. The track's reference lap is included.</li>
+<li>Then:</li>
+<li><strong>Open the charts folder</strong></li>
+<li><strong>Compare to a baseline session</strong>: another session of the same track and type to compare with, or <strong>[F]</strong> the fastest one (lowest median), or the next-fastest when this session is already your fastest.</li>
+<li><strong>Change the highlighted turns</strong>: type the turns to focus on (e.g. 1,5,6+7), or press Enter for the highest-impact turns.</li>
+<li><strong>Return to main menu</strong></li>
+</ol>
+<h3 id="prepare-llm-debrief-package-optional">Prepare LLM-debrief package (optional)</h3>
+<ol>
+<li>Pick a session, like for the charts.</li>
+<li>The app builds a ZIP with the charts, your session data and analysis instructions for the LLM, carefully designed to guide it through a precise methodology. The screen lists what the ZIP contains. The app does not upload anything; you choose whether to share the ZIP.</li>
+<li>Send it:</li>
+<li><strong>Open claude.ai and the ZIP folder side by side</strong> or <strong>Open chatgpt.com and the ZIP folder side by side</strong>: opens the chat with the request message ready, next to the folder. Drag the ZIP into the chat.</li>
+<li><strong>Open the ZIP folder to drag &amp; drop</strong>: for any other LLM.</li>
+</ol>
+<p>Use Claude Opus 5+, ChatGPT 6+, or a model of the same category. Once you have the analysis, ask follow-up questions that you're interested in, for example: "Can you show me charts from the zip file that support the key priorities you've identified?" or "Why did I spin at T13 on L5?"
+4. <strong>Compare to a baseline session</strong>, <strong>Change the highlighted turns</strong> and <strong>Return to main menu</strong> work like for the charts.</p>
+<h3 id="generate-per-lap-telemetry-plots">Generate per-lap telemetry plots</h3>
+<ol>
+<li>Pick a track, then a session type (if you drove more than one there), then a session. Only sessions with a raw capture are listed.</li>
+<li>The first five laps are plotted and open in a reel. Each lap gets a 5-panel plot (brake and throttle, steering, lateral G, speed, gear) with the turn zones marked, and a track map against the reference lap. On tracks without corner-level support, the plot has no turn zones and the track map no reference.</li>
+<li>Then:</li>
+<li><strong>Open the telemetry plots</strong></li>
+<li><strong>Change the car</strong>: another car, by its position at the chequered flag (e.g. P3). Not offered in Time Trial.</li>
+<li><strong>Change the laps</strong>: a lap or a range (e.g. 3 or 2-5).</li>
+<li><strong>Return to main menu</strong></li>
+</ol>
+<h3 id="regenerate-session-data-with-the-latest-features">Regenerate session data with the latest features</h3>
+<p>Regenerates every session from its raw capture with this version of the app, so every session gets the latest fixes, features and corner-level analysis support. The screen shows how many sessions there are and an estimate of how long it takes. <strong>Confirm</strong> starts the regeneration process. The previous versions of the files are moved to the <code>old/</code> subfolder.</p>
+<h3 id="compress-older-captures">Compress older captures</h3>
+<p>Shown only while raw captures from versions before 0.3.3 exist. Migrates them to the current format, which is about 3-4x smaller. The screen shows how many captures there are and an estimate of how long it takes; choose <strong>Compress N captures</strong>, then <strong>Confirm</strong>.</p>
+<h3 id="listener-settings">Listener settings</h3>
+<p>Up/Down to a value, Enter to change it. <strong>Save and restart app</strong> applies your changes.
+- <strong>Listen port</strong>: 20774. Set the game's UDP Port to this, not to the game's default of 20777.
+- <strong>Forward port</strong>: 20775. Set your sim racing software (e.g. SimHub or Simagic SimPro Manager) to read from this port.
+- <strong>Record raw telemetry</strong>: on. Needed to regenerate sessions and to plot laps.
+- <strong>Dash patch: gap behind on the fuel gauge</strong>: off. Shows the gap to the car behind in place of the fuel display on wheel dashboards.
+- <strong>[Console support] Allow broadcast IP</strong>: off. Turn it on when the game runs on another device, such as a console.
+- <strong>Desktop shortcut</strong>: <strong>Create/Repair</strong> creates it, or repairs one that lost its icon. Microsoft Store version only.
+- <strong>Help with settings</strong>: opens the guide to the game's UDP telemetry settings in your browser.</p>
+<h3 id="user-guide-help">User guide &amp; help</h3>
+<ul>
+<li><strong>Supported tracks</strong>: the tracks that support corner-level analysis.</li>
+<li><strong>New features in 0.3.x</strong>: what changed in recent versions.</li>
+<li><strong>In-game telemetry settings</strong>: the game's telemetry settings for the app, step by step.</li>
+<li><strong>Online demos &amp; user guides</strong>: the demo site with guided walkthroughs and this guide.</li>
+<li><strong>Local user guide folder</strong>: this guide and the CSV format reference, installed with the app on your computer.</li>
+<li><strong>Back</strong></li>
+</ul>
 <p><a href="../csv-format/">F1 Telemetry CSV Output Format</a></p>
 <button class="guide-back-to-top" id="guide-back-to-top" aria-label="Back to top">↑</button>
 </main>

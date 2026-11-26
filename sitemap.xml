@@ -302,7 +302,7 @@ The footnote names divergences worth correcting.</image:caption>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/11_technique_T12_T13_T14_brake_traces_gear_overlay.png</image:loc>
       <image:title>Brake Traces &amp; Gear Overlay - T12+T13+T14</image:title>
-      <image:caption>Brake pressure, pedal release, and gear downshifts through the T12-T13-T14 complex. Corner boundaries and the reference apex are marked.
+      <image:caption>Brake pressure, pedal release, and gear downshifts through the T12-T13-T14 complex. Corner boundaries and each corner&#x27;s apex are marked.
 The fastest lap is highlighted vs the dashed purple reference. </image:caption>
     </image:image>
   </url>
@@ -485,23 +485,13 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
-      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/LasVegas.png</image:loc>
-      <image:title>Las Vegas - NEW</image:title>
-      <image:caption>Las Vegas Strip Circuit</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/3/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-    <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Imola.png</image:loc>
       <image:title>Imola (Emilia-Romagna) - NEW</image:title>
       <image:caption>Autodromo Internazionale Enzo e Dino Ferrari</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/4/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/3/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -511,7 +501,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/5/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/4/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -521,7 +511,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/6/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/5/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -531,7 +521,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/7/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/6/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -541,7 +531,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/8/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/7/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -551,7 +541,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/9/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/8/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -561,7 +551,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/10/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/9/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -571,7 +561,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/11/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/10/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -581,7 +571,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/12/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/11/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -591,7 +581,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/13/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/12/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -601,7 +591,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/14/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/13/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -611,7 +601,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/15/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/14/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -621,7 +611,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/16/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/15/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -631,7 +621,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/17/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/16/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -641,7 +631,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/18/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/17/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -651,7 +641,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/19/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/18/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -661,7 +651,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/20/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/19/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -671,7 +661,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/21/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/20/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -681,7 +671,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/22/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/21/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -691,13 +681,23 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/23/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/22/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Brazil.png</image:loc>
       <image:title>Brazil (Interlagos)</image:title>
       <image:caption>Autódromo José Carlos Pace</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/23/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/LasVegas.png</image:loc>
+      <image:title>Las Vegas</image:title>
+      <image:caption>Las Vegas Strip Circuit</image:caption>
     </image:image>
   </url>
   <url>
@@ -817,7 +817,7 @@ Optional: change ports in Listener settings.</image:caption>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/05_first_run_settings.png</image:loc>
       <image:title>Listener Settings (Optional)</image:title>
       <image:caption>Defaults should work out-of-the-box. To change them, open &quot;Telemetry &amp; Settings &gt; Listener settings&quot; in the app.
-It is recommended to keep &quot;Enable raw telemetry capture&quot; on.</image:caption>
+It is recommended to keep &quot;Record raw telemetry&quot; on.</image:caption>
     </image:image>
   </url>
   <url>
@@ -838,7 +838,7 @@ Then, tweak the Listener settings to enable console support.</image:caption>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/10_console_app_settings.png</image:loc>
       <image:title>Console Setup - App Settings</image:title>
-      <image:caption>In &quot;Telemetry &amp; Settings &gt; Listener settings&quot;, enable [Advanced] Allow broadcast IP - this lets the app receive telemetry from your console. You&#x27;ll be prompted to allow a Windows Firewall exception.</image:caption>
+      <image:caption>In &quot;Telemetry &amp; Settings &gt; Listener settings&quot;, enable [Console support] Allow broadcast IP - this lets the app receive telemetry from your console. You&#x27;ll be prompted to allow a Windows Firewall excep</image:caption>
     </image:image>
   </url>
   <url>
@@ -889,12 +889,23 @@ All other settings rem</image:caption>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/capture/05_generate_charts.png</image:loc>
       <image:title>Analysis Charts - Coaching Insights</image:title>
-      <image:caption>Select &quot;Generate analysis charts&quot; from the menu. Choose a session and get prioritized coaching insights instantly. The reel opens automatically.
-Optionally, select &quot;Prepare LLM analysis request&quot; to ge</image:caption>
+      <image:caption>Select &quot;View analysis charts&quot; from the menu.
+Optionally, select &quot;Prepare LLM-debrief package&quot; to get a bundled ZIP file that you can drag &amp; drop directly into an external LLM for analysis.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/capture/4/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/capture/06_session_picker.png</image:loc>
+      <image:title>Choose a track and session</image:title>
+      <image:caption>Every track you&#x27;ve driven is listed on one screen. Pick a track, then a specific session, and get prioritized coaching insights instantly.
+The charts reel opens automatically.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/capture/5/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>

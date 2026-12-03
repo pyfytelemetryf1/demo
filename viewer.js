@@ -769,7 +769,7 @@
     // The two documents the overlay shows: the guide and the CSV reference it links to.
     const HELP_DOCS = {
         'guide': { file: 'usage-guide.html', title: 'User Guide', path: 'guide/',
-            description: 'How to install, capture telemetry, review CSV output, generate analysis charts, and prepare LLM analysis requests with PyFy Telemetry F1.' },
+            description: 'How to install, capture telemetry, review CSV output, generate analysis charts, and prepare LLM-debrief packages with PyFy Telemetry F1.' },
         'csv-format': { file: 'csv-format.html', title: 'CSV Output Schema', path: 'csv-format/',
             description: 'The CSV output schema of PyFy Telemetry F1: every column of the per-lap and per-turn telemetry files, what it measures, its unit and how it is derived.' }
     };

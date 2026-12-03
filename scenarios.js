@@ -184,7 +184,7 @@ const SCENARIOS = {
             {
                 image: 'images/full-reel/11_technique_T12_T13_T14_brake_traces_gear_overlay.png',
                 title: 'Brake Traces & Gear Overlay - T12+T13+T14',
-                description: 'Brake pressure, pedal release, and gear downshifts through the T12-T13-T14 complex. Corner boundaries and the reference apex are marked.\nThe fastest lap is highlighted vs the dashed purple reference. See whether you\'re correctly trail braking to each apex.',
+                description: 'Brake pressure, pedal release, and gear downshifts through the T12-T13-T14 complex. Corner boundaries and each corner\'s apex are marked.\nThe fastest lap is highlighted vs the dashed purple reference. See whether you\'re correctly trail braking to each apex.',
                 group: 'TECHNIQUE / TRAIL BRAKING'
             },
             {
@@ -290,16 +290,10 @@ const SCENARIOS = {
         intro: '24 tracks with per-corner analysis',
         slides: [
             {
-                markdown: '<p>PyFyTelemetry F1 currently supports detailed turn-level/corner-level analysis at <strong>24 tracks</strong>:</p><ul class="supported-tracks-list"><li><a href="?s=supported-tracks/2" class="slide-link"><strong>Las Vegas</strong></a> - Las Vegas Strip Circuit <strong>NEW</strong></li><li><a href="?s=supported-tracks/3" class="slide-link"><strong>Imola</strong></a> (Emilia-Romagna) - Autodromo Internazionale Enzo e Dino Ferrari <strong>NEW</strong></li><li><a href="?s=supported-tracks/4" class="slide-link"><strong>Melbourne</strong></a> (Australia) - Albert Park Circuit</li><li><a href="?s=supported-tracks/5" class="slide-link"><strong>Shanghai</strong></a> (China) - Shanghai International Circuit</li><li><a href="?s=supported-tracks/6" class="slide-link"><strong>Suzuka</strong></a> (Japan) - Suzuka International Racing Course</li><li><a href="?s=supported-tracks/7" class="slide-link"><strong>Bahrain</strong></a> - Bahrain International Circuit</li><li><a href="?s=supported-tracks/8" class="slide-link"><strong>Miami</strong></a> - Miami International Autodrome</li><li><a href="?s=supported-tracks/9" class="slide-link"><strong>Monaco</strong></a> - Circuit de Monaco</li><li><a href="?s=supported-tracks/10" class="slide-link"><strong>Barcelona</strong></a> (Catalunya) - Circuit de Barcelona-Catalunya</li><li><a href="?s=supported-tracks/11" class="slide-link"><strong>Montreal</strong></a> (Canada) - Circuit Gilles Villeneuve</li><li><a href="?s=supported-tracks/12" class="slide-link"><strong>Austria</strong></a> - Red Bull Ring</li><li><a href="?s=supported-tracks/13" class="slide-link"><strong>Silverstone</strong></a> (Great Britain) - Silverstone Circuit</li><li><a href="?s=supported-tracks/14" class="slide-link"><strong>Spa</strong></a> (Belgium) - Circuit de Spa-Francorchamps</li><li><a href="?s=supported-tracks/15" class="slide-link"><strong>Hungary</strong></a> - Hungaroring</li><li><a href="?s=supported-tracks/16" class="slide-link"><strong>Zandvoort</strong></a> (Netherlands) - Circuit Zandvoort</li><li><a href="?s=supported-tracks/17" class="slide-link"><strong>Monza</strong></a> (Italy) - Autodromo Nazionale di Monza</li><li><a href="?s=supported-tracks/18" class="slide-link"><strong>Madrid</strong></a> - Circuito de Madring</li><li><a href="?s=supported-tracks/19" class="slide-link"><strong>Baku</strong></a> (Azerbaijan) - Baku City Circuit</li><li><a href="?s=supported-tracks/20" class="slide-link"><strong>Singapore</strong></a> - Marina Bay Street Circuit</li><li><a href="?s=supported-tracks/21" class="slide-link"><strong>United States</strong></a> (COTA) - Circuit of the Americas</li><li><a href="?s=supported-tracks/22" class="slide-link"><strong>Mexico</strong></a> - Autódromo Hermanos Rodríguez</li><li><a href="?s=supported-tracks/23" class="slide-link"><strong>Brazil</strong></a> (Interlagos) - Autódromo José Carlos Pace</li><li><a href="?s=supported-tracks/24" class="slide-link"><strong>Qatar</strong></a> (Losail) - Lusail International Circuit</li><li><a href="?s=supported-tracks/25" class="slide-link"><strong>Abu Dhabi</strong></a> - Yas Marina Circuit</li></ul>',
+                markdown: '<p>PyFyTelemetry F1 currently supports detailed turn-level/corner-level analysis at <strong>24 tracks</strong>:</p><ul class="supported-tracks-list"><li><a href="?s=supported-tracks/2" class="slide-link"><strong>Imola</strong></a> (Emilia-Romagna) - Autodromo Internazionale Enzo e Dino Ferrari <strong>NEW</strong></li><li><a href="?s=supported-tracks/3" class="slide-link"><strong>Melbourne</strong></a> (Australia) - Albert Park Circuit</li><li><a href="?s=supported-tracks/4" class="slide-link"><strong>Shanghai</strong></a> (China) - Shanghai International Circuit</li><li><a href="?s=supported-tracks/5" class="slide-link"><strong>Suzuka</strong></a> (Japan) - Suzuka International Racing Course</li><li><a href="?s=supported-tracks/6" class="slide-link"><strong>Bahrain</strong></a> - Bahrain International Circuit</li><li><a href="?s=supported-tracks/7" class="slide-link"><strong>Miami</strong></a> - Miami International Autodrome</li><li><a href="?s=supported-tracks/8" class="slide-link"><strong>Monaco</strong></a> - Circuit de Monaco</li><li><a href="?s=supported-tracks/9" class="slide-link"><strong>Barcelona</strong></a> (Catalunya) - Circuit de Barcelona-Catalunya</li><li><a href="?s=supported-tracks/10" class="slide-link"><strong>Montreal</strong></a> (Canada) - Circuit Gilles Villeneuve</li><li><a href="?s=supported-tracks/11" class="slide-link"><strong>Austria</strong></a> - Red Bull Ring</li><li><a href="?s=supported-tracks/12" class="slide-link"><strong>Silverstone</strong></a> (Great Britain) - Silverstone Circuit</li><li><a href="?s=supported-tracks/13" class="slide-link"><strong>Spa</strong></a> (Belgium) - Circuit de Spa-Francorchamps</li><li><a href="?s=supported-tracks/14" class="slide-link"><strong>Hungary</strong></a> - Hungaroring</li><li><a href="?s=supported-tracks/15" class="slide-link"><strong>Zandvoort</strong></a> (Netherlands) - Circuit Zandvoort</li><li><a href="?s=supported-tracks/16" class="slide-link"><strong>Monza</strong></a> (Italy) - Autodromo Nazionale di Monza</li><li><a href="?s=supported-tracks/17" class="slide-link"><strong>Madrid</strong></a> - Circuito de Madring</li><li><a href="?s=supported-tracks/18" class="slide-link"><strong>Baku</strong></a> (Azerbaijan) - Baku City Circuit</li><li><a href="?s=supported-tracks/19" class="slide-link"><strong>Singapore</strong></a> - Marina Bay Street Circuit</li><li><a href="?s=supported-tracks/20" class="slide-link"><strong>United States</strong></a> (COTA) - Circuit of the Americas</li><li><a href="?s=supported-tracks/21" class="slide-link"><strong>Mexico</strong></a> - Autódromo Hermanos Rodríguez</li><li><a href="?s=supported-tracks/22" class="slide-link"><strong>Brazil</strong></a> (Interlagos) - Autódromo José Carlos Pace</li><li><a href="?s=supported-tracks/23" class="slide-link"><strong>Las Vegas</strong></a> - Las Vegas Strip Circuit</li><li><a href="?s=supported-tracks/24" class="slide-link"><strong>Qatar</strong></a> (Losail) - Lusail International Circuit</li><li><a href="?s=supported-tracks/25" class="slide-link"><strong>Abu Dhabi</strong></a> - Yas Marina Circuit</li></ul>',
                 title: 'Supported Tracks',
                 description: '',
                 group: 'OVERVIEW'
-            },
-            {
-                image: 'images/tracks/LasVegas.png',
-                title: 'Las Vegas - NEW',
-                description: 'Las Vegas Strip Circuit',
-                group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Imola.png',
@@ -428,6 +422,12 @@ const SCENARIOS = {
                 group: 'TRACK MAP'
             },
             {
+                image: 'images/tracks/LasVegas.png',
+                title: 'Las Vegas',
+                description: 'Las Vegas Strip Circuit',
+                group: 'TRACK MAP'
+            },
+            {
                 image: 'images/tracks/Losail.png',
                 title: 'Qatar (Losail)',
                 description: 'Lusail International Circuit',
@@ -440,7 +440,7 @@ const SCENARIOS = {
                 group: 'TRACK MAP'
             },
             {
-                markdown: '<p><strong>PyFy Telemetry F1 versions 0.3.x</strong> add multiple new features:</p><ul class="whats-new-list"><li><strong>0.3.3:</strong> Added support for Las Vegas and Imola - 24 tracks supported in total</li><li><strong>0.3.3:</strong> New capture format that is ~3-4x smaller, and a migration option for older captures</li><li><strong>0.3.2:</strong> Added support for United States (COTA), Mexico and Brazil (Interlagos)</li><li><strong>0.3.1:</strong> Reference laps adjusted to your fuel load and tyre compound</li><li><strong>0.3.1:</strong> Improved built-in Qualifying & Race reference laps for all tracks</li><li><strong>0.3.1:</strong> Braking point and throttle consistency charts show time lost directly on the chart</li><li>2026-regulations support: S-Mode (Active Aero), Boost/Overtake mode, 24-car grids, etc.</li><li>2026 UDP telemetry format (in addition to 2025)</li><li>Madrid as the newest 2026 track</li><li>Built-in reference laps for Race & Qualifying on relevant charts to aim for an achievable, challenging target</li><li>Circuit minimap on each chart to more easily orient where on track a finding applies</li><li>Online races support (coaches pace reproducibility and racecraft) in addition to offline races</li><li>UX of CLI menus: turn-key app starts, one-keypress analysis, charts open as a reel with set defaults, etc.</li><li>Performance boost for chart rendering and analysis</li><li>Battery harvesting chart and analysis against the reference</li><li>Racing-line analysis directly on the chart</li><li>Scorecard redesigned for a high-level overview and opportunities/coaching insights</li></ul>',
+                markdown: '<p><strong>PyFy Telemetry F1 versions 0.3.x</strong> add multiple new features:</p><ul class="whats-new-list"><li><strong>0.3.4:</strong> Menus and session pickers open instantly; charts, plots and LLM-debrief packages that were already generated once reopen immediately. Chart analysis is ~33% faster.</li><li><strong>0.3.4:</strong> Sharper coaching analytics: new model for estimating time lost to early braking or late throttle commitment, more precise scorecard metrics, and UX improvements on key charts.</li><li><strong>0.3.3:</strong> Added support for Las Vegas and Imola - 24 tracks supported in total</li><li><strong>0.3.3:</strong> New capture format that is ~3-4x smaller, and a migration option for older captures</li><li><strong>0.3.2:</strong> Added support for United States (COTA), Mexico and Brazil (Interlagos)</li><li><strong>0.3.1:</strong> Reference laps adjusted to your fuel load and tyre compound</li><li><strong>0.3.1:</strong> Improved built-in Qualifying & Race reference laps for all tracks</li><li><strong>0.3.1:</strong> Braking point and throttle consistency charts show time lost directly on the chart</li><li>2026-regulations support: S-Mode (Active Aero), Boost/Overtake mode, 24-car grids, etc.</li><li>2026 UDP telemetry format (in addition to 2025)</li><li>Madrid as the newest 2026 track</li><li>Built-in reference laps for Race & Qualifying on relevant charts to aim for an achievable, challenging target</li><li>Circuit minimap on each chart to more easily orient where on track a finding applies</li><li>Online races support (coaches pace reproducibility and racecraft) in addition to offline races</li><li>UX of CLI menus: turn-key app starts, one-keypress analysis, charts open as a reel with set defaults, etc.</li><li>Performance boost for chart rendering and analysis</li><li>Battery harvesting chart and analysis against the reference</li><li>Racing-line analysis directly on the chart</li><li>Scorecard redesigned for a high-level overview and opportunities/coaching insights</li></ul>',
                 title: 'New in 0.3.x',
                 description: 'PyFyTelemetryF1 0.3.x adds new key features: support for 2026 regulations and 2026 UDP telemetry format, support for Madrid & 5 new tracks, built-in reference laps and circuit minimap on every relevant chart, online race analysis, redesigned scorecard, a ~3-4x smaller capture format, significant performance boost, and more.',
                 group: 'NEW IN 0.3.x'
@@ -499,7 +499,7 @@ const SCENARIOS = {
             {
                 image: 'images/install/05_first_run_settings.png',
                 title: 'Listener Settings (Optional)',
-                description: 'Defaults should work out-of-the-box. To change them, open "Telemetry & Settings > Listener settings" in the app.\nIt is recommended to keep "Enable raw telemetry capture" on.',
+                description: 'Defaults should work out-of-the-box. To change them, open "Telemetry & Settings > Listener settings" in the app.\nIt is recommended to keep "Record raw telemetry" on.',
                 group: 'OPTIONAL'
             },
             {
@@ -511,7 +511,7 @@ const SCENARIOS = {
             {
                 image: 'images/install/10_console_app_settings.png',
                 title: 'Console Setup - App Settings',
-                description: 'In "Telemetry & Settings > Listener settings", enable [Advanced] Allow broadcast IP - this lets the app receive telemetry from your console. You\'ll be prompted to allow a Windows Firewall exception.',
+                description: 'In "Telemetry & Settings > Listener settings", enable [Console support] Allow broadcast IP - this lets the app receive telemetry from your console. You\'ll be prompted to allow a Windows Firewall exception.',
                 group: 'CONSOLE SETUP (Step 2)'
             },
             {
@@ -542,8 +542,14 @@ const SCENARIOS = {
             {
                 image: 'images/capture/05_generate_charts.png',
                 title: 'Analysis Charts - Coaching Insights',
-                description: 'Select "Generate analysis charts" from the menu. Choose a session and get prioritized coaching insights instantly. The reel opens automatically.\nOptionally, select "Prepare LLM analysis request" to get a bundled ZIP file that you can drag & drop directly into an external LLM for analysis.',
+                description: 'Select "View analysis charts" from the menu.\nOptionally, select "Prepare LLM-debrief package" to get a bundled ZIP file that you can drag & drop directly into an external LLM for analysis.',
                 group: 'STEP 3'
+            },
+            {
+                image: 'images/capture/06_session_picker.png',
+                title: 'Choose a track and session',
+                description: 'Every track you\'ve driven is listed on one screen. Pick a track, then a specific session, and get prioritized coaching insights instantly.\nThe charts reel opens automatically.',
+                group: 'STEP 4'
             }
         ]
     }

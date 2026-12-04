@@ -75,8 +75,8 @@ Late or scattered commitment is exit speed left on the table.</image:caption>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/racing_line_t1.png</image:loc>
-      <image:title>Racing Line - T1</image:title>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/racing_line_t12_t13_t14.png</image:loc>
+      <image:title>Racing Line - T12+T13+T14</image:title>
       <image:caption>Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.
 The footnote names divergences worth correcting.</image:caption>
     </image:image>

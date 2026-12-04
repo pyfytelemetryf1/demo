@@ -54,8 +54,8 @@ const SCENARIOS = {
                 group: 'TECHNIQUE / CONSISTENCY'
             },
             {
-                image: 'images/highlights/racing_line_t1.png',
-                title: 'Racing Line - T1',
+                image: 'images/highlights/racing_line_t12_t13_t14.png',
+                title: 'Racing Line - T12+T13+T14',
                 description: 'Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.\nThe footnote names divergences worth correcting.',
                 group: 'TECHNIQUE / RACING LINE'
             },

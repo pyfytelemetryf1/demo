@@ -18,6 +18,10 @@
         HOST_META[name] = el ? el.getAttribute('content') : null;
     });
     var hosted = false;
+    // While the URL is being read (first load, Back/Forward), a slide shown only updates the history entry
+    var restoringState = false;
+    // The entry enterViewer pushed: the first slide shown takes it over instead of adding one
+    var enteredViewer = false;
     function siteRoot() { return window.SITE_ROOT || ''; }
     // The site's path on this host, '/demo/' when published; taken once, before the viewer
     // changes the URL, so assets and pages resolve from the site root wherever it is shown.
@@ -280,6 +284,7 @@
         document.querySelectorAll('main.page-doc').forEach(el => { el.hidden = true; });
         document.querySelector('main.viewer').hidden = false;
         history.pushState({ hosted: true }, '', window.location.href);
+        enteredViewer = true;
         positionDrawer();
     }
 
@@ -441,7 +446,7 @@
 
         // Update URL, canonical, meta tags, and sizing - defer sizing to next frame so caption bar has reflowed
         updateMetaTags();
-        updateURL();
+        updateURL(true, true);
         requestAnimationFrame(function () {
             sizeSlideImage();
             // Force reflow before checking overflow so maxHeight is applied
@@ -1143,15 +1148,17 @@
         return text ? '?' + text : '';
     }
 
-    function updateURL(counted) {
+    function updateURL(counted, push) {
         const s = currentStateParam();
         const parts = (s ? statePath(s) : '').split('#');
         const path = s ? sitePath() + parts[0] : HOST_PATH;
         const target = path + keptQuery() + (parts[1] ? '#' + parts[1] : '');
         if (window.location.pathname + window.location.search + window.location.hash !== target) {
-            history.replaceState(history.state, '', target);
+            if (push && !restoringState && !enteredViewer) history.pushState(history.state, '', target);
+            else history.replaceState(history.state, '', target);
             if (counted !== false) registerPageView(path + (parts[1] ? '#' + parts[1] : ''));
         }
+        enteredViewer = false;
     }
 
     // The tab's title and description follow the slide; the canonical and og:url stay what
@@ -1268,8 +1275,13 @@
 
     // back/forward within the same document (in case of external links)
     window.addEventListener('popstate', function () {
-        if (hosted && window.location.pathname === HOST_PATH) exitViewer();
-        else parseURL();
+        restoringState = true;
+        try {
+            if (hosted && window.location.pathname === HOST_PATH) exitViewer();
+            else parseURL();
+        } finally {
+            restoringState = false;
+        }
     });
 
     // --- Init ---
@@ -1312,7 +1324,9 @@
             window.location.replace(sitePath() + statePath(legacy).replace('#', keptQuery() + '#') + (statePath(legacy).indexOf('#') === -1 ? keptQuery() : ''));
         }
     } else if (SLIDE) {
+        restoringState = true;
         if (!(legacy && applyState(legacy))) applyState(SLIDE);
+        restoringState = false;
     }
     if (PAGE === 'sample-data' && window.location.hash && CSV_FILES[window.location.hash.slice(1)]) {
         loadCSV(window.location.hash.slice(1));

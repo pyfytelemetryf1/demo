@@ -17,7 +17,7 @@
 const LLM_DISCLAIMER = 'LLM analysis uses a third-party service of your choice, only data you upload is sent to them. Their terms apply.';
 
 const WELCOME_SLIDE = {
-    markdown: '<p><strong>PyFy Telemetry F1</strong> is compatible with EA Sports F1 25*, including the 2026 Season Pack (F1 26* DLC).<br/>Capture sim racing telemetry and turn it into practical, corner-by-corner coaching insights you can use right away to find lap time.</p><p class="welcome-slide-beta">Available on Windows 10/11. Per-turn analysis supported at <a href="?s=supported-tracks/1" class="slide-link">24 tracks</a>, more added regularly!<br/>Keyboard-friendly CLI with a built-in menu and a polished UX.</p><p class="welcome-slide-cta">Get the app, free in the <a href="https://apps.microsoft.com/detail/9P60JSFXGLG0" target="_blank" rel="noopener" class="slide-link welcome-store-link">Microsoft Store</a>, or see <a href="?s=highlights/1" class="slide-link">key features</a> in the <a href="#" class="slide-open-drawer">menu</a>, including a <a href="?s=install/1" class="slide-link">quick setup guide</a> (PC or Console).</p><p class="welcome-slide-fine-print">(no ads or in-app purchases, no account or cloud services, no data collection)</p>',
+    markdown: '<p><strong>PyFy Telemetry F1</strong> is compatible with EA Sports F1 25*, including the 2026 Season Pack (F1 26* DLC).<br/>Capture sim racing telemetry and turn it into practical, corner-by-corner coaching insights you can use right away to find lap time.</p><p class="welcome-slide-beta">Available on Windows 10/11. Turn-by-turn analysis supported at <a href="?s=supported-tracks/1" class="slide-link">24 tracks</a>, more added regularly!<br/>Keyboard-friendly CLI with a built-in menu and a polished UX.</p><p class="welcome-slide-cta">Get the app, free in the <a href="https://apps.microsoft.com/detail/9P60JSFXGLG0" target="_blank" rel="noopener" class="slide-link welcome-store-link">Microsoft Store</a>, or see <a href="?s=highlights/1" class="slide-link">key features</a> in the <a href="#" class="slide-open-drawer">menu</a>, including a <a href="?s=install/1" class="slide-link">quick setup guide</a> (PC or Console).</p><p class="welcome-slide-fine-print">No ads or in-app purchases, no account or cloud services, no data collection.</p>',
     title: 'PyFy Telemetry: F1 Performance Analysis',
     description: 'Capture sim racing telemetry and turn it into practical, turn-by-turn/corner-by-corner insights you can use right away to gain lap time.',
     group: 'WELCOME'
@@ -56,7 +56,7 @@ const SCENARIOS = {
             {
                 image: 'images/highlights/racing_line_t12_t13_t14.png',
                 title: 'Racing Line - T12+T13+T14',
-                description: 'Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.\nThe footnote names divergences worth correcting.',
+                description: 'Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.\nThe footnote points out divergences worth correcting.',
                 group: 'TECHNIQUE / RACING LINE'
             },
             {
@@ -154,7 +154,7 @@ const SCENARIOS = {
             {
                 image: 'images/full-reel/06_lines_T5_racing_line.png',
                 title: 'Racing Line - T5',
-                description: 'Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.\nThe footnote names divergences worth correcting.',
+                description: 'Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.\nThe footnote points out divergences worth correcting.',
                 group: 'TECHNIQUE / RACING LINE'
             },
             {
@@ -178,7 +178,7 @@ const SCENARIOS = {
             {
                 image: 'images/full-reel/10_lines_T12_T13_T14_racing_line.png',
                 title: 'Racing Line - T12+T13+T14',
-                description: 'Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.\nThe footnote names divergences worth correcting.',
+                description: 'Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.\nThe footnote points out divergences worth correcting.',
                 group: 'TECHNIQUE / RACING LINE'
             },
             {

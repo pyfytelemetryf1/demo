@@ -830,7 +830,7 @@ body.drawer-open .caption-bar {
     overflow-y: auto !important;
 }
 
-.welcome-slide-beta { font-size: 0.82em; color: var(--text-muted); }
+.welcome-slide-beta { font-size: calc(0.82em + 1px); }
 .welcome-slide-cta { margin-top: 24px; }
 .slide-markdown .slide-link { color: #4a8abf; text-decoration: none; }
 .slide-markdown .slide-link:hover { color: var(--accent); text-decoration: underline; }
@@ -838,7 +838,7 @@ body.drawer-open .caption-bar {
 .welcome-slide-cta .slide-link:hover { color: var(--accent-hover); }
 .welcome-slide-cta a { color: var(--accent); text-decoration: none; }
 .welcome-slide-cta a:hover { text-decoration: underline; }
-.welcome-slide-fine-print { font-size: 0.78em; color: var(--text-muted); margin-top: 16px; }
+.welcome-slide-fine-print { font-size: 0.78em; margin-top: 16px; }
 .slide-markdown table { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
 .slide-markdown th, .slide-markdown td { padding: 8px 12px; border: 1px solid var(--border); text-align: left; font-size: 0.85rem; }
 .slide-markdown th { background: var(--bg-tertiary); font-weight: 600; }
@@ -1229,8 +1229,8 @@ body.drawer-open .caption-bar {
 
 .landing-welcome p { margin-bottom: 10px; }
 .landing-welcome p:last-child { margin-bottom: 0; }
-.landing-welcome .welcome-slide-beta { font-size: 0.74rem; color: var(--text-muted); }
-.landing-welcome .welcome-slide-fine-print { color: var(--text-muted); font-size: 0.8rem; }
+.landing-welcome .welcome-slide-beta { font-size: calc(0.74rem + 1px); }
+.landing-welcome .welcome-slide-fine-print { font-size: 0.8rem; }
 .landing-welcome .slide-link { color: var(--accent); }
 
 .landing-reels-title { margin-bottom: 14px; }

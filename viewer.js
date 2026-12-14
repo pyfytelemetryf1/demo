@@ -379,7 +379,7 @@
             slideImage.style.display = '';
             slideImage.classList.remove('loaded');
             slideImage.classList.add('loading');
-            slideImage.alt = slide.title;
+            slideImage.alt = slide.alt || slide.title;
 
             renderGeneration++;
             var expectedGeneration = renderGeneration;

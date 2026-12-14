@@ -119,7 +119,7 @@ Always expect a gap to remain on a wet track, with a damaged car, or occasionall
 - **ERS deployment, harvesting, and battery lifecycle** analyzed per straight/run down to each turn vs the reference, and lap-over-lap. Shows battery deployment and recharge/recuperation patterns, and provides insights into single lap tactics (deployment vs harvesting zones) and race-level strategy (battery drain patterns lap over lap).
 - **Scorecard** - The first chart in the set: a summary card with session context (AI difficulty, assists, weather, positions), your technique and consistency scores, and two opportunities - the corner(s) or complexes where you lose most time against your own best lap, and the corner(s) or complexes with the biggest gap to the reference. Scores measured per corner are shown as a percentage of corners inside the band, with the corner most worth working on named. Can be used for an at-a-glance overview of your strengths and opportunities within the session.
 
-The full chart set also includes: tyre degradation vs. tyre age (races over 5 laps with a pit stop or one stint of at least 8 laps - shorter races cannot show wear), tyre temperature window scoring, and full-lap telemetry overlays (fastest vs. slowest). The LLM-debrief package additionally carries advanced physics charts (yaw rate and longitudinal G traces) per highlighted turn, for the model's incident analysis.
+The full chart set also includes: tyre degradation vs. tyre age (where at least one stint has five eligible laps; lap 1, in-laps, out-laps, or safety car laps aren't eligible), tyre temperature window scoring, and full-lap telemetry overlays (fastest vs. slowest). The LLM-debrief package additionally contains advanced physics charts (yaw rate and longitudinal G traces) per highlighted turn, for the model's incident analysis.
 
 ## 5. Prepare an LLM-Debrief Package
 
@@ -243,13 +243,14 @@ Regenerating needs raw captures, which the app records by default. Keep **Record
 
 ## 9. Changing Listener Settings
 
-From the menu, select **Listener settings**. Up/Down moves through the values on the right and Enter changes the selected one: a setting that is on or off flips, a port is typed in place (Esc cancels). Changed values stay yellow until you select **Save and restart app**, which saves them all and restarts the app with them. **Back** with unsaved changes asks whether to keep editing or discard them.
+From the menu, select **Listener settings**. Up/Down moves through the values on the right and Enter changes the selected one: a setting that is on or off flips, a port or address is typed in place (Esc cancels). Changed values stay yellow until you select **Save and restart app**, which saves them all and restarts the app with them. **Back** with unsaved changes asks whether to keep editing or discard them.
 
 - **Listen port** - the port the game sends telemetry to (default: 20774). Change this if the game is configured to send on a different port.
 - **Forward port** - the port your sim software reads from (default: 20775). Match this to your software's input port.
 - **Record raw telemetry** - records every packet the game sends. On by default (recommended).
 - **Dash patch: gap behind on the fuel gauge** - replaces the fuel display on your dash (e.g. Simagic FX Pro) with gap-behind data, so you can see the gap behind at a glance. Off by default.
 - **[Console support] Allow broadcast IP** - enable if you run the game on a different machine than the app. Off by default (localhost only).
+- **[Console support] Forwarding IP address** - the IP address of the device running the dash or sim software that should receive telemetry packets from this app (127.0.0.1, this PC, by default).
 - **Desktop shortcut** - **Create/Repair** creates the desktop shortcut, or repairs one that lost its icon, at once (Microsoft Store version).
 
 ## 10. Turn-level telemetry support
@@ -286,11 +287,11 @@ For complete CSV field documentation, see [CSV_OUTPUT_FORMAT.md](CSV_OUTPUT_FORM
 
 **Lap times per stint.** One panel per stint showing lap times progression on each compound. Metrics: fastest, median, slowest per stint.
 
-**Lap times vs tyre age.** Fuel-normalized lap time against tyre age, one trendline per stint fitted to clean laps only. Shows the tyre degradation rate.
+**Lap times vs tyre age.** Fuel-normalized lap time against tyre age, one trendline per stint fitted to its eligible laps (lap 1, in-laps, out-laps, or safety car laps aren't eligible). Indicates the tyre degradation rate.
 
 **Fuel normalized pace.** Every lap corrected to the lightest fuel load seen across both races, using a known per-circuit rate. Metrics: fuel-adjusted fastest/median/slowest, and the correction applied in ms/kg.
 
-**Excluded lap times.** The laps excluded from the clean set and the reasons why: first lap, in-lap, out-lap, safety car, damage, invalid.
+**Excluded lap times.** The laps excluded from the clean set and why: first lap, in-lap, out-lap, safety car, damage, invalid. Each bar is labelled with its gap to your median lap (dashed line).
 
 **Standing start analysis.** Composite: speed+gear overlay, throttle application, rear wheel slip, reaction time bar. Metrics below: traction apex, T1 approach, position delta, wheelspin count.
 
@@ -298,15 +299,15 @@ For complete CSV field documentation, see [CSV_OUTPUT_FORMAT.md](CSV_OUTPUT_FORM
 
 **Time Gained/Lost per Turn vs the reference (or vs another session).** Waterfall showing where the session lost or gained time against the reference lap (or against another baseline session), per turn. Sorted by biggest opportunities.
 
-**Braking consistency.** Braking point consistency: scatter of braking distances from entry point per turn (lap over lap) vs the reference (and compared to baseline session when using comparison mode). Wide spread means time is being left on the table. Early braking points that cost at least ~50 ms/lap (estimated) are highlighted with an arrow and labelled with the estimated time lost per lap.
+**Braking consistency.** Braking point consistency: where you start braking in each highlighted turn, lap after lap, against the reference (or the other session). A tight cluster at the reference's point is the goal; timed arrows tell you what braking early costs per lap.
 
-**Throttle consistency.** Throttle committed consistency: scatter of throttle committed distance from turn apex (lap over lap) vs the reference (and compared to baseline session when using comparison mode). Wide spread means exit speed is being left on the table. Turns where committing to the throttle late costs at least ~50 ms/lap (estimated) are highlighted with an arrow and labelled with the estimated time lost per lap.
+**Throttle consistency.** Throttle committed consistency: where you commit to the throttle in each highlighted turn, lap after lap, against the reference (or the other session). A tight cluster at the reference's point is the goal; timed arrows tell you what committing late costs per lap.
 
-**Brake traces with gear shifts overlay.** Brake pressure (20-point series) overlaid for all clean laps vs the reference (purple dashed line). The median brake trace and the trace for the fastest time-in-turn are highlighted separately. Gear shifts vs the reference in a companion panel. Look for: pressure modulation, trail-braking, brake release before the apex and near the reference point, downshift timing relative to braking onset.
+**Brake traces with gear shifts overlay.** Brake pressure (20-point series) overlaid for all clean laps vs the reference (purple dashed line). The lap with the median time in the turn and the lap with the fastest time in the turn are highlighted separately. Gear shifts vs the reference in a companion panel. Look for: pressure modulation, trail-braking, brake release before the apex and near the reference point, downshift timing relative to braking onset.
 
-**Throttle traces.** Throttle application overlaid for all clean laps vs the reference (purple dashed line). The median trace and the trace for the fastest time-in-turn are highlighted separately. Look for: throttle pickup point vs the reference, hesitation (lifting), getting onto throttle too late past the apex vs the reference.
+**Throttle traces.** Throttle application overlaid for all clean laps vs the reference (purple dashed line). The lap with the median time in the turn and the lap with the fastest time in the turn are highlighted separately. Look for: throttle pickup point vs the reference, hesitation (lifting), getting onto throttle too late past the apex vs the reference.
 
-**Speed traces.** Speed through the turn overlaid, vs the reference. Median speed through the turn is highlighted separately. Look for: entry speed consistency, minimum speed (apex), exit speed vs the reference.
+**Speed traces.** Speed through the turn overlaid, vs the reference. The lap with the median time in the turn and the lap with the fastest time in the turn are highlighted separately. Look for: entry speed consistency, minimum speed (apex), exit speed vs the reference.
 
 **Racing line.** Spatial trajectory through a turn, all clean laps overlaid, drawn from the driver's view: the entry, marked (0), sits at the bottom heading up. Look for: line consistency and proximity to the reference, exit trajectory spread.
 
@@ -399,6 +400,7 @@ Up/Down to a value, Enter to change it. **Save and restart app** applies your ch
 - **Record raw telemetry**: on. Needed to regenerate sessions and to plot laps.
 - **Dash patch: gap behind on the fuel gauge**: off. Shows the gap to the car behind in place of the fuel display on wheel dashboards.
 - **[Console support] Allow broadcast IP**: off. Turn it on when the game runs on another device, such as a console.
+- **[Console support] Forwarding IP address**: 127.0.0.1 (this PC). The IP address of the device running the dash or sim software that should receive telemetry packets from this app.
 - **Desktop shortcut**: **Create/Repair** creates it, or repairs one that lost its icon. Microsoft Store version only.
 - **Help with settings**: opens the guide to the game's UDP telemetry settings in your browser.
 
@@ -409,5 +411,31 @@ Up/Down to a value, Enter to change it. **Save and restart app** applies your ch
 - **Online demos & user guides**: the demo site with guided walkthroughs and this guide.
 - **Local user guide folder**: this guide and the CSV format reference, installed with the app on your computer.
 - **Back**
+
+## 14. What's new in this version
+
+**PyFy Telemetry F1 versions 0.3.x** add multiple new features:
+
+- **0.3.5:** Sharper, more insightful brake/throttle consistency and tyre degradation charts.
+- **0.3.5:** Clearer lap time charts with one shared time axis in m:ss format. Console forwarding is fixed.
+- **0.3.4:** Menus and session pickers open instantly; charts, plots and LLM-debrief packages that were already generated once reopen immediately. Chart analysis is ~33% faster.
+- **0.3.4:** Sharper coaching analytics: new model for estimating time lost to early braking or late throttle commitment, more precise scorecard metrics, and UX improvements on key charts.
+- **0.3.3:** Added support for Las Vegas and Imola - 24 tracks supported in total.
+- **0.3.3:** New capture format that is ~3-4x smaller, and a migration option for older captures.
+- **0.3.2:** Added support for United States (COTA), Mexico and Brazil (Interlagos).
+- **0.3.1:** Reference laps adjusted to your fuel load and tyre compound.
+- **0.3.1:** Improved built-in Qualifying & Race reference laps for all tracks.
+- **0.3.1:** Braking point and throttle consistency charts mark time lost directly on the chart.
+- 2026-regulations support: S-Mode (Active Aero), Boost/Overtake mode, 24-car grids, etc.
+- 2026 UDP telemetry format (in addition to 2025).
+- Madrid as the newest 2026 track.
+- Built-in reference laps for Race & Qualifying on relevant charts to aim for an achievable, challenging target.
+- Circuit minimap on each chart to more easily see where on track a finding applies.
+- Online race support (coaching pace reproducibility and racecraft) in addition to offline races.
+- UX of CLI menus: turn-key app starts, one-keypress analysis, charts open as a reel with set defaults, etc.
+- Performance boost for chart rendering and analysis.
+- Battery harvesting chart and analysis against the reference.
+- Racing-line analysis directly on the chart.
+- Scorecard redesigned for a high-level overview and opportunities/coaching insights.
 
 [F1 Telemetry CSV Output Format](CSV_OUTPUT_FORMAT.md)

@@ -486,8 +486,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Imola.png</image:loc>
-      <image:title>Imola (Emilia-Romagna) - NEW</image:title>
-      <image:caption>Autodromo Internazionale Enzo e Dino Ferrari</image:caption>
+      <image:title>Imola (Autodromo Internazionale Enzo e Dino Ferrari): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 2 (Tamburello) and Turn 14 (Variante Alta), or a faster commit to throttle at the exit of Turn 7 (Tosa) and Turn 13 (Acque Minerali).
+</image:caption>
     </image:image>
   </url>
   <url>
@@ -496,8 +497,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Melbourne.png</image:loc>
-      <image:title>Melbourne (Australia)</image:title>
-      <image:caption>Albert Park Circuit</image:caption>
+      <image:title>Melbourne (Albert Park Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 3 (Sharp Chicane) and Turn 9 (Fast Chicane), or a faster commit to throttle at the exit of Turn 11 (Ascari) and Turn 14 (Prost).
+Use t</image:caption>
     </image:image>
   </url>
   <url>
@@ -506,8 +508,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Shanghai.png</image:loc>
-      <image:title>Shanghai (China)</image:title>
-      <image:caption>Shanghai International Circuit</image:caption>
+      <image:title>Shanghai (Shanghai International Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 9 and Turn 11 (Snail 2), or a faster commit to throttle at the exit of Turn 4 (The Snail) and Turn 15.
+Use the best app for turn-by-tu</image:caption>
     </image:image>
   </url>
   <url>
@@ -516,8 +519,8 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Suzuka.png</image:loc>
-      <image:title>Suzuka (Japan)</image:title>
-      <image:caption>Suzuka International Racing Course</image:caption>
+      <image:title>Suzuka (Suzuka International Racing Course): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 8 (Degner 1) and Turn 13 (Spoon Curve 1), or a faster commit to throttle at the exit of Turn 2 (Second Curve) and Turn 7 (Dunlop Curve</image:caption>
     </image:image>
   </url>
   <url>
@@ -526,8 +529,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Bahrain.png</image:loc>
-      <image:title>Bahrain</image:title>
-      <image:caption>Bahrain International Circuit</image:caption>
+      <image:title>Bahrain (Bahrain International Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Michael Schumacher) and Turn 14, or a faster commit to throttle at the exit of Turn 7 and Turn 12.
+Use the best app for turn-by-tur</image:caption>
     </image:image>
   </url>
   <url>
@@ -536,8 +540,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Miami.png</image:loc>
-      <image:title>Miami</image:title>
-      <image:caption>Miami International Autodrome</image:caption>
+      <image:title>Miami (Miami International Autodrome): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 11 and Turn 17, or a faster commit to throttle at the exit of Turn 3 and Turn 8 (Marina Complex).
+Use the best app for turn-by-turn te</image:caption>
     </image:image>
   </url>
   <url>
@@ -546,8 +551,8 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Monaco.png</image:loc>
-      <image:title>Monaco</image:title>
-      <image:caption>Circuit de Monaco</image:caption>
+      <image:title>Monaco (Circuit de Monaco): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Sainte Devote) and Turn 10 (Nouvelle Chicane), or a faster commit to throttle at the exit of Turn 16 (Piscine Chicane 2) and Turn 1</image:caption>
     </image:image>
   </url>
   <url>
@@ -556,8 +561,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Catalunya.png</image:loc>
-      <image:title>Barcelona (Catalunya)</image:title>
-      <image:caption>Circuit de Barcelona-Catalunya</image:caption>
+      <image:title>Barcelona (Circuit de Barcelona-Catalunya): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 7 (Medium-speed Chicane) and Turn 10 (La Caixa), or a faster commit to throttle at the exit of Turn 4 (Repsol) and Turn 5.
+Use the bes</image:caption>
     </image:image>
   </url>
   <url>
@@ -566,8 +572,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Montreal.png</image:loc>
-      <image:title>Montreal (Canada)</image:title>
-      <image:caption>Circuit Gilles Villeneuve</image:caption>
+      <image:title>Montreal (Circuit Gilles Villeneuve): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Senna S) and Turn 10 (The Hairpin), or a faster commit to throttle at the exit of Turn 4 (Chicane 1) and Turn 7 (Chicane 2).
+Use th</image:caption>
     </image:image>
   </url>
   <url>
@@ -576,8 +583,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Austria.png</image:loc>
-      <image:title>Austria</image:title>
-      <image:caption>Red Bull Ring</image:caption>
+      <image:title>Austria (Red Bull Ring): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 4 (Rauch) and Turn 6, or a faster commit to throttle at the exit of Turn 1 (Niki Lauda) and Turn 3 (Ams Ag).
+Use the best app for turn</image:caption>
     </image:image>
   </url>
   <url>
@@ -586,8 +594,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Silverstone.png</image:loc>
-      <image:title>Silverstone (Great Britain)</image:title>
-      <image:caption>Silverstone Circuit</image:caption>
+      <image:title>Silverstone (Silverstone Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 3 (Village) and Turn 15 (Stowe), or a faster commit to throttle at the exit of Turn 7 (Luffield) and Turn 17 (Vale Chicane).
+Use the b</image:caption>
     </image:image>
   </url>
   <url>
@@ -596,8 +605,8 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Spa.png</image:loc>
-      <image:title>Spa (Belgium)</image:title>
-      <image:caption>Circuit de Spa-Francorchamps</image:caption>
+      <image:title>Spa (Circuit de Spa-Francorchamps): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 5 (Les Combes Chicane) and Turn 8 (Bruxelles/Rivage), or a faster commit to throttle at the exit of Turn 13 (Fagnes 2) and Turn 19 (Bu</image:caption>
     </image:image>
   </url>
   <url>
@@ -606,8 +615,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Hungaroring.png</image:loc>
-      <image:title>Hungary</image:title>
-      <image:caption>Hungaroring</image:caption>
+      <image:title>Hungary (Hungaroring): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Hairpin) and Turn 4 (Mansell), or a faster commit to throttle at the exit of Turn 7 (Chicane 1) and Turn 13.
+Use the best app for t</image:caption>
     </image:image>
   </url>
   <url>
@@ -616,8 +626,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Zandvoort.png</image:loc>
-      <image:title>Zandvoort (Netherlands)</image:title>
-      <image:caption>Circuit Zandvoort</image:caption>
+      <image:title>Zandvoort (Circuit Zandvoort): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 9 and Turn 11 (Hans Ernst 1), or a faster commit to throttle at the exit of Turn 1 (Tarzan Hairpin) and Turn 3 (Hugenholtz).
+Use the b</image:caption>
     </image:image>
   </url>
   <url>
@@ -626,8 +637,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Monza.png</image:loc>
-      <image:title>Monza (Italy)</image:title>
-      <image:caption>Autodromo Nazionale di Monza</image:caption>
+      <image:title>Monza (Autodromo Nazionale di Monza): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Rettifilo 1) and Turn 11 (Parabolica), or a faster commit to throttle at the exit of Turn 5 (Roggia 2) and Turn 6 (Lesmo 1).
+Use th</image:caption>
     </image:image>
   </url>
   <url>
@@ -636,8 +648,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Madrid.png</image:loc>
-      <image:title>Madrid</image:title>
-      <image:caption>Circuito de Madring</image:caption>
+      <image:title>Madrid (Circuito de Madring): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 13 and Turn 20, or a faster commit to throttle at the exit of Turn 9 and Turn 22 (El Parque).
+Use the best app for turn-by-turn teleme</image:caption>
     </image:image>
   </url>
   <url>
@@ -646,8 +659,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Baku.png</image:loc>
-      <image:title>Baku (Azerbaijan)</image:title>
-      <image:caption>Baku City Circuit</image:caption>
+      <image:title>Baku (Baku City Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 7 and Turn 16, or a faster commit to throttle at the exit of Turn 4 and Turn 10 (Castle Section 1).
+Use the best app for turn-by-turn </image:caption>
     </image:image>
   </url>
   <url>
@@ -656,8 +670,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Singapore.png</image:loc>
-      <image:title>Singapore</image:title>
-      <image:caption>Marina Bay Street Circuit</image:caption>
+      <image:title>Singapore (Marina Bay Street Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Sheares) and Turn 5, or a faster commit to throttle at the exit of Turn 7 (Memorial) and Turn 17 (Chicane 2).
+Use the best app for </image:caption>
     </image:image>
   </url>
   <url>
@@ -666,8 +681,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Texas.png</image:loc>
-      <image:title>United States (COTA)</image:title>
-      <image:caption>Circuit of the Americas</image:caption>
+      <image:title>United States (Circuit of the Americas): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Big Red) and Turn 12, or a faster commit to throttle at the exit of Turn 9 and Turn 14.
+Use the best app for turn-by-turn telemetry</image:caption>
     </image:image>
   </url>
   <url>
@@ -676,8 +692,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Mexico.png</image:loc>
-      <image:title>Mexico</image:title>
-      <image:caption>Autódromo Hermanos Rodríguez</image:caption>
+      <image:title>Mexico (Autódromo Hermanos Rodríguez): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 and Turn 4, or a faster commit to throttle at the exit of Turn 9 (Esses 1) and Turn 15 (Foro Sol).
+Use the best app for turn-by-turn</image:caption>
     </image:image>
   </url>
   <url>
@@ -686,8 +703,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Brazil.png</image:loc>
-      <image:title>Brazil (Interlagos)</image:title>
-      <image:caption>Autódromo José Carlos Pace</image:caption>
+      <image:title>Brazil (Autódromo José Carlos Pace): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 4 (Descida do Lago) and Turn 12 (Junção), or a faster commit to throttle at the exit of Turn 2 (Senna S) and Turn 10 (Bico de Pato).
+U</image:caption>
     </image:image>
   </url>
   <url>
@@ -696,8 +714,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/LasVegas.png</image:loc>
-      <image:title>Las Vegas</image:title>
-      <image:caption>Las Vegas Strip Circuit</image:caption>
+      <image:title>Las Vegas (Las Vegas Strip Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 12 (Sands) and Turn 14 (Harmon), or a faster commit to throttle at the exit of Turn 2 and Turn 5 (Westchester).
+Use the best app for t</image:caption>
     </image:image>
   </url>
   <url>
@@ -706,8 +725,9 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Losail.png</image:loc>
-      <image:title>Qatar (Losail)</image:title>
-      <image:caption>Lusail International Circuit</image:caption>
+      <image:title>Qatar (Lusail International Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (First Corner) and Turn 16 (Final Corner), or a faster commit to throttle at the exit of Turn 4 and Turn 6 (Hairpin).
+Use the best a</image:caption>
     </image:image>
   </url>
   <url>
@@ -716,17 +736,27 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     <priority>0.6</priority>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/AbuDhabi.png</image:loc>
-      <image:title>Abu Dhabi</image:title>
-      <image:caption>Yas Marina Circuit</image:caption>
+      <image:title>Abu Dhabi (Yas Marina Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 5 (The Hairpin) and Turn 9 (Marsa Corner), or a faster commit to throttle at the exit of Turn 7 (Chicane) and Turn 14 (Hotel Section).</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/26/</loc>
     <changefreq>weekly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/whats-new/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/whats-new/1/</loc>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/27/</loc>
+    <loc>https://pyfytelemetryf1.github.io/demo/whats-new/2/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>

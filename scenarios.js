@@ -257,7 +257,7 @@ const SCENARIOS = {
             {
                 image: 'images/llm/abudhabi_01_priorities.png',
                 title: 'Top 3 Priorities - Abu Dhabi',
-                description: 'The built-in chart analysis already tells you exactly what to fix and where to find pace, but for a plain-English debrief in the style of a Race Engineer, drag and drop the analysis ZIP into your preferred AI/LLM, or open your browser-based LLM straight from the app’s menu. The LLM will explain your Top 3 Priorities for improving, what\'s going wrong, the estimated time you could claw back, and what to fix.',
+                description: 'The built-in chart analysis already tells you exactly what to fix and where to find pace, but for a plain-English debrief in the style of a Race Engineer, drag and drop the analysis ZIP into your preferred AI/LLM, or open your browser-based LLM straight from the app’s menu.\nThe LLM will explain your Top 3 Priorities for improving, what\'s going wrong, the estimated time you could claw back, and what to fix.',
                 group: 'TOP 3 PRIORITIES',
                 disclaimer: LLM_DISCLAIMER
             },
@@ -290,159 +290,191 @@ const SCENARIOS = {
         intro: '24 tracks with per-corner analysis',
         slides: [
             {
-                markdown: '<p>PyFyTelemetry F1 currently supports detailed turn-level/corner-level analysis at <strong>24 tracks</strong>:</p><ul class="supported-tracks-list"><li><a href="?s=supported-tracks/2" class="slide-link"><strong>Imola</strong></a> (Emilia-Romagna) - Autodromo Internazionale Enzo e Dino Ferrari <strong>NEW</strong></li><li><a href="?s=supported-tracks/3" class="slide-link"><strong>Melbourne</strong></a> (Australia) - Albert Park Circuit</li><li><a href="?s=supported-tracks/4" class="slide-link"><strong>Shanghai</strong></a> (China) - Shanghai International Circuit</li><li><a href="?s=supported-tracks/5" class="slide-link"><strong>Suzuka</strong></a> (Japan) - Suzuka International Racing Course</li><li><a href="?s=supported-tracks/6" class="slide-link"><strong>Bahrain</strong></a> - Bahrain International Circuit</li><li><a href="?s=supported-tracks/7" class="slide-link"><strong>Miami</strong></a> - Miami International Autodrome</li><li><a href="?s=supported-tracks/8" class="slide-link"><strong>Monaco</strong></a> - Circuit de Monaco</li><li><a href="?s=supported-tracks/9" class="slide-link"><strong>Barcelona</strong></a> (Catalunya) - Circuit de Barcelona-Catalunya</li><li><a href="?s=supported-tracks/10" class="slide-link"><strong>Montreal</strong></a> (Canada) - Circuit Gilles Villeneuve</li><li><a href="?s=supported-tracks/11" class="slide-link"><strong>Austria</strong></a> - Red Bull Ring</li><li><a href="?s=supported-tracks/12" class="slide-link"><strong>Silverstone</strong></a> (Great Britain) - Silverstone Circuit</li><li><a href="?s=supported-tracks/13" class="slide-link"><strong>Spa</strong></a> (Belgium) - Circuit de Spa-Francorchamps</li><li><a href="?s=supported-tracks/14" class="slide-link"><strong>Hungary</strong></a> - Hungaroring</li><li><a href="?s=supported-tracks/15" class="slide-link"><strong>Zandvoort</strong></a> (Netherlands) - Circuit Zandvoort</li><li><a href="?s=supported-tracks/16" class="slide-link"><strong>Monza</strong></a> (Italy) - Autodromo Nazionale di Monza</li><li><a href="?s=supported-tracks/17" class="slide-link"><strong>Madrid</strong></a> - Circuito de Madring</li><li><a href="?s=supported-tracks/18" class="slide-link"><strong>Baku</strong></a> (Azerbaijan) - Baku City Circuit</li><li><a href="?s=supported-tracks/19" class="slide-link"><strong>Singapore</strong></a> - Marina Bay Street Circuit</li><li><a href="?s=supported-tracks/20" class="slide-link"><strong>United States</strong></a> (COTA) - Circuit of the Americas</li><li><a href="?s=supported-tracks/21" class="slide-link"><strong>Mexico</strong></a> - Autódromo Hermanos Rodríguez</li><li><a href="?s=supported-tracks/22" class="slide-link"><strong>Brazil</strong></a> (Interlagos) - Autódromo José Carlos Pace</li><li><a href="?s=supported-tracks/23" class="slide-link"><strong>Las Vegas</strong></a> - Las Vegas Strip Circuit</li><li><a href="?s=supported-tracks/24" class="slide-link"><strong>Qatar</strong></a> (Losail) - Lusail International Circuit</li><li><a href="?s=supported-tracks/25" class="slide-link"><strong>Abu Dhabi</strong></a> - Yas Marina Circuit</li></ul>',
+                markdown: '<p>PyFy Telemetry F1 currently supports detailed turn-level/corner-level analysis at <strong>24 tracks</strong>:</p><ul class="supported-tracks-list"><li><a href="?s=supported-tracks/2" class="slide-link"><strong>Imola</strong></a> (Emilia-Romagna) - Autodromo Internazionale Enzo e Dino Ferrari <strong>NEW</strong></li><li><a href="?s=supported-tracks/3" class="slide-link"><strong>Melbourne</strong></a> (Australia) - Albert Park Circuit</li><li><a href="?s=supported-tracks/4" class="slide-link"><strong>Shanghai</strong></a> (China) - Shanghai International Circuit</li><li><a href="?s=supported-tracks/5" class="slide-link"><strong>Suzuka</strong></a> (Japan) - Suzuka International Racing Course</li><li><a href="?s=supported-tracks/6" class="slide-link"><strong>Bahrain</strong></a> - Bahrain International Circuit</li><li><a href="?s=supported-tracks/7" class="slide-link"><strong>Miami</strong></a> - Miami International Autodrome</li><li><a href="?s=supported-tracks/8" class="slide-link"><strong>Monaco</strong></a> - Circuit de Monaco</li><li><a href="?s=supported-tracks/9" class="slide-link"><strong>Barcelona</strong></a> (Catalunya) - Circuit de Barcelona-Catalunya</li><li><a href="?s=supported-tracks/10" class="slide-link"><strong>Montreal</strong></a> (Canada) - Circuit Gilles Villeneuve</li><li><a href="?s=supported-tracks/11" class="slide-link"><strong>Austria</strong></a> - Red Bull Ring</li><li><a href="?s=supported-tracks/12" class="slide-link"><strong>Silverstone</strong></a> (Great Britain) - Silverstone Circuit</li><li><a href="?s=supported-tracks/13" class="slide-link"><strong>Spa</strong></a> (Belgium) - Circuit de Spa-Francorchamps</li><li><a href="?s=supported-tracks/14" class="slide-link"><strong>Hungary</strong></a> - Hungaroring</li><li><a href="?s=supported-tracks/15" class="slide-link"><strong>Zandvoort</strong></a> (Netherlands) - Circuit Zandvoort</li><li><a href="?s=supported-tracks/16" class="slide-link"><strong>Monza</strong></a> (Italy) - Autodromo Nazionale di Monza</li><li><a href="?s=supported-tracks/17" class="slide-link"><strong>Madrid</strong></a> - Circuito de Madring</li><li><a href="?s=supported-tracks/18" class="slide-link"><strong>Baku</strong></a> (Azerbaijan) - Baku City Circuit</li><li><a href="?s=supported-tracks/19" class="slide-link"><strong>Singapore</strong></a> - Marina Bay Street Circuit</li><li><a href="?s=supported-tracks/20" class="slide-link"><strong>United States</strong></a> (COTA) - Circuit of the Americas</li><li><a href="?s=supported-tracks/21" class="slide-link"><strong>Mexico</strong></a> - Autódromo Hermanos Rodríguez</li><li><a href="?s=supported-tracks/22" class="slide-link"><strong>Brazil</strong></a> (Interlagos) - Autódromo José Carlos Pace</li><li><a href="?s=supported-tracks/23" class="slide-link"><strong>Las Vegas</strong></a> - Las Vegas Strip Circuit</li><li><a href="?s=supported-tracks/24" class="slide-link"><strong>Qatar</strong></a> (Losail) - Lusail International Circuit</li><li><a href="?s=supported-tracks/25" class="slide-link"><strong>Abu Dhabi</strong></a> - Yas Marina Circuit</li></ul>',
+                alt: 'List of the 24 tracks supported by PyFy Telemetry F1 for corner-by-corner analysis.',
                 title: 'Supported Tracks',
-                description: '',
+                description: 'Get the top 3 coaching insights, prioritized and tailored to your driving style corner by corner, at 24 supported tracks.\nFind more lap time and progress toward higher AI levels and higher online divisions in F1 25* and the 2026 Season Pack DLC*.',
                 group: 'OVERVIEW'
             },
             {
                 image: 'images/tracks/Imola.png',
-                title: 'Imola (Emilia-Romagna) - NEW',
-                description: 'Autodromo Internazionale Enzo e Dino Ferrari',
+                alt: 'Imola (Autodromo Internazionale Enzo e Dino Ferrari) track map: the 19 corners (labeled T1 to T19) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 2 (Tamburello), Turn 7 (Tosa), Turn 13 (Acque Minerali), Turn 14 (Variante Alta). Examples of corner complexes: Turns 2-4 (Tamburello), Turns 5-6 (Villeneuve), Turns 11-13 (Acque Minerali), Turns 14-15 (Variante Alta), Turns 17-18 (Rivazza).',
+                title: 'Imola (Autodromo Internazionale Enzo e Dino Ferrari): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 2 (Tamburello) and Turn 14 (Variante Alta), or a faster commit to throttle at the exit of Turn 7 (Tosa) and Turn 13 (Acque Minerali).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Melbourne.png',
-                title: 'Melbourne (Australia)',
-                description: 'Albert Park Circuit',
+                alt: 'Melbourne (Albert Park Circuit) track map: the 14 corners (labeled T1 to T14) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 3 (Sharp Chicane), Turn 9 (Fast Chicane), Turn 11 (Ascari), Turn 14 (Prost). Examples of corner complexes: Turns 1-2 (Jones-Brabham), Turns 3-4 (Sharp Chicane), Turns 7-8 (Marina-Lauda), Turns 9-10 (Fast Chicane), Turns 13-14 (Senna-Prost).',
+                title: 'Melbourne (Albert Park Circuit): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 3 (Sharp Chicane) and Turn 9 (Fast Chicane), or a faster commit to throttle at the exit of Turn 11 (Ascari) and Turn 14 (Prost).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Shanghai.png',
-                title: 'Shanghai (China)',
-                description: 'Shanghai International Circuit',
+                alt: 'Shanghai (Shanghai International Circuit) track map: the 16 corners (labeled T1 to T16) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 4 (The Snail), Turn 9, Turn 11 (Snail 2), Turn 15. Examples of corner complexes: Turns 1-4 (The Snail), Turns 7-8 (High-Speed Chicane), Turns 9-10, Turns 11-12 (Snail 2), Turns 14-15.',
+                title: 'Shanghai (Shanghai International Circuit): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 9 and Turn 11 (Snail 2), or a faster commit to throttle at the exit of Turn 4 (The Snail) and Turn 15.\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Suzuka.png',
-                title: 'Suzuka (Japan)',
-                description: 'Suzuka International Racing Course',
+                alt: 'Suzuka (Suzuka International Racing Course) track map: the 18 corners (labeled T1 to T18) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 2 (Second Curve), Turn 7 (Dunlop Curve), Turn 8 (Degner 1), Turn 13 (Spoon Curve 1). Examples of corner complexes: Turns 1-2 (First and Second Curves), Turns 3-7 (S Curves), Turns 8-9 (Degner Curves), Turns 13-14 (Spoon Curve), Turns 16-18 (Casio Triangle).',
+                title: 'Suzuka (Suzuka International Racing Course): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 8 (Degner 1) and Turn 13 (Spoon Curve 1), or a faster commit to throttle at the exit of Turn 2 (Second Curve) and Turn 7 (Dunlop Curve).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Bahrain.png',
-                title: 'Bahrain',
-                description: 'Bahrain International Circuit',
+                alt: 'Bahrain (Bahrain International Circuit) track map: the 15 corners (labeled T1 to T15) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 1 (Michael Schumacher), Turn 7, Turn 12, Turn 14. Examples of corner complexes: Turns 1-3 (Michael Schumacher Corner), Turns 5-7 (High-Speed Sweepers), Turns 9-10, Turns 11-12, Turns 14-15 (Final Corners).',
+                title: 'Bahrain (Bahrain International Circuit): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 1 (Michael Schumacher) and Turn 14, or a faster commit to throttle at the exit of Turn 7 and Turn 12.\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Miami.png',
-                title: 'Miami',
-                description: 'Miami International Autodrome',
+                alt: 'Miami (Miami International Autodrome) track map: the 19 corners (labeled T1 to T19) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 3, Turn 8 (Marina Complex), Turn 11, Turn 17. Examples of corner complexes: Turns 1-3, Turns 4-6, Turns 7-8 (Marina Complex), Turns 11-13, Turns 14-16, Turns 17-18.',
+                title: 'Miami (Miami International Autodrome): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 11 and Turn 17, or a faster commit to throttle at the exit of Turn 3 and Turn 8 (Marina Complex).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Monaco.png',
-                title: 'Monaco',
-                description: 'Circuit de Monaco',
+                alt: 'Monaco (Circuit de Monaco) track map: the 19 corners (labeled T1 to T19) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 1 (Sainte Devote), Turn 10 (Nouvelle Chicane), Turn 16 (Piscine Chicane 2), Turn 19 (Antony Noghes). Examples of corner complexes: Turns 6-8 (Grand Hotel Complex), Turns 10-11 (Nouvelle Chicane), Turns 13-14 (Piscine Chicane 1), Turns 15-16 (Piscine Chicane 2), Turns 18-19 (Rascasse-Noghes).',
+                title: 'Monaco (Circuit de Monaco): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 1 (Sainte Devote) and Turn 10 (Nouvelle Chicane), or a faster commit to throttle at the exit of Turn 16 (Piscine Chicane 2) and Turn 19 (Antony Noghes).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Catalunya.png',
-                title: 'Barcelona (Catalunya)',
-                description: 'Circuit de Barcelona-Catalunya',
+                alt: 'Barcelona (Circuit de Barcelona-Catalunya) track map: the 14 corners (labeled T1 to T14) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 4 (Repsol), Turn 5, Turn 7 (Medium-speed Chicane), Turn 10 (La Caixa). Examples of corner complexes: Turns 1-2 (Elf), Turns 7-8 (Medium-speed Chicane), Turns 10-11 (La Caixa).',
+                title: 'Barcelona (Circuit de Barcelona-Catalunya): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 7 (Medium-speed Chicane) and Turn 10 (La Caixa), or a faster commit to throttle at the exit of Turn 4 (Repsol) and Turn 5.\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Montreal.png',
-                title: 'Montreal (Canada)',
-                description: 'Circuit Gilles Villeneuve',
+                alt: 'Montreal (Circuit Gilles Villeneuve) track map: the 14 corners (labeled T1 to T14) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 1 (Senna S), Turn 4 (Chicane 1), Turn 7 (Chicane 2), Turn 10 (The Hairpin). Examples of corner complexes: Turns 1-2 (Senna S), Turns 3-4 (Chicane 1), Turns 6-7 (Chicane 2), Turns 8-9 (Pont de la Concorde), Turns 10-11 (Hairpin Complex), Turns 13-14 (Wall of Champions Chicane).',
+                title: 'Montreal (Circuit Gilles Villeneuve): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 1 (Senna S) and Turn 10 (The Hairpin), or a faster commit to throttle at the exit of Turn 4 (Chicane 1) and Turn 7 (Chicane 2).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Austria.png',
-                title: 'Austria',
-                description: 'Red Bull Ring',
+                alt: 'Austria (Red Bull Ring) track map: the 10 corners (labeled T1 to T10) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 1 (Niki Lauda), Turn 3 (Ams Ag), Turn 4 (Rauch), Turn 6. Examples of corner complexes: Turns 4-5 (Rauch), Turns 7-8.',
+                title: 'Austria (Red Bull Ring): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 4 (Rauch) and Turn 6, or a faster commit to throttle at the exit of Turn 1 (Niki Lauda) and Turn 3 (Ams Ag).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Silverstone.png',
-                title: 'Silverstone (Great Britain)',
-                description: 'Silverstone Circuit',
+                alt: 'Silverstone (Silverstone Circuit) track map: the 18 corners (labeled T1 to T18) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 3 (Village), Turn 7 (Luffield), Turn 15 (Stowe), Turn 17 (Vale Chicane). Examples of corner complexes: Turns 3-4 (Village-Loop Complex), Turns 6-7 (Brooklands-Luffield), Turns 10-11 (Maggotts and Becketts 1), Turns 12-13 (Maggotts and Becketts 2), Turns 16-17 (Vale Chicane).',
+                title: 'Silverstone (Silverstone Circuit): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 3 (Village) and Turn 15 (Stowe), or a faster commit to throttle at the exit of Turn 7 (Luffield) and Turn 17 (Vale Chicane).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Spa.png',
-                title: 'Spa (Belgium)',
-                description: 'Circuit de Spa-Francorchamps',
+                alt: 'Spa (Circuit de Spa-Francorchamps) track map: the 19 corners (labeled T1 to T19) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 5 (Les Combes Chicane), Turn 8 (Bruxelles/Rivage), Turn 13 (Fagnes 2), Turn 19 (Bus Stop 2). Examples of corner complexes: Turns 2-4 (Raidillon Complex), Turns 5-6 (Les Combes Chicane), Turns 12-13 (Fagnes Chicane), Turns 18-19 (Bus Stop Chicane).',
+                title: 'Spa (Circuit de Spa-Francorchamps): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 5 (Les Combes Chicane) and Turn 8 (Bruxelles/Rivage), or a faster commit to throttle at the exit of Turn 13 (Fagnes 2) and Turn 19 (Bus Stop 2).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Hungaroring.png',
-                title: 'Hungary',
-                description: 'Hungaroring',
+                alt: 'Hungary (Hungaroring) track map: the 14 corners (labeled T1 to T14) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 1 (Hairpin), Turn 4 (Mansell), Turn 7 (Chicane 1), Turn 13. Examples of corner complexes: Turns 6-7 (Chicane 1), Turns 8-9 (Chicane 2).',
+                title: 'Hungary (Hungaroring): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 1 (Hairpin) and Turn 4 (Mansell), or a faster commit to throttle at the exit of Turn 7 (Chicane 1) and Turn 13.\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Zandvoort.png',
-                title: 'Zandvoort (Netherlands)',
-                description: 'Circuit Zandvoort',
+                alt: 'Zandvoort (Circuit Zandvoort) track map: the 14 corners (labeled T1 to T14) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 1 (Tarzan Hairpin), Turn 3 (Hugenholtz), Turn 9, Turn 11 (Hans Ernst 1). Examples of corner complexes: Turns 2-3 (Gerlach-Hugenholtz), Turns 11-12 (Hans Ernst Sequence).',
+                title: 'Zandvoort (Circuit Zandvoort): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 9 and Turn 11 (Hans Ernst 1), or a faster commit to throttle at the exit of Turn 1 (Tarzan Hairpin) and Turn 3 (Hugenholtz).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Monza.png',
-                title: 'Monza (Italy)',
-                description: 'Autodromo Nazionale di Monza',
+                alt: 'Monza (Autodromo Nazionale di Monza) track map: the 11 corners (labeled T1 to T11) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 1 (Rettifilo 1), Turn 5 (Roggia 2), Turn 6 (Lesmo 1), Turn 11 (Parabolica). Examples of corner complexes: Turns 1-2 (Rettifilo Chicane), Turns 4-5 (Roggia Chicane), Turns 8-10 (Ascari Complex).',
+                title: 'Monza (Autodromo Nazionale di Monza): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 1 (Rettifilo 1) and Turn 11 (Parabolica), or a faster commit to throttle at the exit of Turn 5 (Roggia 2) and Turn 6 (Lesmo 1).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Madrid.png',
-                title: 'Madrid',
-                description: 'Circuito de Madring',
+                alt: 'Madrid (Circuito de Madring) track map: the 22 corners (labeled T1 to T22) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 9, Turn 13, Turn 20, Turn 22 (El Parque). Examples of corner complexes: Turns 1-2 (Chicane 1), Turns 5-6 (Chicane 2), Turns 8-9, Turns 10-11 (La Chicane), Turns 14-16 (Las Enlazadas de Valdebebas), Turns 18-19.',
+                title: 'Madrid (Circuito de Madring): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 13 and Turn 20, or a faster commit to throttle at the exit of Turn 9 and Turn 22 (El Parque).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Baku.png',
-                title: 'Baku (Azerbaijan)',
-                description: 'Baku City Circuit',
+                alt: 'Baku (Baku City Circuit) track map: the 20 corners (labeled T1 to T20) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 4, Turn 7, Turn 10 (Castle Section 1), Turn 16. Examples of corner complexes: Turns 5-6 (Chicane), Turns 8-10 (Castle Section 1), Turns 11-12 (Castle Section 2), Turns 18-19.',
+                title: 'Baku (Baku City Circuit): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 7 and Turn 16, or a faster commit to throttle at the exit of Turn 4 and Turn 10 (Castle Section 1).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Singapore.png',
-                title: 'Singapore',
-                description: 'Marina Bay Street Circuit',
+                alt: 'Singapore (Marina Bay Street Circuit) track map: the 19 corners (labeled T1 to T19) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 1 (Sheares), Turn 5, Turn 7 (Memorial), Turn 17 (Chicane 2). Examples of corner complexes: Turns 1-3 (Sheares Complex), Turns 11-12 (Chicane 1), Turns 16-17 (Chicane 2), Turns 18-19 (Final Corners).',
+                title: 'Singapore (Marina Bay Street Circuit): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 1 (Sheares) and Turn 5, or a faster commit to throttle at the exit of Turn 7 (Memorial) and Turn 17 (Chicane 2).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Texas.png',
-                title: 'United States (COTA)',
-                description: 'Circuit of the Americas',
+                alt: 'United States (Circuit of the Americas) track map: the 20 corners (labeled T1 to T20) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 1 (Big Red), Turn 9, Turn 12, Turn 14. Examples of corner complexes: Turns 3-5 (The Esses), Turns 7-9, Turns 13-14, Turns 16-18 (Carousel).',
+                title: 'United States (Circuit of the Americas): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 1 (Big Red) and Turn 12, or a faster commit to throttle at the exit of Turn 9 and Turn 14.\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Mexico.png',
-                title: 'Mexico',
-                description: 'Autódromo Hermanos Rodríguez',
+                alt: 'Mexico (Autódromo Hermanos Rodríguez) track map: the 17 corners (labeled T1 to T17) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 1, Turn 4, Turn 9 (Esses 1), Turn 15 (Foro Sol). Examples of corner complexes: Turns 1-3, Turns 4-5, Turns 7-9 (Esses 1), Turns 10-11 (Esses 2), Turns 13-15 (Foro Sol).',
+                title: 'Mexico (Autódromo Hermanos Rodríguez): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 1 and Turn 4, or a faster commit to throttle at the exit of Turn 9 (Esses 1) and Turn 15 (Foro Sol).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Brazil.png',
-                title: 'Brazil (Interlagos)',
-                description: 'Autódromo José Carlos Pace',
+                alt: 'Brazil (Autódromo José Carlos Pace) track map: the 15 corners (labeled T1 to T15) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 2 (Senna S), Turn 4 (Descida do Lago), Turn 10 (Bico de Pato), Turn 12 (Junção). Examples of corner complexes: Turns 1-2 (Senna S), Turns 4-5 (Descida do Lago), Turns 6-7 (Ferradura), Turns 8-9, Turns 13-14 (Subida dos Boxes).',
+                title: 'Brazil (Autódromo José Carlos Pace): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 4 (Descida do Lago) and Turn 12 (Junção), or a faster commit to throttle at the exit of Turn 2 (Senna S) and Turn 10 (Bico de Pato).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/LasVegas.png',
-                title: 'Las Vegas',
-                description: 'Las Vegas Strip Circuit',
+                alt: 'Las Vegas (Las Vegas Strip Circuit) track map: the 17 corners (labeled T1 to T17) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 2, Turn 5 (Westchester), Turn 12 (Sands), Turn 14 (Harmon). Examples of corner complexes: Turns 1-2, Turns 3-4, Turns 7-9 (Sphere), Turns 14-15 (Harmon).',
+                title: 'Las Vegas (Las Vegas Strip Circuit): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 12 (Sands) and Turn 14 (Harmon), or a faster commit to throttle at the exit of Turn 2 and Turn 5 (Westchester).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/Losail.png',
-                title: 'Qatar (Losail)',
-                description: 'Lusail International Circuit',
+                alt: 'Qatar (Lusail International Circuit) track map: the 16 corners (labeled T1 to T16) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 1 (First Corner), Turn 4, Turn 6 (Hairpin), Turn 16 (Final Corner). Examples of corner complexes: Turns 9-10.',
+                title: 'Qatar (Lusail International Circuit): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 1 (First Corner) and Turn 16 (Final Corner), or a faster commit to throttle at the exit of Turn 4 and Turn 6 (Hairpin).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
             },
             {
                 image: 'images/tracks/AbuDhabi.png',
-                title: 'Abu Dhabi',
-                description: 'Yas Marina Circuit',
+                alt: 'Abu Dhabi (Yas Marina Circuit) track map: the 16 corners (labeled T1 to T16) that PyFy Telemetry F1 analyzes, highlighted from entry to the apex to exit. Examples of priority corners to analyze: Turn 5 (The Hairpin), Turn 7 (Chicane), Turn 9 (Marsa Corner), Turn 14 (Hotel Section). Examples of corner complexes: Turns 2-4, Turns 6-7 (Chicane), Turns 10-11, Turns 12-14 (Hotel Section).',
+                title: 'Abu Dhabi (Yas Marina Circuit): top 3 coaching insights',
+                description: 'For example: the quickest braking and gearshift sequence for Turn 5 (The Hairpin) and Turn 9 (Marsa Corner), or a faster commit to throttle at the exit of Turn 7 (Chicane) and Turn 14 (Hotel Section).\nUse the best app for turn-by-turn telemetry analysis to pinpoint technique and consistency improvements you can use right away to gain lap time.',
                 group: 'TRACK MAP'
-            },
+            }
+        ]
+    },
+    'whats-new': {
+        title: 'What\'s New',
+        description: 'What\'s new in each 0.3.x release.',
+        intro: 'What\'s new in each 0.3.x release.',
+        slides: [
             {
-                markdown: '<p><strong>PyFy Telemetry F1 versions 0.3.x</strong> add multiple new features:</p><ul class="whats-new-list"><li><strong>0.3.4:</strong> Menus and session pickers open instantly; charts, plots and LLM-debrief packages that were already generated once reopen immediately. Chart analysis is ~33% faster.</li><li><strong>0.3.4:</strong> Sharper coaching analytics: new model for estimating time lost to early braking or late throttle commitment, more precise scorecard metrics, and UX improvements on key charts.</li><li><strong>0.3.3:</strong> Added support for Las Vegas and Imola - 24 tracks supported in total</li><li><strong>0.3.3:</strong> New capture format that is ~3-4x smaller, and a migration option for older captures</li><li><strong>0.3.2:</strong> Added support for United States (COTA), Mexico and Brazil (Interlagos)</li><li><strong>0.3.1:</strong> Reference laps adjusted to your fuel load and tyre compound</li><li><strong>0.3.1:</strong> Improved built-in Qualifying & Race reference laps for all tracks</li><li><strong>0.3.1:</strong> Braking point and throttle consistency charts show time lost directly on the chart</li><li>2026-regulations support: S-Mode (Active Aero), Boost/Overtake mode, 24-car grids, etc.</li><li>2026 UDP telemetry format (in addition to 2025)</li><li>Madrid as the newest 2026 track</li><li>Built-in reference laps for Race & Qualifying on relevant charts to aim for an achievable, challenging target</li><li>Circuit minimap on each chart to more easily orient where on track a finding applies</li><li>Online races support (coaches pace reproducibility and racecraft) in addition to offline races</li><li>UX of CLI menus: turn-key app starts, one-keypress analysis, charts open as a reel with set defaults, etc.</li><li>Performance boost for chart rendering and analysis</li><li>Battery harvesting chart and analysis against the reference</li><li>Racing-line analysis directly on the chart</li><li>Scorecard redesigned for a high-level overview and opportunities/coaching insights</li></ul>',
+                markdown: window.WHATS_NEW,
                 title: 'New in 0.3.x',
-                description: 'PyFyTelemetryF1 0.3.x adds new key features: support for 2026 regulations and 2026 UDP telemetry format, support for Madrid & 5 new tracks, built-in reference laps and circuit minimap on every relevant chart, online race analysis, redesigned scorecard, a ~3-4x smaller capture format, significant performance boost, and more.',
+                description: 'PyFy Telemetry F1 0.3.x adds new key features: support for 2026 regulations and 2026 UDP telemetry format, support for Madrid & 5 new tracks, built-in reference laps and circuit minimap on every relevant chart, online race analysis, redesigned scorecard, a ~3-4x smaller capture format, significant performance boost, and more.',
                 group: 'NEW IN 0.3.x'
             }
         ]
@@ -571,5 +603,5 @@ Object.keys(SCENARIOS).forEach(function (id) {
 const APP_LINKS = {
     'app-link-1': 'supported-tracks/1',   // supported tracks
     'app-link-2': 'install/5',            // in-game UDP telemetry settings
-    'app-link-3': 'supported-tracks/26'   // new in 0.3.x
+    'app-link-3': 'whats-new/1'           // what's new
 };

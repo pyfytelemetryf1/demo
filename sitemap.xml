@@ -509,8 +509,8 @@ Use t</image:caption>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Shanghai.png</image:loc>
       <image:title>Shanghai (Shanghai International Circuit): top 3 coaching insights</image:title>
-      <image:caption>For example: the quickest braking and gearshift sequence for Turn 9 and Turn 11 (Snail 2), or a faster commit to throttle at the exit of Turn 4 (The Snail) and Turn 15.
-Use the best app for turn-by-tu</image:caption>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 6 (First Hairpin) and Turn 11 (Snail 2), or a faster commit to throttle at the exit of Turn 10 and Turn 15.
+Use the best app for turn-</image:caption>
     </image:image>
   </url>
   <url>
@@ -520,7 +520,7 @@ Use the best app for turn-by-tu</image:caption>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Suzuka.png</image:loc>
       <image:title>Suzuka (Suzuka International Racing Course): top 3 coaching insights</image:title>
-      <image:caption>For example: the quickest braking and gearshift sequence for Turn 8 (Degner 1) and Turn 13 (Spoon Curve 1), or a faster commit to throttle at the exit of Turn 2 (Second Curve) and Turn 7 (Dunlop Curve</image:caption>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 8 (Degner 1) and Turn 13 (Spoon Curve 1), or a faster commit to throttle at the exit of Turn 2 (Second Curve) and Turn 17 (Casio Trian</image:caption>
     </image:image>
   </url>
   <url>
@@ -530,7 +530,7 @@ Use the best app for turn-by-tu</image:caption>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Bahrain.png</image:loc>
       <image:title>Bahrain (Bahrain International Circuit): top 3 coaching insights</image:title>
-      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Michael Schumacher) and Turn 14, or a faster commit to throttle at the exit of Turn 7 and Turn 12.
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Michael Schumacher) and Turn 14, or a faster commit to throttle at the exit of Turn 4 and Turn 11.
 Use the best app for turn-by-tur</image:caption>
     </image:image>
   </url>
@@ -573,8 +573,7 @@ Use the bes</image:caption>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Montreal.png</image:loc>
       <image:title>Montreal (Circuit Gilles Villeneuve): top 3 coaching insights</image:title>
-      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Senna S) and Turn 10 (The Hairpin), or a faster commit to throttle at the exit of Turn 4 (Chicane 1) and Turn 7 (Chicane 2).
-Use th</image:caption>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Senna S) and Turn 10 (The Hairpin), or a faster commit to throttle at the exit of Turn 7 (Chicane 2) and Turn 14 (Wall of Champions</image:caption>
     </image:image>
   </url>
   <url>
@@ -584,7 +583,7 @@ Use th</image:caption>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Austria.png</image:loc>
       <image:title>Austria (Red Bull Ring): top 3 coaching insights</image:title>
-      <image:caption>For example: the quickest braking and gearshift sequence for Turn 4 (Rauch) and Turn 6, or a faster commit to throttle at the exit of Turn 1 (Niki Lauda) and Turn 3 (Ams Ag).
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Niki Lauda) and Turn 6, or a faster commit to throttle at the exit of Turn 3 (Ams Ag) and Turn 4 (Rauch).
 Use the best app for turn</image:caption>
     </image:image>
   </url>
@@ -682,8 +681,8 @@ Use the best app for </image:caption>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Texas.png</image:loc>
       <image:title>United States (Circuit of the Americas): top 3 coaching insights</image:title>
-      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Big Red) and Turn 12, or a faster commit to throttle at the exit of Turn 9 and Turn 14.
-Use the best app for turn-by-turn telemetry</image:caption>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Big Red) and Turn 12, or a faster commit to throttle at the exit of Turn 5 and Turn 9.
+Use the best app for turn-by-turn telemetry </image:caption>
     </image:image>
   </url>
   <url>
@@ -693,8 +692,8 @@ Use the best app for turn-by-turn telemetry</image:caption>
     <image:image>
       <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Mexico.png</image:loc>
       <image:title>Mexico (Autódromo Hermanos Rodríguez): top 3 coaching insights</image:title>
-      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 and Turn 4, or a faster commit to throttle at the exit of Turn 9 (Esses 1) and Turn 15 (Foro Sol).
-Use the best app for turn-by-turn</image:caption>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 and Turn 4, or a faster commit to throttle at the exit of Turn 6 and Turn 14 (Foro Sol).
+Use the best app for turn-by-turn telemetry</image:caption>
     </image:image>
   </url>
   <url>

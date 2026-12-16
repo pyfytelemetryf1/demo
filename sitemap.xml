@@ -3,31 +3,37 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/guide/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/csv-format/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/sample-data/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/1/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -39,6 +45,7 @@ Each bar represents the gap between your median and your b</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/2/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -50,6 +57,7 @@ Red is where you’re slower, green is where you’re faster. Focus on the named
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/3/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -61,6 +69,7 @@ Wide spreads away from the re</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/4/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -72,6 +81,7 @@ Late or scattered commitment is exit speed left on the table.</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/5/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -83,6 +93,7 @@ The footnote points out divergences worth correcting.</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/6/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -94,6 +105,7 @@ The fastest lap is highlighted vs the dashed purple reference. See whether</imag
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/7/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -105,6 +117,7 @@ The fastest lap is highlighted vs the dashed purple reference. See whether you&#
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/8/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -115,6 +128,7 @@ The fastest lap is highlighted vs the dashed purple reference. See whether you&#
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/9/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -126,6 +140,7 @@ The straights where the reference spends more are the straights</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/10/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -137,6 +152,7 @@ Over-harvesting where the reference does not is speed scrubbed on entry.</image:
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/11/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -148,6 +164,7 @@ drag and drop the analysis ZIP into your pref</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/12/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -158,6 +175,7 @@ drag and drop the analysis ZIP into your pref</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/13/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -169,6 +187,7 @@ biggest opportunities (identified per turn/corner) to gain lap time or find extr
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/highlights/14/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -179,17 +198,14 @@ Shows where to find more speed </image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/highlights/15/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/1/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -200,6 +216,7 @@ Shows where to find more speed </image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/2/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -211,6 +228,7 @@ Red is where you’re slower, green is where you’re faster. The footnote names
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/3/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -222,6 +240,7 @@ Wide spreads away from the re</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/4/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -233,6 +252,7 @@ Late or scattered commitment is exit speed left on the table.</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/5/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -243,6 +263,7 @@ Late or scattered commitment is exit speed left on the table.</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/6/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -254,6 +275,7 @@ The footnote points out divergences worth correcting.</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/7/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -265,6 +287,7 @@ The fastest lap is highlighted vs the dashed purple reference. See whether</imag
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/8/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -276,6 +299,7 @@ The fastest lap is highlighted vs the dashed purple reference. See whether you&#
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/9/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -285,18 +309,8 @@ The fastest lap is highlighted vs the dashed purple reference. See whether you&#
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/10/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-    <image:image>
-      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/10_lines_T12_T13_T14_racing_line.png</image:loc>
-      <image:title>Racing Line - T12+T13+T14</image:title>
-      <image:caption>Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.
-The footnote points out divergences worth correcting.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/11/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -308,6 +322,7 @@ The fastest lap is highlighted vs the dashed purple reference. </image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/12/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -318,40 +333,8 @@ See where your minimum speed sits, and how much speed you carry out of each corn
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/13/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-    <image:image>
-      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/13_energy_ers_deployment_pattern.png</image:loc>
-      <image:title>ERS Deployment Pattern</image:title>
-      <image:caption>Finally, optimize ERS. How much battery you deploy on the run to each corner, lap by lap, against the reference pattern (dashed purple).
-The straights where the reference spends more are the straights</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/14/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-    <image:image>
-      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/14_energy_ers_harvesting_pattern.png</image:loc>
-      <image:title>ERS Harvesting Pattern</image:title>
-      <image:caption>The other half of ERS: battery recovered into each corner, lap by lap, against the reference (dashed purple).
-Over-harvesting where the reference does not is speed scrubbed on entry.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/15/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-    <image:image>
-      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/15_overview_scorecard.png</image:loc>
-      <image:title>Session Scorecard</image:title>
-      <image:caption>The whole session on one card: context, race start, technique scores, consistency scores, plus the two
-biggest opportunities (identified per turn/corner) to gain lap time or find extra pace right now.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/16/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -363,6 +346,7 @@ Pick your strongest session as the baseline, or the one you </image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/17/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -374,6 +358,7 @@ See whether you’re extracting performance from each tyre compound you used.</i
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/18/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -385,6 +370,7 @@ Steeper than expected means you&#x27;re overdriving the tyre or not handling los
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/19/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -395,6 +381,7 @@ Steeper than expected means you&#x27;re overdriving the tyre or not handling los
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/full-reel/20/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -404,28 +391,14 @@ Steeper than expected means you&#x27;re overdriving the tyre or not handling los
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/21/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-    <image:image>
-      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/21_overview_fastest_lap_track_map.png</image:loc>
-      <image:title>Lap Heat Map vs Reference</image:title>
-      <image:caption>Your fastest lap drawn on the circuit, comparing speed deltas vs. the reference through each turn. For example: T5 is faster in, slower out; the reverse should be true.
-Shows where to find more speed </image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/22/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
     <loc>https://pyfytelemetryf1.github.io/demo/llm/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/llm/1/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -436,6 +409,7 @@ Shows where to find more speed </image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/llm/2/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -446,6 +420,7 @@ Shows where to find more speed </image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/llm/3/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -456,6 +431,7 @@ Shows where to find more speed </image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/llm/4/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -466,22 +442,20 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/llm/5/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/1/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/2/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -493,6 +467,7 @@ For online races, assess racecraft in wheel-to-wheel action, avoiding incidents,
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/3/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -504,6 +479,7 @@ Use t</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/4/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -515,6 +491,7 @@ Use the best app for turn-</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/5/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -525,6 +502,7 @@ Use the best app for turn-</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/6/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -536,6 +514,7 @@ Use the best app for turn-by-tur</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/7/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -547,6 +526,7 @@ Use the best app for turn-by-turn te</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/8/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -557,6 +537,7 @@ Use the best app for turn-by-turn te</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/9/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -568,6 +549,7 @@ Use the bes</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/10/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -578,6 +560,7 @@ Use the bes</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/11/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -589,6 +572,7 @@ Use the best app for turn</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/12/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -600,6 +584,7 @@ Use the b</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/13/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -610,6 +595,7 @@ Use the b</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/14/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -621,6 +607,7 @@ Use the best app for t</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/15/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -632,6 +619,7 @@ Use the b</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/16/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -643,6 +631,7 @@ Use th</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/17/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -654,6 +643,7 @@ Use the best app for turn-by-turn teleme</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/18/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -665,6 +655,7 @@ Use the best app for turn-by-turn </image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/19/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -676,6 +667,7 @@ Use the best app for </image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/20/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -687,6 +679,7 @@ Use the best app for turn-by-turn telemetry </image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/21/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -698,6 +691,7 @@ Use the best app for turn-by-turn telemetry</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/22/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -709,6 +703,7 @@ U</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/23/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -720,6 +715,7 @@ Use the best app for t</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/24/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -731,6 +727,7 @@ Use the best a</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/25/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -740,32 +737,26 @@ Use the best a</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/26/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
     <loc>https://pyfytelemetryf1.github.io/demo/whats-new/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/whats-new/1/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/whats-new/2/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/1/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -777,6 +768,7 @@ No account or cloud services, no ads or in-app purchases, no data collec</image:
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/2/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -787,6 +779,7 @@ No account or cloud services, no ads or in-app purchases, no data collec</image:
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/3/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -798,6 +791,7 @@ Optional: change ports and capture options or add a Desktop shortcut in Listener
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/4/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -808,6 +802,7 @@ Optional: change ports and capture options or add a Desktop shortcut in Listener
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/5/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -819,6 +814,7 @@ IP Address remain</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/6/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -830,6 +826,7 @@ Optional: change ports in Listener settings.</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/7/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -840,6 +837,7 @@ Optional: change ports in Listener settings.</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/8/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -851,6 +849,7 @@ It is recommended to keep &quot;Record raw telemetry&quot; on.</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/9/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -862,6 +861,7 @@ Then, tweak the Listener settings to enable console support.</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/10/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -872,6 +872,7 @@ Then, tweak the Listener settings to enable console support.</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/install/11/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -882,17 +883,14 @@ All other settings rem</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/install/12/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
     <loc>https://pyfytelemetryf1.github.io/demo/capture/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/capture/1/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -903,6 +901,7 @@ All other settings rem</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/capture/2/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -913,6 +912,7 @@ All other settings rem</image:caption>
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/capture/3/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -924,6 +924,7 @@ Optionally, select &quot;Prepare LLM-debrief package&quot; to get a bundled ZIP 
   </url>
   <url>
     <loc>https://pyfytelemetryf1.github.io/demo/capture/4/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -932,10 +933,5 @@ Optionally, select &quot;Prepare LLM-debrief package&quot; to get a bundled ZIP 
       <image:caption>Every track you&#x27;ve driven is listed on one screen. Pick a track, then a specific session, and get prioritized coaching insights instantly.
 The charts reel opens automatically.</image:caption>
     </image:image>
-  </url>
-  <url>
-    <loc>https://pyfytelemetryf1.github.io/demo/capture/5/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
   </url>
 </urlset>

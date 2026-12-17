@@ -4,11 +4,16 @@
 
 Install the app from the Microsoft Store and launch it. The first start creates a default configuration (network ports, capture preferences) and shows a short installation note. You can change the settings, and create a Desktop shortcut, from **Telemetry & Settings > Listener settings**.
 
-Once configured, the app starts listening for telemetry automatically. Just start the game and start driving - the app detects each session, records your telemetry, and saves it when you're done.
-
 The main screen shows a status bar confirming the app is active. Press the indicated keys to open the menu for analysis, settings, and more.
 
 For a map of every menu and screen, see [13. App menus at a glance](#13-app-menus-at-a-glance).
+
+### How the PyFy Telemetry App Works
+
+1. **Start the app**: Open PyFy Telemetry F1 on your PC. It waits for the game to start.
+2. **Start the game and drive**: Race in F1 25 on PC or Console, as you usually would. Just starting out? Complete the one-time in-game [telemetry setup](#2-setting-up-f1-25-and-your-sim-racing-software).
+3. **The app captures telemetry automatically**: Data for every lap and every corner is recorded locally while you drive.
+4. **Get insights immediately after the race**: After the chequered flag, select **Latest Race: Charts & Analysis** and see exactly where to find lap time on your next drive.
 
 ## 2. Setting Up F1 25 and Your Sim Racing Software
 

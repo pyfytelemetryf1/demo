@@ -524,33 +524,29 @@ body.drawer-open .nav-prev {
 
 .slide-image.linked { cursor: pointer; }
 
-/* A slide's callout floats over the lower right of its image */
+/* A slide's callout floats over the lower right of its image, drawn like the strip of the How It Works slide */
 .slide-callout {
     position: absolute;
     right: 3%;
     bottom: 12%;
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    padding: 5px 10px;
-    background: rgba(13, 17, 23, 0.95);
-    border: 1px solid transparent;
-    border-radius: 6px;
-    color: var(--accent);
-    font-size: 0.72rem;
-    font-weight: 500;
+    gap: 14px;
+    padding: 8px 16px;
+    background: #16263a;
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 0.86rem;
+    line-height: 1.4;
     text-decoration: none;
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
-    transition: color var(--transition-fast), border-color var(--transition-fast);
 }
-.slide-callout:hover { border-color: var(--accent); color: var(--accent-hover); }
-.slide-callout-arrow {
-    width: 18px;
-    height: 9px;
-    background-color: currentColor;
-    -webkit-mask: url('images/ui/arrow-right.png') center / contain no-repeat;
-    mask: url('images/ui/arrow-right.png') center / contain no-repeat;
-}
+.slide-callout:hover { background: #1c3350; }
+.slide-callout > span:first-child { position: relative; top: -1px; text-box: trim-both cap alphabetic; white-space: nowrap; }
+.slide-callout::before { content: ''; flex: none; width: 36px; height: 24px; background: url(images/ui/controller.svg) center / contain no-repeat; }
+.slide-callout-arrow, .flow-arrow { flex: none; width: 22px; height: 22px; background: url(images/ui/arrow.svg) center / contain no-repeat; }
+@media (max-width: 600px) { .slide-callout { right: 50%; transform: translateX(50%); } }
 .slide-image.loading ~ .slide-callout { visibility: hidden; }
 .slide-image.loading { opacity: 0; }
 .slide-image.loaded { opacity: 1; }
@@ -1099,6 +1095,7 @@ body.drawer-open .caption-bar {
     .slide-area { padding: 8px 56px; }
     .caption-left { max-height: 6.5rem; overflow: hidden; transition: max-height 0.25s ease; }
     .caption-left.expanded { max-height: 50vh; }
+    .caption-left.text-first { max-height: 50vh; transition: none; }
     .footer-disclaimer { max-height: 1.7rem; overflow: hidden; transition: max-height 0.25s ease; cursor: pointer; }
     .footer-disclaimer.expanded { max-height: 10rem; }
     .drawer-menu-secondary { max-height: 70px; overflow: hidden; transition: max-height 0.25s ease; }
@@ -1357,6 +1354,7 @@ body.drawer-open .caption-bar {
 html:has(body[data-page]) { height: auto; overflow: auto; }
 body[data-page] { height: auto; min-height: 100vh; overflow: visible; }
 body[data-page] .site-header { position: sticky; top: 0; z-index: 20; }
+body[data-page] .page-doc :is(h2, h3, h4) { scroll-margin-top: 88px; }
 body[data-page] main.viewer[hidden] { display: none; }
 .page-doc {
     flex: 1;
@@ -1421,4 +1419,39 @@ body[data-page="landing"] main.page-doc, body[data-page="reel"] main.page-doc { 
         color: var(--text-muted);
     }
     body[data-slide] .slide-counter { order: 3; margin-left: 6px; font-size: 0.72rem; }
+}
+
+/* === How It Works flow === */
+.slide-markdown:has(.flow) { max-width: 1240px; padding: 14px 28px 12px; overflow-x: hidden; }
+.slide-markdown .flow { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 18px 44px; margin: 0; padding: 0; }
+.flow-card { position: relative; margin: 0 !important; background: var(--bg-primary); border: 1px solid var(--border); border-radius: 8px; }
+.flow-card::after { content: ''; position: absolute; width: 14px; height: 14px; border: solid var(--accent); border-width: 3px 3px 0 0; left: calc(100% + 11px); top: 50%; transform: translateY(-50%) rotate(45deg); }
+.flow-card:nth-child(even)::after { display: none; }
+.flow-art { position: relative; aspect-ratio: 826 / 212; border-bottom: 1px solid var(--border); border-radius: 7px 7px 0 0; overflow: hidden; background: #0c0c0c; }
+.flow-shot { width: 100%; height: 100%; background: #0c0c0c no-repeat left top / 100% auto; }
+.flow-shot-1 { background-image: url(images/how-it-works/1_waiting.png); }
+.flow-shot-2 { background-image: url(images/how-it-works/2_drive.jpg); background-position: center; background-size: cover; }
+.flow-shot-3 { background-image: url(images/how-it-works/3_live.png); }
+.flow-shot-4 { background-image: url(images/how-it-works/4_latest_race.png); }
+.flow-chart { position: absolute; right: 8px; top: 8px; height: 66%; aspect-ratio: 984 / 575; background: url(images/highlights/turn_time_delta.png) center top / cover; border: 1px solid #6e7681; border-radius: 4px; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.8); }
+.flow-text { padding: 9px 14px 10px; }
+.slide-markdown .flow-text h3 { margin: 0 0 3px; font-size: 1rem; line-height: 22px; display: flex; gap: 9px; align-items: baseline; }
+.flow-step { --size: 24px; --drop: 6px; flex: none; width: var(--size); height: var(--size); position: relative; top: var(--drop); margin-top: calc(-1 * var(--drop)); }
+.flow-step circle { fill: var(--accent); }
+.flow-step text { fill: var(--bg-primary); font-size: 13px; font-weight: 700; }
+.slide-markdown .flow-text p { margin: 0 0 0 33px; font-size: 0.82rem; line-height: 1.4; color: var(--text-secondary); }
+.slide-markdown a.flow-next { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 14px 0 0; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 8px; background: #16263a; color: var(--text-primary); font-size: 0.86rem; line-height: 1.4; text-decoration: none; }
+.slide-markdown a.flow-next:hover { background: #1c3350; }
+.flow-bars { flex: 0 0 30px; height: 26px; fill: #ff6b6b; }
+.flow-teal { fill: #4ecdc4; }
+@media (max-width: 820px) {
+    .slide-markdown:has(.flow) { padding: 12px; }
+    .slide-markdown .flow { grid-template-columns: 1fr; gap: 20px; }
+    .flow-card:nth-child(2)::after { display: block; }
+    .flow-card::after { width: 9px; height: 9px; left: 50%; top: calc(100% + 3px); transform: translateX(-50%) rotate(135deg); }
+    .slide-markdown a.flow-next, .slide-callout { font-size: 0.78rem; gap: 12px; padding: 8px 12px; }
+    .flow-text { padding: 6px 10px 8px; }
+    .slide-markdown .flow-text h3 { font-size: 0.88rem; margin-bottom: 1px; }
+    .flow-step { --size: 20px; --drop: 5px; }
+    .slide-markdown .flow-text p { font-size: 0.76rem; margin-left: 29px; }
 }

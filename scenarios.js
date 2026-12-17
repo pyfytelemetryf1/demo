@@ -4,6 +4,7 @@
  * Each scenario has:
  *   id - matches the tab data-scenario attribute
  *   title - scenario display name
+ *   textFirst - if true, a small screen starts with the whole caption text, for a reel to read rather than to look at
  *   slides[] - ordered array of slide objects:
  *     image - path to image (relative to demo/)
  *     title - caption title
@@ -17,7 +18,7 @@
 const LLM_DISCLAIMER = 'LLM analysis uses a third-party service of your choice, only data you upload is sent to them. Their terms apply.';
 
 const WELCOME_SLIDE = {
-    markdown: '<p><strong>PyFy Telemetry F1</strong> is compatible with EA Sports F1 25*, including the 2026 Season Pack (F1 26* DLC).<br/>Capture sim racing telemetry and turn it into practical, corner-by-corner coaching insights you can use right away to find lap time.</p><p class="welcome-slide-beta">Available on Windows 10/11. Turn-by-turn analysis supported at <a href="?s=supported-tracks/1" class="slide-link">24 tracks</a>, more added regularly!<br/>Keyboard-friendly CLI with a built-in menu and a polished UX.</p><p class="welcome-slide-cta">Get the app, free in the <a href="https://apps.microsoft.com/detail/9P60JSFXGLG0" target="_blank" rel="noopener" class="slide-link welcome-store-link">Microsoft Store</a>, or see <a href="?s=highlights/1" class="slide-link">key features</a> in the <a href="#" class="slide-open-drawer">menu</a>, including a <a href="?s=install/1" class="slide-link">quick setup guide</a> (PC or Console).</p><p class="welcome-slide-fine-print">No ads or in-app purchases, no account or cloud services, no data collection.</p>',
+    markdown: '<p><strong>PyFy Telemetry F1</strong> is fully compatible with EA Sports F1 25*, including the 2026 Season Pack (F1 26* DLC).<br/>Capture sim racing telemetry and turn it into practical, corner-by-corner coaching insights you can use right away to find lap time.</p><p class="welcome-slide-beta">Available on Windows 10/11. Turn-by-turn analysis supported at <a href="?s=supported-tracks/1" class="slide-link">24 tracks</a>, more added regularly!<br/>Keyboard-friendly CLI with a built-in menu and a polished UX.</p><p class="welcome-slide-cta">Get the app, free in the <a href="https://apps.microsoft.com/detail/9P60JSFXGLG0" target="_blank" rel="noopener" class="slide-link welcome-store-link">Microsoft Store</a>, or see the <a href="?s=highlights/1" class="slide-link">top features</a> in the <a href="#" class="slide-open-drawer">menu</a>, including a <a href="?s=install/1" class="slide-link">quick setup guide</a> (PC or Console).</p><p class="welcome-slide-fine-print">No ads or in-app purchases, no account or cloud services, no data collection.</p>',
     title: 'PyFy Telemetry: F1 Performance Analysis',
     description: 'Capture sim racing telemetry and turn it into practical, turn-by-turn/corner-by-corner insights you can use right away to gain lap time.',
     group: 'WELCOME'
@@ -26,66 +27,72 @@ const WELCOME_SLIDE = {
 const SCENARIOS = {
     highlights: {
         title: 'Top Features',
-        description: 'Find lap time, improve your technique.',
-        intro: 'Find lap time, improve your technique.',
+        description: 'Find lap time, improve your technique',
+        intro: 'Find lap time, improve your technique',
         slides: [
             {
+                markdown: '<ol class="flow"><li class="flow-card"><div class="flow-art"><div class="flow-shot flow-shot-1" role="img" aria-label="The app just started, waiting for telemetry from the game"></div></div><div class="flow-text"><h3><svg class="flow-step" viewBox="0 0 24 24" role="img" aria-label="Step 1"><circle cx="12" cy="12" r="12"/><text x="12" y="16.7" text-anchor="middle">1</text></svg>Start the app</h3><p>Open PyFy Telemetry F1 on your PC. It waits for the game to start.</p></div></li><li class="flow-card"><div class="flow-art"><div class="flow-shot flow-shot-2" role="img" aria-label="A blue Formula car on a wet track, throwing up spray"></div></div><div class="flow-text"><h3><svg class="flow-step" viewBox="0 0 24 24" role="img" aria-label="Step 2"><circle cx="12" cy="12" r="12"/><text x="12" y="16.7" text-anchor="middle">2</text></svg>Start the game and drive</h3><p>Race in F1 25* on PC or Console, as you usually would.<br>Just starting out? Complete the one-time in-game <a href="?s=install/5" class="slide-link">telemetry setup</a>.</p></div></li><li class="flow-card"><div class="flow-art"><div class="flow-shot flow-shot-3" role="img" aria-label="The app recording lap 3 of an Abu Dhabi race, with position, gap and lap times"></div></div><div class="flow-text"><h3><svg class="flow-step" viewBox="0 0 24 24" role="img" aria-label="Step 3"><circle cx="12" cy="12" r="12"/><text x="12" y="16.7" text-anchor="middle">3</text></svg>The app captures telemetry automatically</h3><p>Data for every lap and every corner is recorded locally while you drive.</p></div></li><li class="flow-card"><div class="flow-art"><div class="flow-shot flow-shot-4" role="img" aria-label="The app after the race, with Latest Race: Charts and Analysis selected"></div><div class="flow-chart" role="img" aria-label="The Time Left on Table chart, with the top three corners in red"></div></div><div class="flow-text"><h3><svg class="flow-step" viewBox="0 0 24 24" role="img" aria-label="Step 4"><circle cx="12" cy="12" r="12"/><text x="12" y="16.7" text-anchor="middle">4</text></svg>Get insights immediately after the race</h3><p>After the chequered flag, select <a href="?s=highlights/2" class="slide-link"><strong>Latest Race: Charts &amp; Analysis</strong></a> and see exactly where to find lap time on your next drive.</p></div></li></ol><a class="flow-next slide-link" href="?s=highlights/2"><svg class="flow-bars" viewBox="0 0 30 26" aria-hidden="true"><rect x="0" y="1" width="6" height="24" rx="1"/><rect x="8" y="8" width="6" height="17" rx="1"/><rect class="flow-teal" x="16" y="13" width="6" height="12" rx="1"/><rect class="flow-teal" x="24" y="18" width="6" height="7" rx="1"/></svg><span>See examples of the most useful charts from our own races. After your session, you get the same charts for your own laps.</span><span class="flow-arrow" aria-hidden="true"></span></a>',
+                title: 'How the PyFy Telemetry App Works',
+                description: 'Start the app, race as usual, then immediately see your priority corners and opportunities, and improve your pace in the very next race. No telemetry know-how needed.',
+                group: 'START HERE'
+            },
+            {
                 image: 'images/highlights/turn_time_delta.png',
-                title: 'Time Left on Table',
+                title: 'Example Chart: Time Left on Table',
                 description: 'First, get back lap time right away: execute consistently closer to your best in the top three corners or complexes identified on this chart.\nEach bar represents the gap between your median and your best through the turn - pace you already have.',
                 group: 'FIND LAP TIME / TURN ANALYSIS'
             },
             {
                 image: 'images/highlights/turn_time_delta_reference.png',
-                title: 'Time Gained / Lost per Turn vs Reference',
+                title: 'Example Chart: Time Gained / Lost per Turn vs Reference',
                 description: 'Then, find more pace: turn by turn against the track’s built-in reference.\nRed is where you’re slower, green is where you’re faster. Focus on the named corners that are worth the most.',
                 group: 'FIND MORE PACE / TURN ANALYSIS'
             },
             {
                 image: 'images/highlights/braking_consistency.png',
-                title: 'Braking Consistency',
+                title: 'Example Chart: Braking Consistency',
                 description: 'Next, fix your technique, starting with braking points at every priority corner, lap by lap. This chart compares your median (in orange) to the reference (dashed purple).\nWide spreads away from the reference mean you’re leaving lap time on the table.',
                 group: 'TECHNIQUE / CONSISTENCY'
             },
             {
                 image: 'images/highlights/throttle_consistency.png',
-                title: 'Throttle Consistency',
+                title: 'Example Chart: Throttle Consistency',
                 description: 'Where you commit to throttle on exit, lap by lap. The purple dash is the reference.\nLate or scattered commitment is exit speed left on the table.',
                 group: 'TECHNIQUE / CONSISTENCY'
             },
             {
                 image: 'images/highlights/racing_line_t12_t13_t14.png',
-                title: 'Racing Line - T12+T13+T14',
+                title: 'Example Chart: Racing Line - T12+T13+T14',
                 description: 'Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.\nThe footnote points out divergences worth correcting.',
                 group: 'TECHNIQUE / RACING LINE'
             },
             {
                 image: 'images/highlights/brake_traces_gear.png',
-                title: 'Brake Traces & Gear Overlay - T1',
+                title: 'Example Chart: Brake Traces & Gear Overlay - T1',
                 description: 'Brake pressure, pedal release, and gear downshifts through a specific turn/corner. Priority turns are detected automatically.\nThe fastest lap is highlighted vs the dashed purple reference. See whether you\'re correctly trail braking to the apex.',
                 group: 'TECHNIQUE / TRAIL BRAKING'
             },
             {
                 image: 'images/highlights/throttle_traces_t1.png',
-                title: 'Throttle Traces - T1',
+                title: 'Example Chart: Throttle Traces - T1',
                 description: 'Throttle application and modulation past the apex of a specific turn/corner. Priority turns are detected automatically.\nThe fastest lap is highlighted vs the dashed purple reference. See whether you\'re getting back on throttle early enough.',
                 group: 'TECHNIQUE / THROTTLE APPLICATION'
             },
             {
                 image: 'images/highlights/standing_start.png',
-                title: 'Standing Start Analysis at Lights Out',
+                title: 'Example Chart: Standing Start Analysis at Lights Out',
                 description: 'Reaction time, traction, throttle application and wheel spin off the line, two races side by side, plus places gained or lost into Turn 1.',
                 group: 'TECHNIQUE / RACE START'
             },
             {
                 image: 'images/highlights/ers_deployment.png',
-                title: 'ERS Deployment Pattern',
+                title: 'Example Chart: ERS Deployment Pattern',
                 description: 'Finally, optimize ERS. How much battery you deploy on the run to each corner, lap by lap, against the reference pattern (dashed purple).\nThe straights where the reference spends more are the straights where you leave time on the table.',
                 group: 'ENERGY / ERS MANAGEMENT'
             },
             {
                 image: 'images/highlights/ers_harvesting.png',
-                title: 'ERS Harvesting Pattern',
+                title: 'Example Chart: ERS Harvesting Pattern',
                 description: 'The other half of ERS: battery recovered into each corner, lap by lap, against the reference (dashed purple).\nOver-harvesting where the reference does not is speed scrubbed on entry.',
                 group: 'ENERGY / ERS MANAGEMENT'
             },
@@ -98,19 +105,19 @@ const SCENARIOS = {
             },
             {
                 image: 'images/highlights/lap_times_progression.png',
-                title: 'Lap Times Progression',
+                title: 'Example Chart: Lap Times Progression',
                 description: 'Every clean lap in order, with median vs the reference. Outlier laps are detected and annotated.',
                 group: 'RACE PACE'
             },
             {
                 image: 'images/highlights/scorecard.png',
-                title: 'Session Scorecard',
+                title: 'Example Scorecard',
                 description: 'The whole session on one card: context, race start, technique scores, consistency scores, plus the two\nbiggest opportunities (identified per turn/corner) to gain lap time or find extra pace right now.',
                 group: 'SESSION OVERVIEW'
             },
             {
                 image: 'images/highlights/fastest_lap_track_map.png',
-                title: 'Lap Heat Map vs Reference',
+                title: 'Example Chart: Lap Heat Map vs Reference',
                 description: 'Your fastest lap drawn on the circuit, comparing speed deltas vs. the reference through each turn. For example: T5 is faster in, slower out; the reverse should be true.\nShows where to find more speed next, at a glance.',
                 group: 'TRACK MAP'
             }
@@ -118,132 +125,132 @@ const SCENARIOS = {
     },
     'full-reel': {
         title: 'Race vs Reference',
-        description: 'Compare your race vs. the built-in reference',
-        intro: 'Compare your race vs. the built-in reference',
+        description: 'Compare your race with the built-in reference',
+        intro: 'Compare your race with the built-in reference',
         slides: [
             {
                 image: 'images/full-reel/01_overview_lap_times_progression.png',
-                title: 'Clean Lap Times Progression',
+                title: 'Example Chart: Clean Lap Times Progression',
                 description: 'Every clean lap in order, with median vs the reference. Outlier laps are detected and annotated.',
                 group: 'RACE PACE'
             },
             {
                 image: 'images/full-reel/02_comparison_turn_time_delta.png',
-                title: 'Time Gained / Lost per Turn vs Reference',
+                title: 'Example Chart: Time Gained / Lost per Turn vs Reference',
                 description: 'Find more pace: turn by turn against the track’s built-in reference.\nRed is where you’re slower, green is where you’re faster. The footnote names the corners worth the most.',
                 group: 'FIND MORE PACE / TURN ANALYSIS'
             },
             {
                 image: 'images/full-reel/03_technique_braking_point_consistency.png',
-                title: 'Braking Point Consistency',
+                title: 'Example Chart: Braking Point Consistency',
                 description: 'Next, fix your technique, starting with braking points at every priority corner, lap by lap. This chart compares your median (in orange) to the reference (dashed purple).\nWide spreads away from the reference mean you’re leaving lap time on the table.',
                 group: 'TECHNIQUE / CONSISTENCY'
             },
             {
                 image: 'images/full-reel/04_technique_throttle_committed_consistency.png',
-                title: 'Throttle Committed Consistency',
+                title: 'Example Chart: Throttle Committed Consistency',
                 description: 'Where you commit to throttle on exit, lap by lap. The purple dash is the reference.\nLate or scattered commitment is exit speed left on the table.',
                 group: 'TECHNIQUE / CONSISTENCY'
             },
             {
                 image: 'images/full-reel/05_start_standing_start_analysis.png',
-                title: 'Standing Start Analysis',
+                title: 'Example Chart: Standing Start Analysis',
                 description: 'Reaction time, traction, throttle application and wheel spin off the line, plus places gained or lost into Turn 1.',
                 group: 'TECHNIQUE / RACE START'
             },
             {
                 image: 'images/full-reel/06_lines_T5_racing_line.png',
-                title: 'Racing Line - T5',
+                title: 'Example Chart: Racing Line - T5',
                 description: 'Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.\nThe footnote points out divergences worth correcting.',
                 group: 'TECHNIQUE / RACING LINE'
             },
             {
                 image: 'images/full-reel/07_technique_T5_brake_traces_gear_overlay.png',
-                title: 'Brake Traces & Gear Overlay - T5',
+                title: 'Example Chart: Brake Traces & Gear Overlay - T5',
                 description: 'Brake pressure, pedal release, and gear downshifts through a specific turn/corner. Priority turns are detected automatically.\nThe fastest lap is highlighted vs the dashed purple reference. See whether you\'re correctly trail braking to the apex.',
                 group: 'TECHNIQUE / TRAIL BRAKING'
             },
             {
                 image: 'images/full-reel/08_technique_T5_throttle_traces.png',
-                title: 'Throttle Traces - T5',
+                title: 'Example Chart: Throttle Traces - T5',
                 description: 'Throttle application and modulation past the apex of a specific turn/corner. Priority turns are detected automatically.\nThe fastest lap is highlighted vs the dashed purple reference. See whether you\'re getting back on throttle early enough.',
                 group: 'TECHNIQUE / THROTTLE APPLICATION'
             },
             {
                 image: 'images/full-reel/09_technique_T5_speed_traces.png',
-                title: 'Speed Traces - T5',
+                title: 'Example Chart: Speed Traces - T5',
                 description: 'Entry, minimum and exit speed through T5, lap by lap, vs the dashed purple reference.',
                 group: 'TECHNIQUE / SPEED TRACES'
             },
             {
                 image: 'images/full-reel/10_lines_T12_T13_T14_racing_line.png',
-                title: 'Racing Line - T12+T13+T14',
+                title: 'Example Chart: Racing Line - T12+T13+T14',
                 description: 'Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.\nThe footnote points out divergences worth correcting.',
                 group: 'TECHNIQUE / RACING LINE'
             },
             {
                 image: 'images/full-reel/11_technique_T12_T13_T14_brake_traces_gear_overlay.png',
-                title: 'Brake Traces & Gear Overlay - T12+T13+T14',
+                title: 'Example Chart: Brake Traces & Gear Overlay - T12+T13+T14',
                 description: 'Brake pressure, pedal release, and gear downshifts through the T12-T13-T14 complex. Corner boundaries and each corner\'s apex are marked.\nThe fastest lap is highlighted vs the dashed purple reference. See whether you\'re correctly trail braking to each apex.',
                 group: 'TECHNIQUE / TRAIL BRAKING'
             },
             {
                 image: 'images/full-reel/12_technique_T12_T13_T14_speed_traces.png',
-                title: 'Speed Traces - T12+T13+T14',
+                title: 'Example Chart: Speed Traces - T12+T13+T14',
                 description: 'Speed through the T12-T13-T14 complex, lap by lap, vs the dashed purple reference.\nSee where your minimum speed sits, and how much speed you carry out of each corner.',
                 group: 'TECHNIQUE / SPEED TRACES'
             },
             {
                 image: 'images/full-reel/13_energy_ers_deployment_pattern.png',
-                title: 'ERS Deployment Pattern',
+                title: 'Example Chart: ERS Deployment Pattern',
                 description: 'Finally, optimize ERS. How much battery you deploy on the run to each corner, lap by lap, against the reference pattern (dashed purple).\nThe straights where the reference spends more are the straights where you leave time on the table.',
                 group: 'ENERGY / ERS MANAGEMENT'
             },
             {
                 image: 'images/full-reel/14_energy_ers_harvesting_pattern.png',
-                title: 'ERS Harvesting Pattern',
+                title: 'Example Chart: ERS Harvesting Pattern',
                 description: 'The other half of ERS: battery recovered into each corner, lap by lap, against the reference (dashed purple).\nOver-harvesting where the reference does not is speed scrubbed on entry.',
                 group: 'ENERGY / ERS MANAGEMENT'
             },
             {
                 image: 'images/full-reel/15_overview_scorecard.png',
-                title: 'Session Scorecard',
+                title: 'Example Scorecard',
                 description: 'The whole session on one card: context, race start, technique scores, consistency scores, plus the two\nbiggest opportunities (identified per turn/corner) to gain lap time or find extra pace right now.',
                 group: 'SESSION OVERVIEW'
             },
             {
                 image: 'images/full-reel/16_comparison_turn_time_delta_two_races.png',
-                title: 'Time Gained / Lost per Turn vs Another Selected Race',
+                title: 'Example Chart: Time Gained / Lost per Turn vs Another Selected Race',
                 description: 'The reference lap is the target to chase, but you can also compare two of your own races, turn by turn, and see what improved or regressed.\nPick your strongest session as the baseline, or the one you want to learn from.',
                 group: 'PROGRESSION / RACE VS RACE'
             },
             {
                 image: 'images/full-reel/17_overview_lap_times_per_stint.png',
-                title: 'Clean Lap Times Per Stint',
+                title: 'Example Chart: Clean Lap Times Per Stint',
                 description: 'Pace within each tyre stint: fastest, slowest and the trend.\nSee whether you’re extracting performance from each tyre compound you used.',
                 group: 'RACE PACE'
             },
             {
                 image: 'images/full-reel/18_overview_lap_times_vs_tyre_age.png',
-                title: 'Tyre Degradation',
+                title: 'Example Chart: Tyre Degradation',
                 description: 'Added cost per lap as tyres age: fuel-normalized lap times per stint, with compound degradation in ms/lap.\nSteeper than expected means you\'re overdriving the tyre or not handling loss of grip efficiently.',
                 group: 'RACE PACE'
             },
             {
                 image: 'images/full-reel/19_overview_tyre_management.png',
-                title: 'Tyre Management',
+                title: 'Example Chart: Tyre Management',
                 description: 'Tyre surface and carcass temperatures versus their optimal windows, lap by lap and stint by stint.',
                 group: 'TYRE MANAGEMENT'
             },
             {
                 image: 'images/full-reel/20_overview_fastest_lap_telemetry.png',
-                title: 'Fastest Lap Telemetry',
+                title: 'Example Chart: Fastest Lap Telemetry',
                 description: 'Your fastest lap plotted at high resolution: brake, throttle, steering, lateral G, speed and gear with the turn zones marked.',
                 group: 'ADVANCED / FULL LAP TELEMETRY'
             },
             {
                 image: 'images/full-reel/21_overview_fastest_lap_track_map.png',
-                title: 'Lap Heat Map vs Reference',
+                title: 'Example Chart: Lap Heat Map vs Reference',
                 description: 'Your fastest lap drawn on the circuit, comparing speed deltas vs. the reference through each turn. For example: T5 is faster in, slower out; the reverse should be true.\nShows where to find more speed next, at a glance.',
                 group: 'ADVANCED / FULL LAP TELEMETRY'
             }
@@ -468,8 +475,8 @@ const SCENARIOS = {
     },
     'whats-new': {
         title: 'What\'s New',
-        description: 'What\'s new in each 0.3.x release.',
-        intro: 'What\'s new in each 0.3.x release.',
+        description: 'What\'s new in each 0.3.x release',
+        intro: 'What\'s new in each 0.3.x release',
         slides: [
             {
                 markdown: window.WHATS_NEW,
@@ -483,13 +490,14 @@ const SCENARIOS = {
         title: 'Quick Setup',
         description: 'How to install & run on PC or Console',
         intro: 'How to install & run on PC or Console',
+        textFirst: true,
         slides: [
             {
                 image: 'images/install/01_store_listing.png',
                 link: 'https://apps.microsoft.com/detail/9P60JSFXGLG0',
-                callout: { text: 'Playing on Console instead? See here', state: 'install/9' },
+                callout: { text: 'Playing on Console? See here', state: 'install/9' },
                 title: 'Install from the Microsoft Store',
-                description: '<a href="https://apps.microsoft.com/detail/9P60JSFXGLG0" target="_blank" rel="noopener" class="slide-link caption-store-link">Get the app free from the Store</a>, or open the Store on your Windows PC and search for "PyFy Telemetry". Click "Get" to download.\nNo account or cloud services, no ads or in-app purchases, no data collection.',
+                description: '<a href="https://apps.microsoft.com/detail/9P60JSFXGLG0" target="_blank" rel="noopener" class="slide-link caption-store-link">Get the app free from the Store</a>, or open the Store on your Windows PC and search for "PyFy Telemetry".\nClick "Get" to download. No account or cloud services, no ads or in-app purchases, no data collection.',
                 group: 'STEP 1'
             },
             {
@@ -519,7 +527,7 @@ const SCENARIOS = {
             {
                 image: 'images/install/06_app_ready.png',
                 title: 'Ready to Start',
-                description: 'That\'s it, the one-time setup is complete. Start a new race or session in the F1 game to capture your first session: see <a href="?s=capture/1" class="slide-link">demo</a>.\nOptional: change ports in <a href="?s=install/8" class="slide-link">Listener settings</a>.',
+                description: 'That\'s it, the one-time setup is complete. Optional: change ports in <a href="?s=install/8" class="slide-link">Listener settings</a>.\nStart the F1 game and drive a race to capture and analyze your first session: see <a href="?s=highlights/1" class="slide-link">how it works</a>.',
                 group: 'STEP 4'
             },
             {

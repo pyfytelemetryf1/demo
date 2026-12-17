@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/guide/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/csv-format/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/sample-data/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/1/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/2/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/turn_time_delta.png</image:loc>
+      <image:title>Example Chart: Time Left on Table</image:title>
+      <image:caption>First, get back lap time right away: execute consistently closer to your best in the top three corners or complexes identified on this chart.
+Each bar represents the gap between your median and your b</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/3/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/turn_time_delta_reference.png</image:loc>
+      <image:title>Example Chart: Time Gained / Lost per Turn vs Reference</image:title>
+      <image:caption>Then, find more pace: turn by turn against the track’s built-in reference.
+Red is where you’re slower, green is where you’re faster. Focus on the named corners that are worth the most.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/4/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/braking_consistency.png</image:loc>
+      <image:title>Example Chart: Braking Consistency</image:title>
+      <image:caption>Next, fix your technique, starting with braking points at every priority corner, lap by lap. This chart compares your median (in orange) to the reference (dashed purple).
+Wide spreads away from the re</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/5/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/throttle_consistency.png</image:loc>
+      <image:title>Example Chart: Throttle Consistency</image:title>
+      <image:caption>Where you commit to throttle on exit, lap by lap. The purple dash is the reference.
+Late or scattered commitment is exit speed left on the table.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/6/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/racing_line_t12_t13_t14.png</image:loc>
+      <image:title>Example Chart: Racing Line - T12+T13+T14</image:title>
+      <image:caption>Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.
+The footnote points out divergences worth correcting.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/7/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/brake_traces_gear.png</image:loc>
+      <image:title>Example Chart: Brake Traces &amp; Gear Overlay - T1</image:title>
+      <image:caption>Brake pressure, pedal release, and gear downshifts through a specific turn/corner. Priority turns are detected automatically.
+The fastest lap is highlighted vs the dashed purple reference. See whether</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/8/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/throttle_traces_t1.png</image:loc>
+      <image:title>Example Chart: Throttle Traces - T1</image:title>
+      <image:caption>Throttle application and modulation past the apex of a specific turn/corner. Priority turns are detected automatically.
+The fastest lap is highlighted vs the dashed purple reference. See whether you&#x27;r</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/9/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/standing_start.png</image:loc>
+      <image:title>Example Chart: Standing Start Analysis at Lights Out</image:title>
+      <image:caption>Reaction time, traction, throttle application and wheel spin off the line, two races side by side, plus places gained or lost into Turn 1.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/10/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/ers_deployment.png</image:loc>
+      <image:title>Example Chart: ERS Deployment Pattern</image:title>
+      <image:caption>Finally, optimize ERS. How much battery you deploy on the run to each corner, lap by lap, against the reference pattern (dashed purple).
+The straights where the reference spends more are the straights</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/11/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/ers_harvesting.png</image:loc>
+      <image:title>Example Chart: ERS Harvesting Pattern</image:title>
+      <image:caption>The other half of ERS: battery recovered into each corner, lap by lap, against the reference (dashed purple).
+Over-harvesting where the reference does not is speed scrubbed on entry.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/12/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/llm_report.png</image:loc>
+      <image:title>External AI Coaching (Optional)</image:title>
+      <image:caption>The built-in chart analysis already tells you exactly what to fix and where to find pace. But for a plain-English debrief in the style of a Race Engineer,
+drag and drop the analysis ZIP into your pref</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/13/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/lap_times_progression.png</image:loc>
+      <image:title>Example Chart: Lap Times Progression</image:title>
+      <image:caption>Every clean lap in order, with median vs the reference. Outlier laps are detected and annotated.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/14/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/scorecard.png</image:loc>
+      <image:title>Example Scorecard</image:title>
+      <image:caption>The whole session on one card: context, race start, technique scores, consistency scores, plus the two
+biggest opportunities (identified per turn/corner) to gain lap time or find extra pace right now.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/highlights/15/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/highlights/fastest_lap_track_map.png</image:loc>
+      <image:title>Example Chart: Lap Heat Map vs Reference</image:title>
+      <image:caption>Your fastest lap drawn on the circuit, comparing speed deltas vs. the reference through each turn. For example: T5 is faster in, slower out; the reverse should be true.
+Shows where to find more speed </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/1/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/01_overview_lap_times_progression.png</image:loc>
+      <image:title>Example Chart: Clean Lap Times Progression</image:title>
+      <image:caption>Every clean lap in order, with median vs the reference. Outlier laps are detected and annotated.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/2/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/02_comparison_turn_time_delta.png</image:loc>
+      <image:title>Example Chart: Time Gained / Lost per Turn vs Reference</image:title>
+      <image:caption>Find more pace: turn by turn against the track’s built-in reference.
+Red is where you’re slower, green is where you’re faster. The footnote names the corners worth the most.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/3/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/03_technique_braking_point_consistency.png</image:loc>
+      <image:title>Example Chart: Braking Point Consistency</image:title>
+      <image:caption>Next, fix your technique, starting with braking points at every priority corner, lap by lap. This chart compares your median (in orange) to the reference (dashed purple).
+Wide spreads away from the re</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/4/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/04_technique_throttle_committed_consistency.png</image:loc>
+      <image:title>Example Chart: Throttle Committed Consistency</image:title>
+      <image:caption>Where you commit to throttle on exit, lap by lap. The purple dash is the reference.
+Late or scattered commitment is exit speed left on the table.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/5/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/05_start_standing_start_analysis.png</image:loc>
+      <image:title>Example Chart: Standing Start Analysis</image:title>
+      <image:caption>Reaction time, traction, throttle application and wheel spin off the line, plus places gained or lost into Turn 1.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/6/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/06_lines_T5_racing_line.png</image:loc>
+      <image:title>Example Chart: Racing Line - T5</image:title>
+      <image:caption>Improve racing lines where needed. One line per lap for each priority corner, vs the purple dashed reference.
+The footnote points out divergences worth correcting.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/7/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/07_technique_T5_brake_traces_gear_overlay.png</image:loc>
+      <image:title>Example Chart: Brake Traces &amp; Gear Overlay - T5</image:title>
+      <image:caption>Brake pressure, pedal release, and gear downshifts through a specific turn/corner. Priority turns are detected automatically.
+The fastest lap is highlighted vs the dashed purple reference. See whether</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/8/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/08_technique_T5_throttle_traces.png</image:loc>
+      <image:title>Example Chart: Throttle Traces - T5</image:title>
+      <image:caption>Throttle application and modulation past the apex of a specific turn/corner. Priority turns are detected automatically.
+The fastest lap is highlighted vs the dashed purple reference. See whether you&#x27;r</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/9/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/09_technique_T5_speed_traces.png</image:loc>
+      <image:title>Example Chart: Speed Traces - T5</image:title>
+      <image:caption>Entry, minimum and exit speed through T5, lap by lap, vs the dashed purple reference.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/11/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/11_technique_T12_T13_T14_brake_traces_gear_overlay.png</image:loc>
+      <image:title>Example Chart: Brake Traces &amp; Gear Overlay - T12+T13+T14</image:title>
+      <image:caption>Brake pressure, pedal release, and gear downshifts through the T12-T13-T14 complex. Corner boundaries and each corner&#x27;s apex are marked.
+The fastest lap is highlighted vs the dashed purple reference. </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/12/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/12_technique_T12_T13_T14_speed_traces.png</image:loc>
+      <image:title>Example Chart: Speed Traces - T12+T13+T14</image:title>
+      <image:caption>Speed through the T12-T13-T14 complex, lap by lap, vs the dashed purple reference.
+See where your minimum speed sits, and how much speed you carry out of each corner.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/16/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/16_comparison_turn_time_delta_two_races.png</image:loc>
+      <image:title>Example Chart: Time Gained / Lost per Turn vs Another Selected Race</image:title>
+      <image:caption>The reference lap is the target to chase, but you can also compare two of your own races, turn by turn, and see what improved or regressed.
+Pick your strongest session as the baseline, or the one you </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/17/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/17_overview_lap_times_per_stint.png</image:loc>
+      <image:title>Example Chart: Clean Lap Times Per Stint</image:title>
+      <image:caption>Pace within each tyre stint: fastest, slowest and the trend.
+See whether you’re extracting performance from each tyre compound you used.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/18/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/18_overview_lap_times_vs_tyre_age.png</image:loc>
+      <image:title>Example Chart: Tyre Degradation</image:title>
+      <image:caption>Added cost per lap as tyres age: fuel-normalized lap times per stint, with compound degradation in ms/lap.
+Steeper than expected means you&#x27;re overdriving the tyre or not handling loss of grip efficien</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/19/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/19_overview_tyre_management.png</image:loc>
+      <image:title>Example Chart: Tyre Management</image:title>
+      <image:caption>Tyre surface and carcass temperatures versus their optimal windows, lap by lap and stint by stint.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/full-reel/20/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/full-reel/20_overview_fastest_lap_telemetry.png</image:loc>
+      <image:title>Example Chart: Fastest Lap Telemetry</image:title>
+      <image:caption>Your fastest lap plotted at high resolution: brake, throttle, steering, lateral G, speed and gear with the turn zones marked.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/llm/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/llm/1/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/llm/abudhabi_01_priorities.png</image:loc>
+      <image:title>Top 3 Priorities - Abu Dhabi</image:title>
+      <image:caption>The built-in chart analysis already tells you exactly what to fix and where to find pace, but for a plain-English debrief in the style of a Race Engineer, drag and drop the analysis ZIP into your pref</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/llm/2/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/llm/abudhabi_03_turns.png</image:loc>
+      <image:title>Technique Analysis for Priority Corners</image:title>
+      <image:caption>Zoom in on exactly what to fix for priority corners: racing line, braking point, trail brake, lockups, apex speed, throttle application, or strategically sacrificing speed through one corner of a comp</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/llm/3/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/llm/abudhabi_04_race_mgmt.png</image:loc>
+      <image:title>ERS and Tyre Management</image:title>
+      <image:caption>ERS deployment and harvesting tips, tyre temperature management, and race start analysis.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/llm/4/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/llm/abudhabi_06_assessment.png</image:loc>
+      <image:title>Driver Assessment &amp; Summary</image:title>
+      <image:caption>For offline races, assess driver progression toward a new AI level target, and potential assists to remove.
+For online races, assess racecraft in wheel-to-wheel action, avoiding incidents, and pure pa</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/1/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/2/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Imola.png</image:loc>
+      <image:title>Imola (Autodromo Internazionale Enzo e Dino Ferrari): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 2 (Tamburello) and Turn 14 (Variante Alta), or a faster commit to throttle at the exit of Turn 7 (Tosa) and Turn 13 (Acque Minerali).
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/3/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Melbourne.png</image:loc>
+      <image:title>Melbourne (Albert Park Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 3 (Sharp Chicane) and Turn 9 (Fast Chicane), or a faster commit to throttle at the exit of Turn 11 (Ascari) and Turn 14 (Prost).
+Use t</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/4/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Shanghai.png</image:loc>
+      <image:title>Shanghai (Shanghai International Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 6 (First Hairpin) and Turn 11 (Snail 2), or a faster commit to throttle at the exit of Turn 10 and Turn 15.
+Use the best app for turn-</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/5/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Suzuka.png</image:loc>
+      <image:title>Suzuka (Suzuka International Racing Course): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 8 (Degner 1) and Turn 13 (Spoon Curve 1), or a faster commit to throttle at the exit of Turn 2 (Second Curve) and Turn 17 (Casio Trian</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/6/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Bahrain.png</image:loc>
+      <image:title>Bahrain (Bahrain International Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Michael Schumacher) and Turn 14, or a faster commit to throttle at the exit of Turn 4 and Turn 11.
+Use the best app for turn-by-tur</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/7/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Miami.png</image:loc>
+      <image:title>Miami (Miami International Autodrome): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 11 and Turn 17, or a faster commit to throttle at the exit of Turn 3 and Turn 8 (Marina Complex).
+Use the best app for turn-by-turn te</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/8/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Monaco.png</image:loc>
+      <image:title>Monaco (Circuit de Monaco): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Sainte Devote) and Turn 10 (Nouvelle Chicane), or a faster commit to throttle at the exit of Turn 16 (Piscine Chicane 2) and Turn 1</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/9/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Catalunya.png</image:loc>
+      <image:title>Barcelona (Circuit de Barcelona-Catalunya): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 7 (Medium-speed Chicane) and Turn 10 (La Caixa), or a faster commit to throttle at the exit of Turn 4 (Repsol) and Turn 5.
+Use the bes</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/10/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Montreal.png</image:loc>
+      <image:title>Montreal (Circuit Gilles Villeneuve): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Senna S) and Turn 10 (The Hairpin), or a faster commit to throttle at the exit of Turn 7 (Chicane 2) and Turn 14 (Wall of Champions</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/11/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Austria.png</image:loc>
+      <image:title>Austria (Red Bull Ring): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Niki Lauda) and Turn 6, or a faster commit to throttle at the exit of Turn 3 (Ams Ag) and Turn 4 (Rauch).
+Use the best app for turn</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/12/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Silverstone.png</image:loc>
+      <image:title>Silverstone (Silverstone Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 3 (Village) and Turn 15 (Stowe), or a faster commit to throttle at the exit of Turn 7 (Luffield) and Turn 17 (Vale Chicane).
+Use the b</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/13/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Spa.png</image:loc>
+      <image:title>Spa (Circuit de Spa-Francorchamps): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 5 (Les Combes Chicane) and Turn 8 (Bruxelles/Rivage), or a faster commit to throttle at the exit of Turn 13 (Fagnes 2) and Turn 19 (Bu</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/14/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Hungaroring.png</image:loc>
+      <image:title>Hungary (Hungaroring): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Hairpin) and Turn 4 (Mansell), or a faster commit to throttle at the exit of Turn 7 (Chicane 1) and Turn 13.
+Use the best app for t</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/15/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Zandvoort.png</image:loc>
+      <image:title>Zandvoort (Circuit Zandvoort): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 9 and Turn 11 (Hans Ernst 1), or a faster commit to throttle at the exit of Turn 1 (Tarzan Hairpin) and Turn 3 (Hugenholtz).
+Use the b</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/16/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Monza.png</image:loc>
+      <image:title>Monza (Autodromo Nazionale di Monza): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Rettifilo 1) and Turn 11 (Parabolica), or a faster commit to throttle at the exit of Turn 5 (Roggia 2) and Turn 6 (Lesmo 1).
+Use th</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/17/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Madrid.png</image:loc>
+      <image:title>Madrid (Circuito de Madring): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 13 and Turn 20, or a faster commit to throttle at the exit of Turn 9 and Turn 22 (El Parque).
+Use the best app for turn-by-turn teleme</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/18/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Baku.png</image:loc>
+      <image:title>Baku (Baku City Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 7 and Turn 16, or a faster commit to throttle at the exit of Turn 4 and Turn 10 (Castle Section 1).
+Use the best app for turn-by-turn </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/19/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Singapore.png</image:loc>
+      <image:title>Singapore (Marina Bay Street Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Sheares) and Turn 5, or a faster commit to throttle at the exit of Turn 7 (Memorial) and Turn 17 (Chicane 2).
+Use the best app for </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/20/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Texas.png</image:loc>
+      <image:title>United States (Circuit of the Americas): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (Big Red) and Turn 12, or a faster commit to throttle at the exit of Turn 5 and Turn 9.
+Use the best app for turn-by-turn telemetry </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/21/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Mexico.png</image:loc>
+      <image:title>Mexico (Autódromo Hermanos Rodríguez): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 and Turn 4, or a faster commit to throttle at the exit of Turn 6 and Turn 14 (Foro Sol).
+Use the best app for turn-by-turn telemetry</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/22/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Brazil.png</image:loc>
+      <image:title>Brazil (Autódromo José Carlos Pace): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 4 (Descida do Lago) and Turn 12 (Junção), or a faster commit to throttle at the exit of Turn 2 (Senna S) and Turn 10 (Bico de Pato).
+U</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/23/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/LasVegas.png</image:loc>
+      <image:title>Las Vegas (Las Vegas Strip Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 12 (Sands) and Turn 14 (Harmon), or a faster commit to throttle at the exit of Turn 2 and Turn 5 (Westchester).
+Use the best app for t</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/24/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/Losail.png</image:loc>
+      <image:title>Qatar (Lusail International Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 1 (First Corner) and Turn 16 (Final Corner), or a faster commit to throttle at the exit of Turn 4 and Turn 6 (Hairpin).
+Use the best a</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/supported-tracks/25/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/tracks/AbuDhabi.png</image:loc>
+      <image:title>Abu Dhabi (Yas Marina Circuit): top 3 coaching insights</image:title>
+      <image:caption>For example: the quickest braking and gearshift sequence for Turn 5 (The Hairpin) and Turn 9 (Marsa Corner), or a faster commit to throttle at the exit of Turn 7 (Chicane) and Turn 14 (Hotel Section).</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/whats-new/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/whats-new/1/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/1/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/01_store_listing.png</image:loc>
+      <image:title>Install from the Microsoft Store</image:title>
+      <image:caption>Get the app free from the Store, or open the Store on your Windows PC and search for &quot;PyFy Telemetry&quot;.
+Click &quot;Get&quot; to download. No account or cloud services, no ads or in-app purchases, no data collec</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/2/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/03_store_installed.png</image:loc>
+      <image:title>Installation Complete</image:title>
+      <image:caption>Once installed, click Open to launch the app for the first time.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/3/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/04_first_start.png</image:loc>
+      <image:title>First Start</image:title>
+      <image:caption>On first launch, the app creates a default configuration and starts listening for in-game telemetry right away.
+Optional: change ports and capture options or add a Desktop shortcut in Listener setting</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/4/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/07_f1_settings_menu.png</image:loc>
+      <image:title>F1 25 - Telemetry Settings</image:title>
+      <image:caption>Then, confirm/adjust your game settings. In F1 25, go to Settings and select &quot;Telemetry Settings&quot;.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/5/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/08_f1_udp_settings.png</image:loc>
+      <image:title>F1 25 - UDP Telemetry Configuration</image:title>
+      <image:caption>Set UDP Telemetry to On, Send rate to 60Hz, and the UDP Port to match the app&#x27;s listen port (20774 by default). Set UDP Format to 2026 if you&#x27;ve purchased the DLC, or 2025 otherwise.
+IP Address remain</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/6/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/06_app_ready.png</image:loc>
+      <image:title>Ready to Start</image:title>
+      <image:caption>That&#x27;s it, the one-time setup is complete. Optional: change ports in Listener settings.
+Start the F1 game and drive a race to capture and analyze your first session: see how it works.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/7/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/09_simpro_manager.png</image:loc>
+      <image:title>SimPro Manager (Optional)</image:title>
+      <image:caption>If you use Simagic SimPro Manager, or other sim racing software, set its own UDP Listen Port to match the app&#x27;s forwarding port (20775).</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/8/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/05_first_run_settings.png</image:loc>
+      <image:title>Listener Settings (Optional)</image:title>
+      <image:caption>Defaults should work out-of-the-box. To change them, open &quot;Telemetry &amp; Settings &gt; Listener settings&quot; in the app.
+It is recommended to keep &quot;Record raw telemetry&quot; on.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/9/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/07_f1_settings_menu.png</image:loc>
+      <image:title>Console Setup - Install the App</image:title>
+      <image:caption>Playing on console? First, install the app on a separate Windows device (e.g. on a laptop). See how in PC setup.
+Then, tweak the Listener settings to enable console support.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/10/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/10_console_app_settings.png</image:loc>
+      <image:title>Console Setup - App Settings</image:title>
+      <image:caption>In &quot;Telemetry &amp; Settings &gt; Listener settings&quot;, enable [Console support] Allow broadcast IP - this lets the app receive telemetry from your console. You&#x27;ll be prompted to allow a Windows Firewall excep</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/install/11/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/install/11_console_f1_settings.png</image:loc>
+      <image:title>Console Setup - Game Settings</image:title>
+      <image:caption>Finally, in F1 25 Telemetry Settings, set UDP Broadcast Mode to On. This broadcasts telemetry to all devices on your local network, including the Windows device running the app.
+All other settings rem</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/capture/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/capture/1/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/capture/01_live_capture.png</image:loc>
+      <image:title>Live Capture</image:title>
+      <image:caption>Start the app. Then, start your F1 25 race. The companion app runs in the background; it automatically detects sessions and records telemetry.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/capture/2/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/capture/02_main_menu.png</image:loc>
+      <image:title>Session Complete</image:title>
+      <image:caption>After the race, the &quot;Latest Race: Charts &amp; Analysis&quot; quick action will be displayed. Use that to browse through a reel of selected charts that show exactly where and how you can improve your lap times</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/capture/3/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/capture/05_generate_charts.png</image:loc>
+      <image:title>Analysis Charts - Coaching Insights</image:title>
+      <image:caption>Select &quot;View analysis charts&quot; from the menu.
+Optionally, select &quot;Prepare LLM-debrief package&quot; to get a bundled ZIP file that you can drag &amp; drop directly into an external LLM for analysis.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pyfytelemetryf1.github.io/demo/capture/4/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://pyfytelemetryf1.github.io/demo/images/capture/06_session_picker.png</image:loc>
+      <image:title>Choose a track and session</image:title>
+      <image:caption>Every track you&#x27;ve driven is listed on one screen. Pick a track, then a specific session, and get prioritized coaching insights instantly.
+The charts reel opens automatically.</image:caption>
+    </image:image>
+  </url>
+</urlset>

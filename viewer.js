@@ -440,8 +440,9 @@
         // Preload neighbors
         preloadAround(currentScenarioId, currentSlideIndex);
 
-        // Reset expanded state on slide change
+        // Reset expanded state on slide change; a reel to read starts with its whole text
         captionLeft.classList.remove('expanded');
+        captionLeft.classList.toggle('text-first', !!getCurrentScenario().textFirst);
         captionChevron.classList.remove('flipped');
 
         // Update URL, canonical, meta tags, and sizing - defer sizing to next frame so caption bar has reflowed
@@ -457,7 +458,7 @@
 
     function switchScenario(scenarioId, slideId = 0) {
         enterViewer();
-        const landing = scenarioId !== currentScenarioId;
+        const landing = scenarioId !== currentScenarioId || onHowItWorks();
         currentScenarioId = scenarioId;
         currentSlideIndex = slideId;
         if (landing && !mobileNotice.hidden) hideMobileNotice();
@@ -483,11 +484,13 @@
     function goToSlide(index) {
         const scenario = getCurrentScenario();
         if (!scenario) return;
+        const leavingHowItWorks = onHowItWorks();
         hideMobileNotice();
         // Wrap around
         const total = scenario.slides.length;
         currentSlideIndex = ((index % total) + total) % total;
         renderSlide();
+        if (leavingHowItWorks) showMobileNotice(currentScenarioId);
     }
 
     function nextSlide() {
@@ -554,13 +557,18 @@
 
     // On a phone, a floating note under the strip on the first landing on a
     // chart reel, once per browser session; the first move or the x removes it.
+    // The How It Works cards leave it to the slide that comes after them.
     const mobileNotice = document.getElementById('mobile-notice');
     const NOTICE_REELS = ['highlights', 'full-reel'];
+
+    function onHowItWorks() {
+        return document.querySelector('.slide-markdown .flow') !== null;
+    }
 
     function showMobileNotice(scenarioId) {
         let shown = false;
         try { shown = sessionStorage.getItem('mobileNoticeShown') === '1'; } catch (err) { shown = false; }
-        if (shown || window.innerWidth > 600 || NOTICE_REELS.indexOf(scenarioId) === -1) return;
+        if (shown || window.innerWidth > 600 || NOTICE_REELS.indexOf(scenarioId) === -1 || onHowItWorks()) return;
         mobileNotice.style.top = topicStrip.getBoundingClientRect().bottom + 'px';
         mobileNotice.hidden = false;
         try { sessionStorage.setItem('mobileNoticeShown', '1'); } catch (err) { /* private mode */ }
@@ -1278,6 +1286,13 @@
         restoringState = true;
         try {
             if (hosted && window.location.pathname === HOST_PATH) exitViewer();
+            else if (!hosted && (PAGE === 'guide' || PAGE === 'csv-format') && window.location.pathname === HOST_PATH) {
+                // A jump within the page's own document
+                helpOverlay.hidden = true;
+                csvOverlay.hidden = true;
+                updateMetaTags();
+                updateTopicStrip();
+            }
             else parseURL();
         } finally {
             restoringState = false;
